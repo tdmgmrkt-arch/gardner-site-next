@@ -49,10 +49,10 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
   {
     icon: Mail,
     title: "Email",
-    primary: "office@gardnerplumbingco.com.com",
+    primary: "office@gardnerplumbingco.com",
     secondary: "Response within 24 hours",
     action: "Send Email",
-    href: "mailto:office@gardnerplumbingco.com.com"   // 📧 Opens email client
+    href: "mailto:office@gardnerplumbingco.com"   // 📧 Opens email client
   },
   {
     icon: MapPin,
