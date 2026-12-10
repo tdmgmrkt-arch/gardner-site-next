@@ -656,13 +656,10 @@ export function FurnaceRepair() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our HVAC team has repaired over 500 furnaces across Riverside
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our HVAC team has repaired over 500 furnaces across Riverside
                 County — from a failed igniter in Canyon Lake to a cracked heat
                 exchanger in Hemet. Missed a tune-up this fall? You can also
                 prevent future breakdowns with an{" "}

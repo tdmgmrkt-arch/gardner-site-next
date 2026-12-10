@@ -691,13 +691,9 @@ export function PowerHub() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed electrical contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C10_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our electrical team has completed over 550 power system jobs
+                Gardner Plumbing Co. is a licensed California contractor serving Murrieta,
+                Temecula, Menifee, and the greater Inland Empire (CSLB #1073177 &mdash;
+                C-36 Plumbing, B General Building, C-4 Boiler and Hot Water Heating). Our electrical team has completed over 550 power system jobs
                 across Riverside County — from 200-amp panel upgrades in Menifee
                 to EV charger installations in Wildomar. Every major upgrade is
                 code-compliant, utility-coordinated where required, and completed

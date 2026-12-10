@@ -674,13 +674,10 @@ export function AirFiltrationSystems() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Whole-home air filtration is not a plug-in product — it
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Whole-home air filtration is not a plug-in product — it
                 requires matching the filter system to your air handler&apos;s
                 static pressure tolerance, your existing duct sizing, and your
                 home&apos;s actual IAQ needs. Our technicians assess before they

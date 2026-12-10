@@ -36,7 +36,7 @@ const faqs = [
     question:
       "What is included in the spring AC visit under the maintenance plan?",
     answer:
-      "The spring AC tune-up covers: refrigerant pressure check and recharge if low, coil cleaning (evaporator and condenser), capacitor and contactor testing, electrical connection inspection, thermostat calibration, and airflow measurement at supply registers. If low refrigerant is found, we locate the leak first before recharging — plan members receive the leak detection at no additional charge. See the AC maintenance page at /services/hvac/ac-maintenance for the full checklist.",
+      "The spring AC tune-up covers: refrigerant pressure check (and recharge if low, on systems compatible with current refrigerants), coil cleaning (evaporator and condenser), capacitor and contactor testing, electrical connection inspection, thermostat calibration, and airflow measurement at supply registers. If low refrigerant is found, we locate the leak first before recharging — plan members receive the leak detection at no additional charge. Older R-22 units and some legacy systems may need replacement rather than recharge; the technician will confirm on-site. See the AC maintenance page at /services/hvac/ac-maintenance for the full checklist.",
   },
   {
     question:

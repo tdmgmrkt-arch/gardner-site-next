@@ -175,6 +175,23 @@ const benefits = [
 const faqs = [
   {
     question:
+      "Is Gardner Plumbing Co. licensed to perform HVAC work in California?",
+    answer: (
+      <>
+        Yes. HVAC work is performed by Gardner Company Inc. under California
+        contractor license 871464, which carries the C-20 (Warm-Air Heating,
+        Ventilating and Air-Conditioning) and C-38 (Refrigeration)
+        classifications. Plumbing is licensed separately under 1073177.
+        California law requires a C-20 for HVAC installation and major repair
+        work. Unlicensed HVAC work is a common problem in the Inland Empire
+        market &mdash; homeowners who hire unlicensed contractors lose warranty
+        protection on equipment and have no recourse if the work is faulty. Ask
+        any HVAC contractor for their license number before booking.
+      </>
+    ),
+  },
+  {
+    question:
       "What does HVAC stand for, and what does an HVAC contractor actually handle?",
     answer: (
       <>
@@ -182,10 +199,10 @@ const faqs = [
         contractor installs, repairs, and maintains the systems that control
         temperature and air quality inside your home — furnaces, air
         conditioners, heat pumps, ductwork, thermostats, air filters,
-        humidifiers, and dehumidifiers. Gardner Plumbing Co. handles all of
-        these as a licensed C-20 contractor serving Murrieta and the greater
-        Inland Empire. If it moves air or changes the temperature in your home,
-        it falls under HVAC.
+        humidifiers, and dehumidifiers. HVAC work is performed by Gardner
+        Company Inc. under California contractor license 871464, which carries
+        the C-20 and C-38 classifications. If it moves air or changes the
+        temperature in your home, it falls under HVAC.
       </>
     ),
   },
@@ -221,25 +238,6 @@ const faqs = [
       "Do you handle both residential and commercial HVAC in Murrieta?",
     answer:
       "Primarily residential. Our focus is single-family homes, townhomes, condos, and small multi-unit residential properties across Murrieta, Temecula, Menifee, and surrounding Riverside County cities. For large commercial systems — rooftop units over 5 tons, chiller systems, commercial RTUs — we recommend calling a contractor who specializes in commercial HVAC. If you're unsure whether your property qualifies, call (951) 246-4337 and describe the system — we'll tell you honestly.",
-  },
-  {
-    question:
-      "Is Gardner Plumbing Co. licensed to perform HVAC work in California?",
-    answer: (
-      <>
-        Yes. Gardner Plumbing Co. holds a California CSLB C-20 (Warm-Air
-        Heating, Ventilating, and Air-Conditioning) contractor license (license
-        number{" "}
-        <span className="text-yellow-400 font-semibold">
-          &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-        </span>
-        ). California law requires a C-20 license for HVAC installation and
-        major repair work. Unlicensed HVAC work is a common problem in the
-        Inland Empire market — homeowners who hire unlicensed contractors lose
-        warranty protection on equipment and have no recourse if the work is
-        faulty. Ask any HVAC contractor for their license number before booking.
-      </>
-    ),
   },
   {
     question:
@@ -655,13 +653,10 @@ export function HvacHub() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our HVAC team has completed over 2,500 heating, cooling, and
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our HVAC team has completed over 2,500 heating, cooling, and
                 air quality jobs across Riverside County — from a furnace
                 replacement in Hemet to a mini-split installation in Wildomar.
                 Explore our{" "}

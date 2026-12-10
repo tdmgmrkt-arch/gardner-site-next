@@ -705,13 +705,10 @@ export function WholeHomeDehumidifiers() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Excess moisture in the IE usually has a specific cause — a
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Excess moisture in the IE usually has a specific cause — a
                 water line leak, a poorly sealed pool room, post-flood residual
                 dampness, or a below-grade space without vapor control. Our team
                 identifies the source, not just the symptom, and installs

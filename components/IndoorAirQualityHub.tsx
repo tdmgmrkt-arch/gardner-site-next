@@ -707,13 +707,10 @@ export function IndoorAirQualityHub() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-6 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our IAQ team has completed over 650 air quality installations
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our IAQ team has completed over 650 air quality installations
                 and cleanings across Riverside County — from air duct cleanings
                 in Perris to whole-home filtration installs in Canyon Lake. Every
                 job is assessed first, quoted upfront, and completed by a licensed

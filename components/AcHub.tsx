@@ -101,7 +101,7 @@ const services = [
     features: [
       "24/7 Emergency Dispatch",
       "Capacitor & Contactor Repair",
-      "Refrigerant Recharge (EPA 608)",
+      "Refrigerant Leak Repair & Recharge (EPA 608)",
       "Compressor & Coil Service",
     ],
   },
@@ -227,7 +227,7 @@ const faqs = [
     question:
       "What's the cost of AC repair vs. AC installation in Murrieta?",
     answer:
-      "Repair costs vary by part and labor: a capacitor replacement typically runs $150–$350; a refrigerant recharge (including leak repair) runs $300–$700 depending on the leak location; a compressor replacement runs $1,200–$2,500 or more. New central AC installation for a typical Inland Empire home (1,500–2,500 sq ft) ranges from $4,500 to $9,000 depending on system size, brand, and whether existing ductwork needs modification. All pricing is quoted upfront after diagnosis — no estimates over the phone without seeing the system.",
+      "Repair costs vary by part and labor: a capacitor replacement typically runs $150–$350; refrigerant leak repair with recharge on compatible systems runs $300–$700 depending on leak location; a compressor replacement runs $1,200–$2,500 or more. Older R-22 units and some legacy systems may need replacement rather than recharge — our technician confirms compatibility on-site before quoting. New central AC installation for a typical Inland Empire home (1,500–2,500 sq ft) ranges from $4,500 to $9,000 depending on system size, brand, and whether existing ductwork needs modification. All pricing is quoted upfront after diagnosis — no estimates over the phone without seeing the system.",
   },
   {
     question:
@@ -657,13 +657,10 @@ export function AcHub() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our HVAC team has completed over 1,800 cooling jobs across
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our HVAC team has completed over 1,800 cooling jobs across
                 Riverside County — from emergency repairs in Canyon Lake to full
                 AC replacements in Perris. Every job is quoted upfront and
                 completed by a licensed technician.

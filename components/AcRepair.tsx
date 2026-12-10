@@ -107,12 +107,12 @@ const services = [
   },
   {
     icon: Droplets,
-    title: "Refrigerant Recharge",
+    title: "Refrigerant Leak Repair & Recharge",
     description:
-      "EPA Section 608-certified recharge using R-410A or R-22, including leak detection before refilling to prevent repeat failures.",
+      "EPA Section 608-certified leak detection and refrigerant service for compatible systems — older R-22 and some legacy units may need replacement rather than recharge.",
     features: [
       "Leak Detection First",
-      "R-410A & R-22 Service",
+      "Compatible-System Recharge",
       "EPA 608 Certified",
       "Pressure Testing",
     ],
@@ -199,7 +199,7 @@ const faqs = [
   {
     question: "What does a refrigerant leak mean for my AC?",
     answer:
-      "A refrigerant leak means your system cannot transfer heat out of your home efficiently — the result is weak cooling, longer run times, and higher electric bills. Low refrigerant is not a normal part of system operation. A system that needs refrigerant added has a leak somewhere. We locate and repair the leak first, then recharge to manufacturer spec. Simply topping off refrigerant without fixing the leak is a temporary fix that fails again within a season.",
+      "A refrigerant leak means your system cannot transfer heat out of your home efficiently — the result is weak cooling, longer run times, and higher electric bills. Low refrigerant is not a normal part of system operation. A system that needs refrigerant added has a leak somewhere. We locate and repair the leak first, then recharge to manufacturer spec on systems compatible with current refrigerants. Older R-22 units and some legacy systems may need replacement rather than recharge — our technician will confirm compatibility on-site before quoting. Simply topping off refrigerant without fixing the leak is a temporary fix that fails again within a season.",
   },
   {
     question: "My AC is tripping the breaker — is that an emergency?",
@@ -654,13 +654,10 @@ export function AcRepair() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our HVAC team has repaired over 1,000 cooling systems across
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our HVAC team has repaired over 1,000 cooling systems across
                 Riverside County — handling everything from a blown capacitor in
                 Canyon Lake to a compressor replacement in Hemet. You can also{" "}
                 <Link

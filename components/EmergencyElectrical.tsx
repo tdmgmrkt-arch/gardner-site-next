@@ -343,12 +343,7 @@ export function EmergencyElectrical() {
               </p>
 
               <p className="text-xl text-gray-300 mb-8 leading-relaxed max-w-xl">
-                Licensed electrician on call around the clock (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C10_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Sparking outlets, burning smells, full power loss — call
+                Emergency electrical response around the clock. Sparking outlets, burning smells, full power loss — call
                 (951) 246-4337 now.
               </p>
 
@@ -686,13 +681,9 @@ export function EmergencyElectrical() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed electrical contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C10_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our electrical team responds to emergencies around the clock
+                Gardner Plumbing Co. is a licensed California contractor serving Murrieta,
+                Temecula, Menifee, and the greater Inland Empire (CSLB #1073177 &mdash;
+                C-36 Plumbing, B General Building, C-4 Boiler and Hot Water Heating). Our electrical team responds to emergencies around the clock
                 — averaging 60-minute on-site arrival across our primary service
                 area. In 4.9 stars across hundreds of Google reviews, fast
                 emergency response is the quality homeowners mention most.

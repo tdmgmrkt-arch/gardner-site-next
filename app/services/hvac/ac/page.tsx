@@ -41,7 +41,7 @@ const faqs = [
     question:
       "What's the cost of AC repair vs. AC installation in Murrieta?",
     answer:
-      "Repair costs vary by part and labor: a capacitor replacement typically runs $150–$350; a refrigerant recharge (including leak repair) runs $300–$700 depending on the leak location; a compressor replacement runs $1,200–$2,500 or more. New central AC installation for a typical Inland Empire home (1,500–2,500 sq ft) ranges from $4,500 to $9,000 depending on system size, brand, and whether existing ductwork needs modification. All pricing is quoted upfront after diagnosis — no estimates over the phone without seeing the system.",
+      "Repair costs vary by part and labor: a capacitor replacement typically runs $150–$350; refrigerant leak repair with recharge on compatible systems runs $300–$700 depending on leak location; a compressor replacement runs $1,200–$2,500 or more. Older R-22 units and some legacy systems may need replacement rather than recharge — our technician confirms compatibility on-site before quoting. New central AC installation for a typical Inland Empire home (1,500–2,500 sq ft) ranges from $4,500 to $9,000 depending on system size, brand, and whether existing ductwork needs modification. All pricing is quoted upfront after diagnosis — no estimates over the phone without seeing the system.",
   },
   {
     question:

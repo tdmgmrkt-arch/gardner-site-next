@@ -22,12 +22,6 @@ export const metadata: Metadata = {
 
 const faqs = [
   {
-    question:
-      "Your name says 'Plumbing' — are you actually licensed to do electrical work?",
-    answer:
-      "Yes. Gardner Plumbing Co. holds a California CSLB C-10 (Electrical) contractor license (license number {{CSLB_C10_LICENSE_TBD}}), separate from the C-36 plumbing license. California issues specific license classes for a reason — a C-10 license requires passing a trade exam on electrical code, safety, and installation standards. The company name reflects our origins, not our current scope. Our electrical team operates as a licensed electrical contractor and signs work under the C-10 license. Ask for the license number before booking any electrician in the Inland Empire — licensed or not is a meaningful difference.",
-  },
-  {
     question: "What types of electrical work do you handle?",
     answer:
       "Residential electrical across three main categories. Fixtures and installation: lighting, outlets, switches, ceiling fans, smart home wiring, and pool & spa electrical. Power systems: panel upgrades, home rewiring, EV charger installation, generator hookups, and remodeling and new construction wiring. Repairs and safety: electrical troubleshooting, emergency service, safety inspections, and whole-home surge protection. For large commercial systems — three-phase power, commercial switchgear, industrial loads — we focus on residential and small-scale commercial only. Call (951) 246-4337 if you're unsure whether your job fits our scope.",

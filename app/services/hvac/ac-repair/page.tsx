@@ -5,7 +5,7 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "AC Repair Murrieta, CA | 24/7 Cooling Service",
   description:
-    "AC repair in Murrieta, Temecula & the Inland Empire. Same-day diagnostics, refrigerant recharge, capacitor & compressor repair. Call (951) 246-4337 now.",
+    "AC repair in Murrieta, Temecula & the Inland Empire. Same-day diagnostics, refrigerant leak repair, capacitor & compressor service. Call (951) 246-4337 now.",
   openGraph: {
     title: "AC Repair Murrieta, CA | 24/7 Cooling Service | Gardner Plumbing Co.",
     description:
@@ -33,7 +33,7 @@ const faqs = [
   {
     question: "What does a refrigerant leak mean for my AC?",
     answer:
-      "A refrigerant leak means your system cannot transfer heat out of your home efficiently — the result is weak cooling, longer run times, and higher electric bills. Low refrigerant is not a normal part of system operation. A system that needs refrigerant added has a leak somewhere. We locate and repair the leak first, then recharge to manufacturer spec. Simply topping off refrigerant without fixing the leak is a temporary fix that fails again within a season.",
+      "A refrigerant leak means your system cannot transfer heat out of your home efficiently — the result is weak cooling, longer run times, and higher electric bills. Low refrigerant is not a normal part of system operation. A system that needs refrigerant added has a leak somewhere. We locate and repair the leak first, then recharge to manufacturer spec on systems compatible with current refrigerants. Older R-22 units and some legacy systems may need replacement rather than recharge — our technician will confirm compatibility on-site before quoting. Simply topping off refrigerant without fixing the leak is a temporary fix that fails again within a season.",
   },
   {
     question: "My AC is tripping the breaker — is that an emergency?",
@@ -89,7 +89,7 @@ const serviceSchema = {
   "@type": "Service",
   name: "AC Repair",
   description:
-    "Professional AC repair services for residential properties across Murrieta, Temecula, and the Inland Empire. Same-day diagnostics, refrigerant recharge, capacitor and compressor repair.",
+    "Professional AC repair services for residential properties across Murrieta, Temecula, and the Inland Empire. Same-day diagnostics, refrigerant leak repair, capacitor and compressor service.",
   provider: {
     "@type": "HVACBusiness",
     name: "Gardner Plumbing Co.",

@@ -201,12 +201,15 @@ const faqs = [
       "What is included in the spring AC visit under the maintenance plan?",
     answer: (
       <>
-        The spring AC tune-up covers: refrigerant pressure check and recharge if
-        low, coil cleaning (evaporator and condenser), capacitor and contactor
-        testing, electrical connection inspection, thermostat calibration, and
-        airflow measurement at supply registers. If low refrigerant is found, we
-        locate the leak first before recharging — plan members receive the leak
-        detection at no additional charge. See the{" "}
+        The spring AC tune-up covers: refrigerant pressure check (and recharge
+        if low, on systems compatible with current refrigerants), coil cleaning
+        (evaporator and condenser), capacitor and contactor testing, electrical
+        connection inspection, thermostat calibration, and airflow measurement
+        at supply registers. If low refrigerant is found, we locate the leak
+        first before recharging — plan members receive the leak detection at no
+        additional charge. Older R-22 units and some legacy systems may need
+        replacement rather than recharge; the technician will confirm on-site.
+        See the{" "}
         <Link
           href="/services/hvac/ac-maintenance"
           className="text-red-400 hover:text-red-300 underline"
@@ -694,13 +697,10 @@ export function HvacMaintenancePlans() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Over 500 active maintenance agreements cover homes across
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Over 500 active maintenance agreements cover homes across
                 Riverside County — from Temecula to Hemet. An HVAC maintenance
                 plan is separate from a standalone furnace tune-up or AC
                 tune-up. If you only want one system serviced this year, see our

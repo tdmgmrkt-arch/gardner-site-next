@@ -24,16 +24,22 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: '/terms-and-services', priority: 0.3, changeFrequency: 'yearly' as const },
   ];
 
-  // Service pages
-  const servicePages = [
+  // Trade hubs — top of each service silo
+  const tradeHubs = [
     '/services',
+    '/services/hvac',
+    '/services/maintenance-plans',
+    '/services/plumbing/drain-cleaning',
+  ];
+
+  // Plumbing service pages
+  const plumbingPages = [
     '/services/plumbing/emergency-service',
     '/services/plumbing/hydro-jetting',
     '/services/plumbing/gas-lines',
     '/services/plumbing/toilet-installation-and-repair',
     '/services/plumbing/water-filtration-system',
     '/services/plumbing/water-heater-service',
-    '/services/plumbing/drain-cleaning',
     '/services/plumbing/commercial-plumbing',
     '/services/plumbing/piping-and-repiping',
     '/services/plumbing/garbage-disposal-service',
@@ -47,6 +53,48 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/plumbing/no-hot-water',
     '/services/plumbing/backflow-prevention',
     '/services/plumbing/industrial-plumbing',
+  ];
+
+  // HVAC service pages
+  const hvacPages = [
+    '/services/hvac/ac',
+    '/services/hvac/ac-installation',
+    '/services/hvac/ac-repair',
+    '/services/hvac/ac-maintenance',
+    '/services/hvac/heating',
+    '/services/hvac/furnace-installation',
+    '/services/hvac/furnace-repair',
+    '/services/hvac/furnace-maintenance',
+    '/services/hvac/heat-pump-systems',
+    '/services/hvac/mini-split-ac',
+    '/services/hvac/thermostat-installation',
+    '/services/hvac/hvac-maintenance-plans',
+    '/services/hvac/indoor-air-quality',
+    '/services/hvac/air-duct-cleaning',
+    '/services/hvac/air-filtration-systems',
+    '/services/hvac/whole-home-humidifiers',
+    '/services/hvac/whole-home-dehumidifiers',
+  ];
+
+  // Electrical service pages
+  const electricalPages = [
+    '/services/electrical/power',
+    '/services/electrical/repairs',
+    '/services/electrical/fixtures',
+    '/services/electrical/electrical-repairs',
+    '/services/electrical/electrical-panel-upgrade',
+    '/services/electrical/electrical-safety-inspection',
+    '/services/electrical/emergency-electrical',
+    '/services/electrical/ev-charger-installation',
+    '/services/electrical/generator-installation',
+    '/services/electrical/home-rewiring',
+    '/services/electrical/lighting-installation',
+    '/services/electrical/ceiling-fan-installation',
+    '/services/electrical/outlets-and-switches',
+    '/services/electrical/pool-spa-wiring',
+    '/services/electrical/remodeling-electrical',
+    '/services/electrical/smart-home-electrical',
+    '/services/electrical/surge-protection',
   ];
 
   // City-specific drain cleaning pages
@@ -79,6 +127,29 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
   const currentDate = new Date().toISOString();
 
+  const serviceEntry = (url: string, priority: number) => ({
+    url: `${baseUrl}${url}`,
+    lastModified: currentDate,
+    changeFrequency: 'monthly' as const,
+    priority,
+  });
+
+  // Blog posts come straight from the post data so new posts appear automatically.
+  // Each carries its own publish date as lastModified; an unparseable date falls
+  // back to the build date rather than dropping the URL.
+  const blogPostPages = posts.map((post) => {
+    const published = new Date(post.date);
+
+    return {
+      url: `${baseUrl}/blog/${post.slug}`,
+      lastModified: Number.isNaN(published.getTime())
+        ? currentDate
+        : published.toISOString(),
+      changeFrequency: 'yearly' as const,
+      priority: 0.6,
+    };
+  });
+
   return [
     // Core pages
     ...corePages.map((page) => ({
@@ -88,21 +159,19 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: page.priority,
     })),
 
+    // Trade hubs
+    ...tradeHubs.map((url) => serviceEntry(url, 0.9)),
+
     // Service pages
-    ...servicePages.map((url) => ({
-      url: `${baseUrl}${url}`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly' as const,
-      priority: url === '/services' ? 0.9 : 0.8,
-    })),
+    ...plumbingPages.map((url) => serviceEntry(url, 0.8)),
+    ...hvacPages.map((url) => serviceEntry(url, 0.8)),
+    // Electrical routes are intentionally NOT submitted: license 871464 carries C-20
+    // and C-38 but no C-10, so the electrical pages make no licensure claim and are
+    // held out of the sitemap until a C-10 is verified. Array kept for that day.
+    // ...electricalPages.map((url) => serviceEntry(url, 0.8)),
 
     // City-specific pages
-    ...cityDrainCleaningPages.map((url) => ({
-      url: `${baseUrl}${url}`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly' as const,
-      priority: 0.8,
-    })),
+    ...cityDrainCleaningPages.map((url) => serviceEntry(url, 0.8)),
 
     // Plumbing Help hub
     ...plumbingHelpHub.map((page) => ({
@@ -113,28 +182,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     })),
 
     // Plumbing Help scenario pages
-    ...plumbingHelpPages.map((url) => ({
-      url: `${baseUrl}${url}`,
-      lastModified: currentDate,
-      changeFrequency: 'monthly' as const,
-      priority: 0.7,
-    })),
+    ...plumbingHelpPages.map((url) => serviceEntry(url, 0.7)),
 
-    // Blog posts come straight from the post data so new posts appear automatically.
-    // Each carries its own publish date as lastModified; an unparseable date falls
-    // back to the build date rather than dropping the URL.
-    ...posts.map((post) => {
-      const published = new Date(post.date);
-
-      return {
-        url: `${baseUrl}/blog/${post.slug}`,
-        lastModified: Number.isNaN(published.getTime())
-          ? currentDate
-          : published.toISOString(),
-        changeFrequency: 'yearly' as const,
-        priority: 0.6,
-      };
-    }),
+    // Blog posts
+    ...blogPostPages,
 
     // AI agent discovery
     {

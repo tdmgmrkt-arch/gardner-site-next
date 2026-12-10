@@ -131,10 +131,10 @@ const services = [
     icon: Wrench,
     title: "Heat Pump Repair & Service",
     description:
-      "Already have a heat pump that isn't heating or cooling properly? Our technicians diagnose refrigerant issues, reversing valve failures, and electrical faults.",
+      "Already have a heat pump that isn't heating or cooling properly? Our technicians diagnose refrigerant issues, reversing valve failures, and electrical faults. Refrigerant recharge is available on systems compatible with current refrigerants; older units may need replacement.",
     features: [
       "Reversing Valve Diagnosis",
-      "Refrigerant Recharge",
+      "Refrigerant Recharge (compatible systems)",
       "Defrost Board Testing",
       "Capacitor & Contactor Repair",
     ],
@@ -664,13 +664,10 @@ export function HeatPumpSystems() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our HVAC team has installed over 100 heat pump systems across
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our HVAC team has installed over 100 heat pump systems across
                 Riverside County — including standard split systems, ductless
                 units, and heat pump upgrades from gas furnaces. Many Inland
                 Empire homeowners replace both their aging AC and furnace with a

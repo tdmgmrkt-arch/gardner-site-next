@@ -174,27 +174,6 @@ const benefits = [
 
 const faqs = [
   {
-    question:
-      'Your name says "Plumbing" — are you actually licensed to do electrical work?',
-    answer: (
-      <>
-        Yes. Gardner Plumbing Co. holds a California CSLB C-10 (Electrical)
-        contractor license (license number{" "}
-        <span className="text-yellow-400 font-semibold">
-          &#123;&#123;CSLB_C10_LICENSE_TBD&#125;&#125;
-        </span>
-        ), separate from the C-36 plumbing license. California issues specific
-        license classes for a reason — a C-10 license requires passing a trade
-        exam on electrical code, safety, and installation standards. The company
-        name reflects our origins, not our current scope. Our electrical team
-        operates as a licensed electrical contractor and signs work under the
-        C-10 license. Ask for the license number before
-        booking any electrician in the Inland Empire — licensed or not is a
-        meaningful difference.
-      </>
-    ),
-  },
-  {
     question: "What types of electrical work do you handle?",
     answer: (
       <>
@@ -677,13 +656,9 @@ export function ElectricalHub() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed electrical contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C10_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our electrical team has completed over 2,200 jobs across
+                Gardner Plumbing Co. is a licensed California contractor serving Murrieta,
+                Temecula, Menifee, and the greater Inland Empire (CSLB #1073177 &mdash;
+                C-36 Plumbing, B General Building, C-4 Boiler and Hot Water Heating). Our electrical team has completed over 2,200 jobs across
                 Riverside County — from panel upgrades in Hemet to EV charger
                 installations in Wildomar. Every job is quoted upfront and
                 completed by a licensed electrician — not a subcontractor.

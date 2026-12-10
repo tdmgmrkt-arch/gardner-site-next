@@ -123,10 +123,10 @@ const services = [
     icon: Wrench,
     title: "Mini Split Repair & Service",
     description:
-      "Error codes, loss of cooling, drainage issues, or refrigerant leaks — our technicians diagnose and repair all major mini split brands including Mitsubishi, Daikin, and LG.",
+      "Error codes, loss of cooling, drainage issues, or refrigerant leaks — our technicians diagnose and repair all major mini split brands including Mitsubishi, Daikin, and LG. Refrigerant recharge is available on systems compatible with current refrigerants; older units may need replacement.",
     features: [
       "Error Code Diagnostics",
-      "Refrigerant Recharge",
+      "Refrigerant Recharge (compatible systems)",
       "Drain Line Service",
       "Remote & Control Board Repair",
     ],
@@ -679,13 +679,10 @@ export function MiniSplitAc() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed HVAC contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C20_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our HVAC technicians have installed over 200 ductless mini
+                HVAC services are provided by Gardner Company Inc., a licensed California
+                HVAC contractor serving Murrieta, Temecula, Menifee, and the greater
+                Inland Empire (CSLB License 871464 &mdash; C-20 Warm-Air Heating,
+                Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our HVAC technicians have installed over 200 ductless mini
                 split systems across Riverside County — from single-zone garage
                 conversions in Canyon Lake to 4-zone commercial installs in
                 Menifee. If you&apos;re comparing ductless vs. central air, see

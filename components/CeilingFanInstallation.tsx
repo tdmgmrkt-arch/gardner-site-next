@@ -673,13 +673,9 @@ export function CeilingFanInstallation() {
               </h2>
 
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                Gardner Plumbing Co. is a licensed electrical contractor serving
-                Murrieta, Temecula, Menifee, and the greater Inland Empire (CA
-                Contractor&apos;s License{" "}
-                <span className="text-yellow-400 font-semibold">
-                  &#123;&#123;CSLB_C10_LICENSE_TBD&#125;&#125;
-                </span>
-                ). Our electricians have installed over 400 ceiling fans across
+                Gardner Plumbing Co. is a licensed California contractor serving Murrieta,
+                Temecula, Menifee, and the greater Inland Empire (CSLB #1073177 &mdash;
+                C-36 Plumbing, B General Building, C-4 Boiler and Hot Water Heating). Our electricians have installed over 400 ceiling fans across
                 Riverside County — replacements in Canyon Lake, new-box installs
                 in Menifee tract homes, and outdoor patio fans in Temecula and
                 Lake Elsinore. We know what each ceiling type requires before we
