@@ -40,7 +40,7 @@ const faqs = [
   {
     question: "How much does an emergency electrician cost in Murrieta?",
     answer:
-      "Emergency electrical service carries an after-hours rate above standard daytime pricing — this is standard across licensed electrical contractors in Riverside County. We quote the emergency service rate before dispatch so there are no surprises on the invoice. The exact rate depends on time of call, day of week, and nature of the work. For comparison: the cost of an emergency call is far lower than the cost of a fire caused by an ignored electrical fault. Call (951) 246-4337 and we give you the rate upfront.",
+      "Emergency electrical service carries an after-hours rate above standard daytime pricing — this is standard for after-hours electrical work in Riverside County. We quote the emergency service rate before dispatch so there are no surprises on the invoice. The exact rate depends on time of call, day of week, and nature of the work. For comparison: the cost of an emergency call is far lower than the cost of a fire caused by an ignored electrical fault. Call (951) 246-4337 and we give you the rate upfront.",
   },
   {
     question: "Do Inland Empire summer storms cause electrical emergencies?",

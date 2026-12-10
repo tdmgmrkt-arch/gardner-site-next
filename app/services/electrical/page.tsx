@@ -5,12 +5,12 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "Murrieta Electrician | Inland Empire",
   description:
-    "Licensed electrical contractor serving Murrieta, Temecula & the Inland Empire. Panels, EV chargers, lighting, repairs & 24/7 emergency electrical. Call (951) 246-4337.",
+    "Residential electrical services in Murrieta, Temecula & the Inland Empire. Panels, EV chargers, lighting, repairs & 24/7 emergency electrical. Call (951) 246-4337.",
   openGraph: {
     title:
       "Electrical Contractor Inland Empire | Murrieta Electrician | Gardner Plumbing Co.",
     description:
-      "Complete electrical services across Murrieta and the Inland Empire. Licensed electricians, upfront pricing, 24/7 emergency line. Call (951) 246-4337.",
+      "Complete electrical services across Murrieta and the Inland Empire. Upfront pricing, 24/7 emergency line. Call (951) 246-4337.",
     url: "https://gardnerplumbingco.com/services/electrical",
   },
   alternates: {

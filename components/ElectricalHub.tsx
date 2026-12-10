@@ -293,7 +293,7 @@ export function ElectricalHub() {
               <div className="inline-flex items-center gap-3 mb-8 px-6 py-3 bg-gradient-to-r from-red-600/20 to-red-500/20 rounded-full border border-red-500/30 backdrop-blur-sm">
                 <Zap className="h-5 w-5 text-red-400" />
                 <span className="text-red-400 font-semibold text-sm uppercase tracking-wider">
-                  Licensed Electrical Contractor
+                  Residential Electrical Services
                 </span>
               </div>
 
@@ -309,7 +309,7 @@ export function ElectricalHub() {
               </p>
 
               <p className="text-xl text-gray-300 mb-8 leading-relaxed max-w-xl">
-                One licensed electrical contractor for fixtures, power upgrades,
+                One call for fixtures, power upgrades,
                 and electrical repairs — serving Murrieta, Temecula, Menifee,
                 and all of Riverside County.
               </p>
@@ -369,7 +369,7 @@ export function ElectricalHub() {
                     </div>
                     <div>
                       <div className="text-white font-bold text-sm">
-                        Licensed Electrical Contractor
+                        Residential Electrical Services
                       </div>
                       <div className="text-gray-300 text-xs">
                         Murrieta &amp; Inland Empire
@@ -552,7 +552,7 @@ export function ElectricalHub() {
                     "Wiring that meets current NEC code — not the 1990s standard the house was built to",
                     "A whole-home surge protector standing between your electronics and the next SCE grid event",
                     "Pool, spa, and outdoor electrical that meets NEC Article 680 bonding and GFCI requirements",
-                    "One licensed electrical contractor who signed the work — no gray-market installs",
+                    "Work that is permitted, inspected, and signed off — no gray-market installs",
                   ].map((item, idx) => (
                     <div key={idx} className="flex items-start gap-3">
                       <CheckCircle className="h-5 w-5 text-green-400 mt-1 flex-shrink-0" />
@@ -660,8 +660,8 @@ export function ElectricalHub() {
                 Temecula, Menifee, and the greater Inland Empire (CSLB #1073177 &mdash;
                 C-36 Plumbing, B General Building, C-4 Boiler and Hot Water Heating). Our electrical team has completed over 2,200 jobs across
                 Riverside County — from panel upgrades in Hemet to EV charger
-                installations in Wildomar. Every job is quoted upfront and
-                completed by a licensed electrician — not a subcontractor.
+                installations in Wildomar. Every job is quoted upfront, and we
+                tell you who will be performing the work before it begins.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
