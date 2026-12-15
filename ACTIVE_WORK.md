@@ -1,10 +1,43 @@
 # Gardner Plumbing — Active Work Log
 
-_Last updated: 2026-07-24_
+_Last updated: 2026-12-15_
 
 ---
 
 ## In Progress
+
+- **TRENCHLESS / PIPE BURSTING CLUSTER — SHIPPED TO PRODUCTION (2026-12-15).** Merge
+  `2eacf68` pushed to `origin/main`; Vercel deployed. Delivers the TD Marketing Group
+  pipe bursting SEO brief: **26 new pages** — 6 core service pages
+  (`trenchless-sewer-repair` hub, `pipe-bursting`, `trenchless-sewer-replacement`,
+  `sewer-camera-inspection`, `sewer-line-repair`, `sewer-line-replacement`), 9 city
+  landing pages, 4 decision guides, 7 articles. Blog 78 → 89 posts. 8 generated images
+  in `public/trenchless/`. Nav + sitemap wired; `sewer-and-septic` de-conflicted to feed
+  the new children. Architecture and every scope decision recorded in
+  `seo/trenchless-cluster-architecture.md`.
+  - **Scope cut 38 → 26.** Eight of the brief's proposed cities sit outside the approved
+    20-city service area (Winchester, Sun City, French Valley, Fallbrook, Canyon Hills,
+    Woodcrest, Mead Valley, Anza, Pala, Valley Center). Wildomar and Canyon Lake also
+    excluded — the brief lists them Tier 1 and legacy `*-drain-cleaning` pages exist for
+    them, but neither is on the trimmed list. **That legacy inconsistency is still open.**
+  - **No pipe bursting price anywhere** — client has not supplied one. The cost guide
+    explains what moves the estimate instead; a figure slots in without a rewrite.
+  - **City pages differentiate on housing era**, not project evidence, because none was
+    supplied. Riverside/Hemet (clay, Orangeburg) vs Moreno Valley (ABS/PVC, bellies).
+    **Worth having the crew sanity-check `data/trenchlessCities.ts`.**
+  - Two pre-existing bugs fixed: dead `public/sitemap.xml` from Oct 2025 shadowing the
+    dynamic route (500 in dev); and every blog post rendering a **doubled brand suffix**
+    in its title tag — one-line fix in `app/blog/[slug]/page.tsx` corrected all 89.
+
+- **REPO HYGIENE RESOLVED (2026-12-15).** Was 14 local branches (9 already merged), a
+  stale worktree from an abandoned session holding a branch hostage, and ~77 uncommitted
+  files on a branch that was behind main — which made `git checkout` refuse outright.
+  Now 3 branches, 1 worktree, clean tree. Nothing deleted: recovery tags
+  `snapshot/pre-cleanup-2026-12-15`, `archive/thanksgiving-banner`,
+  `archive/licensure-cleanup`, `archive/licence-per-trade-pre-restack`.
+  **`archive/licensure-cleanup` was a trap** — the superseded first approach, which would
+  have reverted HVAC pages from 871464 back to the plumbing licence. Never merge it.
+  Thanksgiving closure banner removed entirely (hardcoded Nov 26–29, already expired).
 
 - **52-Post Blog Series — ALL 4 BATCHES COMPLETE in local repo (2026-07-24).** 52 total posts added to `data/blogPosts.ts` spanning May 20 2025 → July 24 2026 (evenly spaced ~8-day cadence with 8 seasonal pins). Build clean at 160/160 static pages. All posts hit min 3 internal + 1 external link floor (Batch 2 initially shipped 7 under-spec, backfilled same session; Batch 3 initially shipped ~700-word posts, expanded same session to 900–1,050). All 52 `/public/blog/<slug>.webp` images sourced from Pexels + sharp-converted, all under 300 KB. Blog listing + BlogSection now sort by date desc (fixed `components/Blog.tsx` + `components/BlogSection.tsx`). 3 posts were written from scratch to fill PDF content gaps (Summer Tips, Water Pressure Problems, Spring Checklist) + 1 re-angled (Red Flags vs the batch-1 "How to Choose"). **Loose ends:** (1) batch-1 posts `repair-vs-replace-leaky-faucet` + `understanding-home-plumbing-system` still have 0 external links; (2) 8 batch-4 posts run 1,100–1,532 words (over target ceiling, accepted as substantive); (3) leftover utility `scripts/download-batch4-images.mjs` can be deleted. **NOT yet committed.**
 
@@ -19,6 +52,21 @@ _Last updated: 2026-07-24_
 
 - **HVAC Phase 1 — page builds COMPLETE (2026-06-12).** All 18 HVAC pages built and live in local repo (1 vertical hub + 3 sub-hubs + 14 leaves). Real hero image live on AC Repair (`/public/acrepairhero.webp`); 17 other pages have visible Gemini prompt placeholders ready for user to generate. NOT yet committed.
 - **Electrical Phase 1 — page builds pending.** 18 stub routes live, awaiting same pipeline that just finished for HVAC.
+
+## Up Next — Trenchless Phase 6 Blockers
+
+- **Commercial trenchless sewer — offered?** UNANSWERED as of 2026-12-15. Page not built.
+- **Trenchless water line replacement — offered?** UNANSWERED. Page not built.
+- **CIPP lining — CONFIRMED offered** (Kenneth, 2026-12-15). `/services/plumbing/sewer-pipe-lining`
+  is approved to build and is the only Phase 6 page not blocked. Consistent with
+  `/transparent-pricing`, which already advertises CIPP at $80–$250/ft.
+- **Pipe bursting pricing** — per-foot and typical total. Strengthens 2 guides; blocks nothing.
+- **Verified project evidence** — city, camera finding, method, restoration, photos. Every
+  service and city page has a null-gated `PROJECT_EXAMPLE` slot waiting. Biggest single
+  improvement available to what already shipped.
+- **Electrical sitemap decision** — the uncommitted `app/sitemap.ts` change on
+  `feat/gpc-rebrand-announcement` re-enables the 18 electrical routes. Tied to the
+  B&P 7057(b) subcontracting finding. NOT merged; needs an explicit call.
 
 ## Up Next — Phase 2 Blockers
 
