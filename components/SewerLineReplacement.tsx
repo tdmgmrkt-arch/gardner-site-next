@@ -28,6 +28,8 @@ import {
   FileText,
   Clock,
 } from "lucide-react";
+import { TrenchlessRelatedReading } from "./TrenchlessRelatedReading";
+import { trenchlessReading } from "@/data/trenchlessReading";
 import { TrenchlessServiceAreaGrid } from "./TrenchlessServiceAreaGrid";
 import { approvedPricing } from "@/data/trenchlessCluster";
 
@@ -848,6 +850,10 @@ export function SewerLineReplacement() {
           </div>
         </div>
       </section>
+
+      <TrenchlessRelatedReading
+        items={trenchlessReading["sewer-line-replacement"]}
+      />
 
       {/* ── Final CTA ── */}
       <section className="py-16 sm:py-20 relative overflow-hidden">

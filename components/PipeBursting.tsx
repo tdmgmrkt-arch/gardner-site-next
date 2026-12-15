@@ -28,6 +28,8 @@ import {
   Droplets,
   Clock,
 } from "lucide-react";
+import { TrenchlessRelatedReading } from "./TrenchlessRelatedReading";
+import { trenchlessReading } from "@/data/trenchlessReading";
 import { TrenchlessServiceAreaGrid } from "./TrenchlessServiceAreaGrid";
 import { estimateFactors } from "@/data/trenchlessCluster";
 
@@ -924,6 +926,10 @@ export function PipeBursting() {
           </div>
         </div>
       </section>
+
+      <TrenchlessRelatedReading
+        items={trenchlessReading["pipe-bursting"]}
+      />
 
       {/* ── Final CTA ── */}
       <section className="py-16 sm:py-20 relative overflow-hidden">

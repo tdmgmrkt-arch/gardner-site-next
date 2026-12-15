@@ -28,6 +28,8 @@ import {
   Droplets,
   Clock,
 } from "lucide-react";
+import { TrenchlessRelatedReading } from "./TrenchlessRelatedReading";
+import { cityReading } from "@/data/trenchlessReading";
 import { TrenchlessServiceAreaGrid } from "./TrenchlessServiceAreaGrid";
 import { approvedPricing } from "@/data/trenchlessCluster";
 import type { TrenchlessCity } from "@/data/trenchlessCities";
@@ -751,6 +753,8 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
           </div>
         </div>
       </section>
+
+      <TrenchlessRelatedReading items={cityReading} />
 
       {/* ── Final CTA ── */}
       <section className="py-16 sm:py-20 relative overflow-hidden">
