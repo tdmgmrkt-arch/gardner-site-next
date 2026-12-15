@@ -28,6 +28,7 @@ import {
   Droplets,
   Clock,
 } from "lucide-react";
+import { TrenchlessServiceAreaGrid } from "./TrenchlessServiceAreaGrid";
 import { approvedPricing } from "@/data/trenchlessCluster";
 import type { TrenchlessCity } from "@/data/trenchlessCities";
 
@@ -600,6 +601,44 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
               City of {city.name} official website
             </a>
           </div>
+        </div>
+      </section>
+
+      {/* ── Service Areas ── nearby cities with their own trenchless page */}
+      <section
+        id="service-area"
+        className="py-16 sm:py-20 relative overflow-hidden"
+      >
+        <div className="absolute inset-0">
+          <div
+            className="absolute inset-0"
+            style={{
+              background: `
+                radial-gradient(ellipse at bottom, #374151 0%, #1f2937 50%, #111827 100%),
+                linear-gradient(135deg, #2c2c2c 0%, #374151 50%, #1f2937 100%)
+              `,
+            }}
+          />
+        </div>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          <div className="text-center mb-12">
+            <div className="inline-flex items-center gap-3 mb-8 px-6 py-3 bg-gradient-to-r from-blue-600/20 to-blue-500/20 rounded-full border border-blue-500/30 backdrop-blur-sm">
+              <MapPin className="h-5 w-5 text-blue-400" />
+              <span className="text-blue-400 font-semibold text-sm uppercase tracking-wider">
+                Service Areas
+              </span>
+            </div>
+            <h2 className="text-3xl sm:text-4xl font-bold text-white mb-6 drop-shadow-lg">
+              We Also Cover These Nearby Cities
+            </h2>
+            <p className="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
+              We dispatch from Murrieta across 20 cities in Riverside County and
+              neighboring communities. Cities marked below have their own
+              trenchless page.
+            </p>
+          </div>
+
+          <TrenchlessServiceAreaGrid currentCity={city.name} />
         </div>
       </section>
 

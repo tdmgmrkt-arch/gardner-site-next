@@ -28,11 +28,8 @@ import {
   Clock,
   Home,
 } from "lucide-react";
-import {
-  serviceAreas,
-  cityLinks,
-  approvedPricing,
-} from "@/data/trenchlessCluster";
+import { TrenchlessServiceAreaGrid } from "./TrenchlessServiceAreaGrid";
+import { approvedPricing } from "@/data/trenchlessCluster";
 
 // ─── Image prompts (seo/trenchless-image-prompts/phase-2-supporting-services.md) ───
 
@@ -707,37 +704,7 @@ export function SewerCameraInspection() {
             </p>
           </div>
 
-          <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-4">
-            {serviceAreas.map((area) => {
-              const href = cityLinks[area];
-              const tile = (
-                <>
-                  <MapPin className="h-6 w-6 text-blue-400 mx-auto mb-2" />
-                  <span className="text-white font-medium">{area}</span>
-                </>
-              );
-
-              return href ? (
-                <a
-                  key={area}
-                  href={href}
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  aria-label={`Visit the official website for ${area}`}
-                  className="glassmorphism-dark rounded-xl p-4 border border-white/10 text-center hover:border-blue-500/30 transition-all duration-300 hover-lift block"
-                >
-                  {tile}
-                </a>
-              ) : (
-                <div
-                  key={area}
-                  className="glassmorphism-dark rounded-xl p-4 border border-white/10 text-center"
-                >
-                  {tile}
-                </div>
-              );
-            })}
-          </div>
+          <TrenchlessServiceAreaGrid />
         </div>
       </section>
 
