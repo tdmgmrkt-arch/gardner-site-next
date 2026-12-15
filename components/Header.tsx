@@ -57,6 +57,11 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
     "Pipe Bursting": "/services/plumbing/pipe-bursting",
     "Trenchless Replacement":
       "/services/plumbing/trenchless-sewer-replacement",
+    "Sewer Camera Inspection":
+      "/services/plumbing/sewer-camera-inspection",
+    "Sewer Line Repair": "/services/plumbing/sewer-line-repair",
+    "Sewer Line Replacement":
+      "/services/plumbing/sewer-line-replacement",
     "Maintenance Plans": "/services/maintenance-plans",
     "Industrial Plumbing": "/services/plumbing/industrial-plumbing",
     "Backflow Prevention": "/services/plumbing/backflow-prevention",
@@ -762,6 +767,9 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
                                         { name: "Trenchless Sewer & Pipe Services", desc: "No-dig sewer repair" },
                                         { name: "Pipe Bursting", desc: "Full-run replacement" },
                                         { name: "Trenchless Replacement", desc: "Compare your options" },
+                                        { name: "Sewer Camera Inspection", desc: "See inside the line" },
+                                        { name: "Sewer Line Repair", desc: "Diagnose repeat backups" },
+                                        { name: "Sewer Line Replacement", desc: "Trench or trenchless" },
 
                                         // Preventive / Specialty
                                         { name: "Backflow Prevention", desc: "Protecting water supply" },

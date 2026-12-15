@@ -122,6 +122,7 @@ const emergencyReasons = [
     {
       icon: Camera,
       title: "Sewer Camera Inspection",
+      href: "/services/plumbing/sewer-camera-inspection",
       description: "Pinpoint the exact cause of sewer problems with our high-definition camera inspections.",
       features: ["Non-Invasive", "Locate Blockages", "Assess Pipe Health", "Accurate Diagnosis"]
     },
@@ -145,6 +146,20 @@ const emergencyReasons = [
       href: "/services/plumbing/trenchless-sewer-repair",
       description: "Sewer repair and replacement worked through compact access pits instead of a trench down the yard — where the camera inspection shows your line qualifies.",
       features: ["Access Pits, Not a Trench", "Landscaping Usually Intact", "Pipe Bursting & Lining", "Camera Inspection First"]
+    },
+    {
+      icon: Wrench,
+      title: "Sewer Line Repair",
+      href: "/services/plumbing/sewer-line-repair",
+      description: "Repeated main line backups have a cause. We investigate why it keeps happening before recommending a repair — or telling you it needs more than that.",
+      features: ["Camera Before a Quote", "Repair vs. Replace Call", "Spot Repairs", "30-Day Callback Guarantee"]
+    },
+    {
+      icon: Wrench,
+      title: "Sewer Line Replacement",
+      href: "/services/plumbing/sewer-line-replacement",
+      description: "When a lateral has reached the end of its life, we compare open excavation against trenchless and give you an itemised written quote for whichever fits.",
+      features: ["Trench or Trenchless", "Permit Coordination", "Restoration Scope in Writing", "Published Pricing"]
     }
   ];
 

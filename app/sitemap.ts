@@ -58,6 +58,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/plumbing/trenchless-sewer-repair',
     '/services/plumbing/pipe-bursting',
     '/services/plumbing/trenchless-sewer-replacement',
+    // Phase 2 — supporting services
+    '/services/plumbing/sewer-camera-inspection',
+    '/services/plumbing/sewer-line-repair',
+    '/services/plumbing/sewer-line-replacement',
   ];
 
   // HVAC service pages
