@@ -65,6 +65,15 @@
         ],
         "createdAt": "2026-12-15T19:37:10.408Z",
         "reason": "Matches the site-wide Gardner heading treatment used on every existing service page; deviating would make the trenchless pages inconsistent with the plumbing silo"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "components/SewerPipeLining.tsx"
+        ],
+        "createdAt": "2026-12-15T22:48:07.764Z",
+        "reason": "Matches the site-wide Gardner heading treatment used on every existing service page; deviating would make this page inconsistent with the plumbing silo"
       }
     ]
   }
