@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "components/TrenchlessSewerRepair.tsx"
+        ],
+        "createdAt": "2026-12-15T17:27:13.189Z",
+        "reason": "Matches the site-wide Gardner heading treatment used on every existing service page (HeatPumpSystems.tsx, SewerSeptic.tsx, 70+ others); deviating would make the new trenchless pages inconsistent with the plumbing silo"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "components/PipeBursting.tsx"
+        ],
+        "createdAt": "2026-12-15T17:30:54.418Z",
+        "reason": "Matches the site-wide Gardner heading treatment used on every existing service page; deviating would make the new trenchless pages inconsistent with the plumbing silo"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "components/TrenchlessSewerReplacement.tsx"
+        ],
+        "createdAt": "2026-12-15T17:34:20.893Z",
+        "reason": "Matches the site-wide Gardner heading treatment used on every existing service page; deviating would make the new trenchless pages inconsistent with the plumbing silo"
+      }
+    ]
+  }
+}
