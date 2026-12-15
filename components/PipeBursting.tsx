@@ -37,15 +37,6 @@ import {
 
 // ─── Image prompts (sourced from seo/trenchless-image-prompts/phase-1-core-trio.md) ───
 
-const HERO_PROMPT =
-  "Photo of two plumbing technicians working at a compact rectangular access pit cut into a residential side yard, roughly four feet long. One technician stands in the pit guiding a length of black HDPE pipe downward; the other kneels at the edge of the pit. The surrounding lawn and hardscape are undisturbed, with plywood and a tarp protecting the grass at the pit edge. Equipment is out of frame or obscured behind the standing technician. Both wear light gray button-up work shirts with a red patch on the left chest, navy work pants, dark navy ball caps, black work boots. Stucco wall and drought-tolerant landscaping behind, hard midday directional sunlight. Documentary photography, 35mm equivalent lens. Style and likeness of attached reference image.";
-
-const HERO_NEGATIVE =
-  "no long open trench, no visible equipment branding or model names, no hi-vis vest, no hard hat, no white lab coat, no heavy excavator in frame, no text overlay, no watermark, no cartoon, no destroyed or torn-up lawn, no mud pit, no standing sewage";
-
-const HERO_REF =
-  "Attach the two real Gardner team reference photos (provided 2026-06-12) — uniform & likeness reference. Don't describe face, age, or ethnicity.";
-
 const BEFORE_AFTER_PROMPT =
   "Split-scene photograph, single frame divided at vertical center, seamless lighting match across both halves. LEFT HALF: a section of old clay sewer pipe lying on soil, cracked along its length with fine tree roots threading through the joint, dirt-stained and deteriorated. RIGHT HALF: a section of new black HDPE pipe of the same diameter, clean, continuous, no joints visible. Straight-on 35mm lens, no people, no hands, technical documentation style, neutral daylight, plain soil background on both halves.";
 
@@ -328,18 +319,17 @@ export function PipeBursting() {
             </div>
 
             <div className="relative group animate-slide-up">
-              <ImagePromptPlaceholder
-                slot="hero"
-                aspectRatio="5 / 3"
-                targetWidth={1000}
-                targetHeight={600}
-                targetFileName="trenchless/pipe-bursting-hero.webp"
-                prompt={HERO_PROMPT}
-                negativePrompt={HERO_NEGATIVE}
-                referenceImageNote={HERO_REF}
-                altText="Gardner Plumbing Co. crew pulling new HDPE pipe through a compact access pit during a pipe bursting sewer replacement, with the surrounding lawn intact"
-                className="w-full h-[400px] lg:h-[500px] rounded-3xl"
-              />
+              <div className="relative overflow-hidden rounded-3xl shadow-luxury hover:shadow-2xl transition-all duration-500">
+                <Image
+                  src="/trenchless/pipe-bursting-hero.webp"
+                  alt="Gardner Plumbing Co. crew pulling new HDPE pipe through a compact access pit during a pipe bursting sewer replacement, with the surrounding lawn intact"
+                  width={1000}
+                  height={600}
+                  priority
+                  className="w-full h-[400px] lg:h-[500px] object-cover rounded-3xl"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl"></div>
+              </div>
             </div>
           </div>
         </div>
