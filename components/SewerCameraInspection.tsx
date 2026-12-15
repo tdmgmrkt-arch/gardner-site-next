@@ -28,7 +28,6 @@ import {
   Clock,
   Home,
 } from "lucide-react";
-import { ImagePromptPlaceholder } from "./ImagePromptPlaceholder";
 import {
   serviceAreas,
   cityLinks,
@@ -36,12 +35,6 @@ import {
 } from "@/data/trenchlessCluster";
 
 // ─── Image prompts (seo/trenchless-image-prompts/phase-2-supporting-services.md) ───
-
-const FINDINGS_PROMPT =
-  "Split-scene image, single frame divided at vertical center, matched lighting. LEFT HALF: camera view inside a sewer pipe showing fine tree roots entering through a cracked joint, dark pipe wall, realistic inspection-camera look with slight fisheye. RIGHT HALF: camera view inside a clean, clear pipe of the same diameter with an unobstructed run into the distance. Technical documentation style, no people, no hands.";
-
-const FINDINGS_NEGATIVE =
-  "no people, no hands, no text overlay, no split-screen border artifact, no graphic waste, no watermark, no cartoon, no mismatched lighting between halves";
 
 /** Verified job for this page — see seo/trenchless-cluster-architecture.md §8. */
 const PROJECT_EXAMPLE: {
@@ -496,17 +489,15 @@ export function SewerCameraInspection() {
                 </div>
               </div>
               <div>
-                <ImagePromptPlaceholder
-                  slot="before-after"
-                  aspectRatio="2 / 1"
-                  targetWidth={800}
-                  targetHeight={400}
-                  targetFileName="trenchless/sewer-camera-inspection-findings.webp"
-                  prompt={FINDINGS_PROMPT}
-                  negativePrompt={FINDINGS_NEGATIVE}
-                  altText="Side-by-side sewer camera views showing root intrusion at a cracked joint before service and a clear unobstructed pipe after"
-                  className="w-full h-64 rounded-2xl"
-                />
+                <div className="relative overflow-hidden rounded-2xl border border-white/10 shadow-luxury w-full h-64">
+                  <Image
+                    src="/trenchless/sewer-camera-inspection-findings.webp"
+                    alt="Side-by-side sewer camera views showing root intrusion at a cracked joint before service and a clear unobstructed pipe after"
+                    width={800}
+                    height={400}
+                    className="absolute inset-0 w-full h-full object-cover rounded-2xl"
+                  />
+                </div>
               </div>
             </div>
           </div>

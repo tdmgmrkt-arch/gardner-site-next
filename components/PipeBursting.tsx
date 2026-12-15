@@ -28,7 +28,6 @@ import {
   Droplets,
   Clock,
 } from "lucide-react";
-import { ImagePromptPlaceholder } from "./ImagePromptPlaceholder";
 import {
   serviceAreas,
   cityLinks,
@@ -36,12 +35,6 @@ import {
 } from "@/data/trenchlessCluster";
 
 // ─── Image prompts (sourced from seo/trenchless-image-prompts/phase-1-core-trio.md) ───
-
-const BEFORE_AFTER_PROMPT =
-  "Split-scene photograph, single frame divided at vertical center, seamless lighting match across both halves. LEFT HALF: a section of old clay sewer pipe lying on soil, cracked along its length with fine tree roots threading through the joint, dirt-stained and deteriorated. RIGHT HALF: a section of new black HDPE pipe of the same diameter, clean, continuous, no joints visible. Straight-on 35mm lens, no people, no hands, technical documentation style, neutral daylight, plain soil background on both halves.";
-
-const BEFORE_AFTER_NEGATIVE =
-  "no people, no hands, no text overlay, no split-screen border line artifact, no mismatched lighting between halves, no watermark, no cartoon, no brand markings on pipe, no visible sewage or waste";
 
 /**
  * Verified pipe bursting job for this page.
@@ -514,17 +507,15 @@ export function PipeBursting() {
                 </div>
               </div>
               <div>
-                <ImagePromptPlaceholder
-                  slot="before-after"
-                  aspectRatio="2 / 1"
-                  targetWidth={800}
-                  targetHeight={400}
-                  targetFileName="trenchless/pipe-bursting-before-after.webp"
-                  prompt={BEFORE_AFTER_PROMPT}
-                  negativePrompt={BEFORE_AFTER_NEGATIVE}
-                  altText="Before and after comparison showing cracked root-intruded clay sewer pipe beside the new continuous HDPE pipe that replaces it during pipe bursting"
-                  className="w-full h-64 rounded-2xl"
-                />
+                <div className="relative overflow-hidden rounded-2xl border border-white/10 shadow-luxury w-full h-64">
+                  <Image
+                    src="/trenchless/pipe-bursting-before-after.webp"
+                    alt="Before and after comparison showing cracked root-intruded clay sewer pipe beside the new continuous HDPE pipe that replaces it during pipe bursting"
+                    width={800}
+                    height={400}
+                    className="absolute inset-0 w-full h-full object-cover rounded-2xl"
+                  />
+                </div>
               </div>
             </div>
           </div>
