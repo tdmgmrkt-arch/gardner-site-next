@@ -56,6 +56,15 @@
         ],
         "createdAt": "2026-12-15T18:12:22.956Z",
         "reason": "Matches the site-wide Gardner heading treatment used on every existing service page; deviating would make the trenchless pages inconsistent with the plumbing silo"
+      },
+      {
+        "rule": "gradient-text",
+        "value": "*",
+        "files": [
+          "components/TrenchlessCityPage.tsx"
+        ],
+        "createdAt": "2026-12-15T19:37:10.408Z",
+        "reason": "Matches the site-wide Gardner heading treatment used on every existing service page; deviating would make the trenchless pages inconsistent with the plumbing silo"
       }
     ]
   }

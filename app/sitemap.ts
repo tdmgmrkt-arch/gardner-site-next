@@ -64,6 +64,20 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/plumbing/sewer-line-replacement',
   ];
 
+  // Trenchless city landing pages — Phase 3. Nine cities drawn from the
+  // approved 20-city service area; the brief's other proposals sit outside it.
+  const trenchlessCityPages = [
+    '/services/plumbing/temecula-trenchless-sewer-repair',
+    '/services/plumbing/menifee-trenchless-sewer-repair',
+    '/services/plumbing/lake-elsinore-trenchless-sewer-repair',
+    '/services/plumbing/perris-trenchless-sewer-repair',
+    '/services/plumbing/hemet-trenchless-sewer-repair',
+    '/services/plumbing/san-jacinto-trenchless-sewer-repair',
+    '/services/plumbing/corona-trenchless-sewer-repair',
+    '/services/plumbing/riverside-trenchless-sewer-repair',
+    '/services/plumbing/moreno-valley-trenchless-sewer-repair',
+  ];
+
   // HVAC service pages
   const hvacPages = [
     '/services/hvac/ac',
@@ -181,6 +195,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
 
     // City-specific pages
     ...cityDrainCleaningPages.map((url) => serviceEntry(url, 0.8)),
+    ...trenchlessCityPages.map((url) => serviceEntry(url, 0.8)),
 
     // Plumbing Help hub
     ...plumbingHelpHub.map((page) => ({
