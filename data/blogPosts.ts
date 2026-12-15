@@ -4009,7 +4009,7 @@ export const posts: Post[] = [
     readTime: "6 min read",
     image: "/blog/trenchless-sewer-repair-lining-vs-bursting.webp",
     excerpt:
-      "Mostly, yes — but not entirely, and anyone promising zero excavation is overselling it. Here is what trenchless actually digs, and what decides whether your line qualifies.",
+      "Mostly, yes — but not entirely. Here is what trenchless actually digs, and what decides whether your line qualifies.",
     content: `
       <p>The honest answer is: almost, but not completely. A sewer lateral can usually be replaced without a trench running the length of your yard — but every trenchless method still needs excavation at each end of the run. What changes is the scale. Instead of opening sixty or eighty feet of ground, the work is confined to two compact access pits, which is why driveways, patios, and mature landscaping normally survive the job intact. Any contractor who tells you there will be no digging at all is describing something that does not exist.</p>
 
@@ -4080,13 +4080,13 @@ export const posts: Post[] = [
   {
     slug: "replacing-clay-sewer-pipes",
     category: "Sewer & Septic",
-    title: "Replacing Clay Sewer Pipes: What Riverside County Homeowners Should Know",
+    title: "Replacing Clay Sewer Pipes in Riverside County",
     author: "Gardner Plumbing Co.",
     date: "December 15, 2026",
     readTime: "7 min read",
     image: "/blog/tree-root-intrusion-plumbing.webp",
     excerpt:
-      "Clay laterals are the most common older pipe under local homes, and the most common pipe bursting candidate. Here is how they fail, when replacement beats repair, and what it costs.",
+      "Clay laterals are the most common older pipe under local homes. How they fail, when replacement beats repair, and what it costs.",
     content: `
       <p>Vitrified clay was the standard sewer lateral material for residential construction through roughly the 1970s, which means a very large share of older homes in Riverside, Hemet, Perris, Corona, and the older parts of Temecula and Lake Elsinore still have it in the ground. Clay is chemically durable — it does not corrode, and the material itself can last a century. What fails is not the pipe body but the joints between the short sections, and once they start admitting roots, the pattern is predictable.</p>
 
@@ -4117,7 +4117,7 @@ export const posts: Post[] = [
   {
     slug: "replacing-cast-iron-sewer-pipes",
     category: "Sewer & Septic",
-    title: "Replacing Cast Iron Sewer Pipes: Corrosion, Scale, and When It Is Time",
+    title: "Replacing Cast Iron Sewer Pipes: When It Is Time",
     author: "Gardner Plumbing Co.",
     date: "December 15, 2026",
     readTime: "7 min read",
@@ -4153,7 +4153,7 @@ export const posts: Post[] = [
   {
     slug: "replacing-orangeburg-sewer-pipes",
     category: "Sewer & Septic",
-    title: "Replacing Orangeburg Sewer Pipes: Why This One Is Always a Replacement",
+    title: "Replacing Orangeburg Sewer Pipes: Always a Replacement",
     author: "Gardner Plumbing Co.",
     date: "December 15, 2026",
     readTime: "6 min read",
@@ -4232,7 +4232,7 @@ export const posts: Post[] = [
   {
     slug: "sewer-line-replacement-without-destroying-landscaping",
     category: "Sewer & Septic",
-    title: "Sewer Line Replacement Without Destroying Your Landscaping",
+    title: "Sewer Line Replacement Without Wrecking the Yard",
     author: "Gardner Plumbing Co.",
     date: "December 15, 2026",
     readTime: "6 min read",
@@ -4322,7 +4322,7 @@ export const posts: Post[] = [
   {
     slug: "trenchless-sewer-replacement-cost",
     category: "Sewer & Septic",
-    title: "Trenchless Sewer Replacement Cost: What the Quote Should Cover",
+    title: "Trenchless Sewer Replacement Cost",
     author: "Gardner Plumbing Co.",
     date: "December 15, 2026",
     readTime: "7 min read",
@@ -4372,7 +4372,7 @@ export const posts: Post[] = [
   {
     slug: "pipe-bursting-vs-traditional-excavation",
     category: "Sewer & Septic",
-    title: "Pipe Bursting vs. Traditional Excavation: Which Does Your Line Need?",
+    title: "Pipe Bursting vs. Traditional Excavation",
     author: "Gardner Plumbing Co.",
     date: "December 15, 2026",
     readTime: "7 min read",
@@ -4416,7 +4416,7 @@ export const posts: Post[] = [
   {
     slug: "trenchless-sewer-repair-vs-replacement",
     category: "Sewer & Septic",
-    title: "Trenchless Sewer Repair vs. Replacement: How the Camera Decides",
+    title: "Trenchless Sewer Repair vs. Replacement",
     author: "Gardner Plumbing Co.",
     date: "December 15, 2026",
     readTime: "7 min read",

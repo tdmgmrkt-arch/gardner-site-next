@@ -6,7 +6,7 @@ import { approvedPricing, serviceAreas } from "@/data/trenchlessCluster";
 export const metadata: Metadata = {
   title: "Sewer Camera Inspection Murrieta, CA | Video Pipe Inspection",
   description:
-    "Sewer camera inspection in Murrieta & Riverside County, $250–$400. Watch the footage with the technician, get the finding and your real repair options. (951) 246-4337.",
+    "Sewer camera inspection in Murrieta & Riverside County, $250–$400. Watch the footage, get the finding and your real repair options. (951) 246-4337.",
   openGraph: {
     title:
       "Sewer Camera Inspection Murrieta, CA | Video Pipe Inspection | Gardner Plumbing Co.",

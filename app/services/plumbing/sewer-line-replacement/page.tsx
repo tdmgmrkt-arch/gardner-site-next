@@ -6,7 +6,7 @@ import { approvedPricing, serviceAreas } from "@/data/trenchlessCluster";
 export const metadata: Metadata = {
   title: "Sewer Line Replacement Murrieta, CA | Trench or Trenchless",
   description:
-    "Sewer line replacement in Murrieta & Riverside County. Compare open excavation against trenchless, see what belongs in the quote, and get an itemised written estimate.",
+    "Sewer line replacement in Murrieta & Riverside County. Compare open excavation against trenchless and get an itemised written estimate.",
   openGraph: {
     title:
       "Sewer Line Replacement Murrieta, CA | Trench or Trenchless | Gardner Plumbing Co.",

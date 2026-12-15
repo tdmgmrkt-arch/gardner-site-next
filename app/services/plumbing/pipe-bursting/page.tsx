@@ -6,7 +6,7 @@ import { serviceAreas } from "@/data/trenchlessCluster";
 export const metadata: Metadata = {
   title: "Pipe Bursting Murrieta, CA | Trenchless Sewer Replacement",
   description:
-    "Pipe bursting in Murrieta & Riverside County — a new sewer line pulled through the old path via two access pits. Camera inspection first, written estimate. (951) 246-4337.",
+    "Pipe bursting in Murrieta & Riverside County. A new sewer line pulled through the old path via two access pits. Camera inspection first. (951) 246-4337.",
   openGraph: {
     title:
       "Pipe Bursting Murrieta, CA | Trenchless Sewer Replacement | Gardner Plumbing Co.",

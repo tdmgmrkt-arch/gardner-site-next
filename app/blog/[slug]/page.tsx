@@ -39,7 +39,9 @@ export async function generateMetadata({
   }
 
   return {
-    title: `${post.title} | Gardner Plumbing Co.`,
+    // No brand suffix here: the root layout's title template already appends
+    // " | Gardner Plumbing Co.". Adding it manually doubled it on every post.
+    title: post.title,
     description: post.excerpt,
     alternates: {
       canonical: `/blog/${post.slug}`

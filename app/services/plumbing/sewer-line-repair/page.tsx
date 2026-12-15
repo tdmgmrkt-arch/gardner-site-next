@@ -6,7 +6,7 @@ import { approvedPricing, serviceAreas } from "@/data/trenchlessCluster";
 export const metadata: Metadata = {
   title: "Sewer Line Repair Murrieta, CA | Main Sewer Line Repair",
   description:
-    "Sewer line repair in Murrieta & Riverside County. We camera the line first and tell you honestly whether it needs a repair or a replacement. 24/7 dispatch, no trip fee.",
+    "Sewer line repair in Murrieta & Riverside County. We camera the line first, then say honestly whether it needs repair or replacement. No trip fee.",
   openGraph: {
     title:
       "Sewer Line Repair Murrieta, CA | Main Sewer Line Repair | Gardner Plumbing Co.",
