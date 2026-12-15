@@ -37,15 +37,6 @@ import {
 
 // ─── Image prompts (seo/trenchless-image-prompts/phase-2-supporting-services.md) ───
 
-const HERO_PROMPT =
-  "Close photo over a plumbing technician's shoulder as they watch a handheld inspection monitor showing the dark circular interior of a sewer pipe, fine tree roots visible entering at a joint on screen. The camera cable reel sits on the grass beside an open cleanout. Technician wears a light gray button-up work shirt with a red patch on the left chest and a dark navy ball cap. Residential side yard, hard midday directional sunlight with the monitor screen clearly legible. Documentary photography, 50mm equivalent lens. Style and likeness of attached reference image.";
-
-const HERO_NEGATIVE =
-  "no visible equipment branding or model names on the monitor or reel, no unreadable blown-out screen, no gore or graphic waste imagery, no hi-vis vest, no hard hat, no text overlay, no watermark, no cartoon, no fake-looking CGI pipe interior";
-
-const HERO_REF =
-  "Attach the two real Gardner team reference photos (provided 2026-06-12) — uniform & likeness reference. Don't describe face, age, or ethnicity.";
-
 const FINDINGS_PROMPT =
   "Split-scene image, single frame divided at vertical center, matched lighting. LEFT HALF: camera view inside a sewer pipe showing fine tree roots entering through a cracked joint, dark pipe wall, realistic inspection-camera look with slight fisheye. RIGHT HALF: camera view inside a clean, clear pipe of the same diameter with an unobstructed run into the distance. Technical documentation style, no people, no hands.";
 
@@ -323,18 +314,17 @@ export function SewerCameraInspection() {
             </div>
 
             <div className="relative group animate-slide-up">
-              <ImagePromptPlaceholder
-                slot="hero"
-                aspectRatio="5 / 3"
-                targetWidth={1000}
-                targetHeight={600}
-                targetFileName="trenchless/sewer-camera-inspection-hero.webp"
-                prompt={HERO_PROMPT}
-                negativePrompt={HERO_NEGATIVE}
-                referenceImageNote={HERO_REF}
-                altText="Gardner Plumbing Co. technician reviewing sewer camera footage showing root intrusion at a pipe joint during an inspection in Murrieta"
-                className="w-full h-[400px] lg:h-[500px] rounded-3xl"
-              />
+              <div className="relative overflow-hidden rounded-3xl shadow-luxury hover:shadow-2xl transition-all duration-500">
+                <Image
+                  src="/trenchless/sewer-camera-inspection-hero.webp"
+                  alt="Gardner Plumbing Co. technician reviewing sewer camera footage showing root intrusion at a pipe joint during an inspection in Murrieta"
+                  width={1000}
+                  height={600}
+                  priority
+                  className="w-full h-[400px] lg:h-[500px] object-cover rounded-3xl"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl"></div>
+              </div>
             </div>
           </div>
         </div>

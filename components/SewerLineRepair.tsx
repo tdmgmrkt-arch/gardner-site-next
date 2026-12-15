@@ -28,7 +28,6 @@ import {
   Droplets,
   Clock,
 } from "lucide-react";
-import { ImagePromptPlaceholder } from "./ImagePromptPlaceholder";
 import {
   serviceAreas,
   cityLinks,
@@ -36,15 +35,6 @@ import {
 } from "@/data/trenchlessCluster";
 
 // ─── Image prompts (seo/trenchless-image-prompts/phase-2-supporting-services.md) ───
-
-const HERO_PROMPT =
-  "Photo of a plumbing technician crouched at an exterior sewer cleanout beside a residential home, feeding a drain cable into the opening with one hand while checking a handheld locator in the other. Focused diagnostic posture, lawn undisturbed. Technician wears a light gray button-up work shirt with a red patch on the left chest, navy work pants, dark navy ball cap, black work boots. Stucco wall, concrete side-yard path, hard midday directional sunlight. Documentary photography, 50mm equivalent lens. Style and likeness of attached reference image.";
-
-const HERO_NEGATIVE =
-  "no excavation, no trench, no visible equipment branding or model names, no hi-vis vest, no hard hat, no text overlay, no watermark, no cartoon, no visible sewage or waste, no stock photo smile to camera";
-
-const HERO_REF =
-  "Attach the two real Gardner team reference photos (provided 2026-06-12) — uniform & likeness reference. Don't describe face, age, or ethnicity.";
 
 /** Verified job for this page — see seo/trenchless-cluster-architecture.md §8. */
 const PROJECT_EXAMPLE: {
@@ -313,18 +303,17 @@ export function SewerLineRepair() {
             </div>
 
             <div className="relative group animate-slide-up">
-              <ImagePromptPlaceholder
-                slot="hero"
-                aspectRatio="5 / 3"
-                targetWidth={1000}
-                targetHeight={600}
-                targetFileName="trenchless/sewer-line-repair-hero.webp"
-                prompt={HERO_PROMPT}
-                negativePrompt={HERO_NEGATIVE}
-                referenceImageNote={HERO_REF}
-                altText="Gardner Plumbing Co. technician diagnosing a repeat sewer backup at an exterior cleanout before recommending repair or replacement"
-                className="w-full h-[400px] lg:h-[500px] rounded-3xl"
-              />
+              <div className="relative overflow-hidden rounded-3xl shadow-luxury hover:shadow-2xl transition-all duration-500">
+                <Image
+                  src="/trenchless/sewer-line-repair-hero.webp"
+                  alt="Gardner Plumbing Co. technician diagnosing a repeat sewer backup at an exterior cleanout before recommending repair or replacement"
+                  width={1000}
+                  height={600}
+                  priority
+                  className="w-full h-[400px] lg:h-[500px] object-cover rounded-3xl"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl"></div>
+              </div>
             </div>
           </div>
         </div>

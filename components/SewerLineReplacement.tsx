@@ -28,7 +28,6 @@ import {
   FileText,
   Clock,
 } from "lucide-react";
-import { ImagePromptPlaceholder } from "./ImagePromptPlaceholder";
 import {
   serviceAreas,
   cityLinks,
@@ -36,15 +35,6 @@ import {
 } from "@/data/trenchlessCluster";
 
 // ─── Image prompts (seo/trenchless-image-prompts/phase-2-supporting-services.md) ───
-
-const HERO_PROMPT =
-  "Photo of a plumbing technician standing at the edge of a narrow open excavation in a residential front yard, roughly two feet wide, with a new length of pipe staged on the grass beside it on a protective tarp. Excavated soil is neatly contained on tarps rather than spread across the lawn. Technician wears a light gray button-up work shirt with a red patch on the left chest, navy work pants, dark navy ball cap, black work boots. Stucco home and drought-tolerant landscaping behind, hard midday directional sunlight. Documentary photography, 35mm equivalent lens. Style and likeness of attached reference image.";
-
-const HERO_NEGATIVE =
-  "no wrecked or churned-up lawn, no heavy excavator dominating the frame, no visible equipment branding, no hi-vis vest, no hard hat, no text overlay, no watermark, no cartoon, no standing sewage, no mud slick";
-
-const HERO_REF =
-  "Attach the two real Gardner team reference photos (provided 2026-06-12) — uniform & likeness reference. Don't describe face, age, or ethnicity.";
 
 /** Verified job for this page — see seo/trenchless-cluster-architecture.md §8. */
 const PROJECT_EXAMPLE: {
@@ -336,18 +326,17 @@ export function SewerLineReplacement() {
             </div>
 
             <div className="relative group animate-slide-up">
-              <ImagePromptPlaceholder
-                slot="hero"
-                aspectRatio="5 / 3"
-                targetWidth={1000}
-                targetHeight={600}
-                targetFileName="trenchless/sewer-line-replacement-hero.webp"
-                prompt={HERO_PROMPT}
-                negativePrompt={HERO_NEGATIVE}
-                referenceImageNote={HERO_REF}
-                altText="Gardner Plumbing Co. technician beside a narrow sewer line replacement excavation with new pipe staged and soil contained on tarps"
-                className="w-full h-[400px] lg:h-[500px] rounded-3xl"
-              />
+              <div className="relative overflow-hidden rounded-3xl shadow-luxury hover:shadow-2xl transition-all duration-500">
+                <Image
+                  src="/trenchless/sewer-line-replacement-hero.webp"
+                  alt="Gardner Plumbing Co. technician beside a narrow sewer line replacement excavation with new pipe staged and soil contained on tarps"
+                  width={1000}
+                  height={600}
+                  priority
+                  className="w-full h-[400px] lg:h-[500px] object-cover rounded-3xl"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl"></div>
+              </div>
             </div>
           </div>
         </div>
