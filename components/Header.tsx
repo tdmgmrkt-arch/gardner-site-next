@@ -50,6 +50,18 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
     "Commercial Plumbing": "/services/plumbing/commercial-plumbing",
     "Hydro Jetting": "/services/plumbing/hydro-jetting",
     "Sewer & Septic": "/services/plumbing/sewer-and-septic",
+    // Trenchless cluster — hub plus its two Phase 1 children.
+    // Phase 2 adds Sewer Camera Inspection beneath the same hub.
+    "Trenchless Sewer & Pipe Services":
+      "/services/plumbing/trenchless-sewer-repair",
+    "Pipe Bursting": "/services/plumbing/pipe-bursting",
+    "Trenchless Replacement":
+      "/services/plumbing/trenchless-sewer-replacement",
+    "Sewer Camera Inspection":
+      "/services/plumbing/sewer-camera-inspection",
+    "Sewer Line Repair": "/services/plumbing/sewer-line-repair",
+    "Sewer Line Replacement":
+      "/services/plumbing/sewer-line-replacement",
     "Maintenance Plans": "/services/maintenance-plans",
     "Industrial Plumbing": "/services/plumbing/industrial-plumbing",
     "Backflow Prevention": "/services/plumbing/backflow-prevention",
@@ -746,6 +758,18 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
                                         { name: "Industrial Plumbing", desc: "Heavy-duty solutions" },
                                         { name: "Hydro Jetting", desc: "High-pressure cleaning" },
                                         { name: "Sewer & Septic", desc: "Main line service" },
+
+                                        // Trenchless Sewer & Pipe Services — hub + children.
+                                        // Rendered adjacent in this flat grid for now; the brief
+                                        // calls for them nested under the hub, which is a dropdown
+                                        // restructure best done in Phase 2 once Sewer Camera
+                                        // Inspection completes the group.
+                                        { name: "Trenchless Sewer & Pipe Services", desc: "No-dig sewer repair" },
+                                        { name: "Pipe Bursting", desc: "Full-run replacement" },
+                                        { name: "Trenchless Replacement", desc: "Compare your options" },
+                                        { name: "Sewer Camera Inspection", desc: "See inside the line" },
+                                        { name: "Sewer Line Repair", desc: "Diagnose repeat backups" },
+                                        { name: "Sewer Line Replacement", desc: "Trench or trenchless" },
 
                                         // Preventive / Specialty
                                         { name: "Backflow Prevention", desc: "Protecting water supply" },
@@ -1490,7 +1514,7 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
                                   <a
                                     href={href}
                                     onClick={() => setIsMenuOpen(false)}
-                                    className="flex items-center justify-center px-1 py-1 text-sm font-small text-gray-200 rounded-md bg-gradient-to-br from-[#1f2937] to-[#111827] border border-white/5 hover:from-red-600 hover:to-red-500 hover:text-white transition-all duration-300"
+                                    className="flex items-center justify-center text-center px-1 py-1 text-sm font-small text-gray-200 rounded-md bg-gradient-to-br from-[#1f2937] to-[#111827] border border-white/5 hover:from-red-600 hover:to-red-500 hover:text-white transition-all duration-300"
                                   >
                                     {name}
                                   </a>
