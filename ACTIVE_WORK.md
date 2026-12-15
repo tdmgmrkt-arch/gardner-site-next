@@ -8,7 +8,7 @@ _Last updated: 2026-12-15_
 
 - **TRENCHLESS / PIPE BURSTING CLUSTER — SHIPPED TO PRODUCTION (2026-12-15).** Merge
   `2eacf68` pushed to `origin/main`; Vercel deployed. Delivers the TD Marketing Group
-  pipe bursting SEO brief: **26 new pages** — 6 core service pages
+  pipe bursting SEO brief: **27 new pages** (26 at first ship + CIPP lining) — 6 core service pages
   (`trenchless-sewer-repair` hub, `pipe-bursting`, `trenchless-sewer-replacement`,
   `sewer-camera-inspection`, `sewer-line-repair`, `sewer-line-replacement`), 9 city
   landing pages, 4 decision guides, 7 articles. Blog 78 → 89 posts. 8 generated images
@@ -57,9 +57,10 @@ _Last updated: 2026-12-15_
 
 - **Commercial trenchless sewer — offered?** UNANSWERED as of 2026-12-15. Page not built.
 - **Trenchless water line replacement — offered?** UNANSWERED. Page not built.
-- **CIPP lining — CONFIRMED offered** (Kenneth, 2026-12-15). `/services/plumbing/sewer-pipe-lining`
-  is approved to build and is the only Phase 6 page not blocked. Consistent with
-  `/transparent-pricing`, which already advertises CIPP at $80–$250/ft.
+- ~~**CIPP lining**~~ **DONE** — `/services/plumbing/sewer-pipe-lining` shipped in `b3f200b`.
+  Cluster is now **27 pages live**.
+- **`underground-pipe-replacement` — NOT building.** Scope is identical to sewer line
+  replacement; the brief itself says keep it within that page rather than create a URL.
 - **Pipe bursting pricing** — per-foot and typical total. Strengthens 2 guides; blocks nothing.
 - **Verified project evidence** — city, camera finding, method, restoration, photos. Every
   service and city page has a null-gated `PROJECT_EXAMPLE` slot waiting. Biggest single

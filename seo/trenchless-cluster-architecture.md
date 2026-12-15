@@ -1,6 +1,6 @@
 # Trenchless Sewer & Pipe Bursting Cluster — Gardner Plumbing Co.
 
-**Status:** Phase 1 in build
+**Status:** SHIPPED to production 2026-12-15 — 27 pages live
 **Date:** 2026-12-15
 **Source brief:** `Gardner-Pipe-Bursting-SEO-Guide.pdf` (TD Marketing Group / SEO, December 2026)
 **Trade:** Plumbing — CSLB **#1073177** (C-36 Plumbing · B · C-4)
@@ -19,7 +19,8 @@ The cluster has one hub (`trenchless-sewer-repair`), two method pages beneath it
 (`pipe-bursting`, `trenchless-sewer-replacement`), three supporting service pages, and a
 city tier. Guides and articles feed the service pages; they are not standalone destinations.
 
-**Net build: 26 new URLs** against the brief's 38. The delta is accounted for in §5.
+**Net build: 27 new URLs** against the brief's 38 — 26 at first ship, plus the
+CIPP lining page once lining was confirmed self-performed. The delta is accounted for in §5.
 
 ---
 
@@ -66,10 +67,14 @@ brief's own launch checklist warns against.
 
 `/services/plumbing/<city>-trenchless-sewer-repair`
 
-### Phase 6 — gated on client answers
+### Phase 6 — partially shipped, remainder gated
 
-`underground-pipe-replacement` · `trenchless-water-line-replacement` ·
-`commercial-trenchless-sewer-services` · `sewer-pipe-lining`
+| URL | Status |
+|---|---|
+| `sewer-pipe-lining` | **SHIPPED** — lining confirmed self-performed (Kenneth, 2026-12-15); `/transparent-pricing` already published $80–$250/ft for it |
+| `commercial-trenchless-sewer-services` | **BLOCKED** — unanswered whether commercial trenchless is offered |
+| `trenchless-water-line-replacement` | **BLOCKED** — unanswered whether water line trenchless is offered |
+| `underground-pipe-replacement` | **NOT BUILDING** — scope is identical to sewer line replacement; the brief says keep it within that page rather than creating a URL |
 
 ---
 
@@ -115,8 +120,8 @@ claim, no county labels beyond Riverside.
 | 02+05 City pages | 17 | 9 | 8 proposed cities are outside the approved service area |
 | 03 Decision guides | 5 | 4 | Pipe Bursting vs. Pipe Lining already published |
 | 04 Articles | 10 | 7 | 3 already covered; updated and linked instead |
-| Optional services | 4 | 0 (gated) | Awaiting service confirmation |
-| **Total** | **38** | **26** | |
+| Optional services | 4 | 1 | CIPP shipped; 2 gated on confirmation; underground folded into sewer line replacement per the brief |
+| **Total** | **38** | **27** | |
 
 ---
 
@@ -160,8 +165,7 @@ must be appended there or it will not be submitted.
 
 Blocking Phase 6, and partially Phase 4:
 
-1. **CIPP lining** — self-performed? `/transparent-pricing` already advertises it with a
-   price, which implies yes, but the brief requires explicit confirmation before a page.
+1. ~~**CIPP lining** — self-performed?~~ **ANSWERED 2026-12-15: yes.** Page shipped.
 2. **Commercial trenchless** — offered?
 3. **Trenchless water line replacement** — offered?
 4. **Pipe bursting pricing** — per-foot and typical total project.
