@@ -80,14 +80,14 @@ const methods = [
   },
   {
     icon: Shield,
-    title: "Trenchless Replacement Planning",
+    title: "Pipe Lining (CIPP)",
     description:
-      "Some homeowners already know the line is being replaced and need to compare how the project runs. We map the work area, the access points, and what gets restored afterward against what an open trench would involve.",
+      "Where the host pipe is damaged but still holds its shape and grade, a resin liner can be cured inside it — forming a continuous, jointless pipe without replacing the lateral at all.",
     features: [
-      "Work Area Mapped First",
-      "Access Points Agreed Up Front",
-      "Restoration Scope in Writing",
-      "Compared Against Open Trench",
+      "Rehabilitates, Not Replaces",
+      "Removes the Joints Roots Used",
+      "$80-$250 Per Linear Foot",
+      "Needs a Qualifying Host Pipe",
     ],
   },
   {
@@ -408,6 +408,13 @@ export function TrenchlessSewerRepair() {
                 className="text-red-400 hover:text-red-300 underline"
               >
                 trenchless replacement
+              </Link>
+              ,{" "}
+              <Link
+                href="/services/plumbing/sewer-pipe-lining"
+                className="text-red-400 hover:text-red-300 underline"
+              >
+                pipe lining
               </Link>
               , or the full range of{" "}
               <Link

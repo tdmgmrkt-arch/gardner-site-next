@@ -62,6 +62,7 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
     "Sewer Line Repair": "/services/plumbing/sewer-line-repair",
     "Sewer Line Replacement":
       "/services/plumbing/sewer-line-replacement",
+    "Sewer Pipe Lining": "/services/plumbing/sewer-pipe-lining",
     "Maintenance Plans": "/services/maintenance-plans",
     "Industrial Plumbing": "/services/plumbing/industrial-plumbing",
     "Backflow Prevention": "/services/plumbing/backflow-prevention",
@@ -770,6 +771,7 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
                                         { name: "Sewer Camera Inspection", desc: "See inside the line" },
                                         { name: "Sewer Line Repair", desc: "Diagnose repeat backups" },
                                         { name: "Sewer Line Replacement", desc: "Trench or trenchless" },
+                                        { name: "Sewer Pipe Lining", desc: "CIPP, no trench" },
 
                                         // Preventive / Specialty
                                         { name: "Backflow Prevention", desc: "Protecting water supply" },

@@ -62,6 +62,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/plumbing/sewer-camera-inspection',
     '/services/plumbing/sewer-line-repair',
     '/services/plumbing/sewer-line-replacement',
+    '/services/plumbing/sewer-pipe-lining',
   ];
 
   // Trenchless city landing pages — Phase 3. Nine cities drawn from the
