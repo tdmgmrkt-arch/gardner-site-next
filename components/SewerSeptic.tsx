@@ -99,7 +99,7 @@ const emergencyReasons = [
     },
     {
       question: "Can you repair a sewer line without digging up my yard?",
-      answer: "Yes! We offer trenchless sewer repair methods like pipe lining and pipe bursting. These techniques allow us to repair or replace your sewer line with minimal disruption to your landscaping, driveway, or patio, saving you time and money on restoration costs."
+      answer: "Often, yes — though no trenchless method is truly no-dig. Pipe lining and pipe bursting work through compact access pits at each end of the run rather than a trench along its full length, which usually leaves landscaping, driveways, and patios in place. Whether your line qualifies depends on what the camera inspection finds: a lateral holding its grade is typically a trenchless candidate, while a severe belly or offset may still need conventional excavation. Our trenchless sewer repair page covers how the method is chosen."
     },
     {
       question: "What shouldn't I put down my drains or in my septic system?",
@@ -111,7 +111,14 @@ const emergencyReasons = [
     }
   ];
 
-  const services = [
+  const services: {
+    icon: typeof Wrench;
+    title: string;
+    description: string;
+    features: string[];
+    /** Set where a card should route into a dedicated child page. */
+    href?: string;
+  }[] = [
     {
       icon: Camera,
       title: "Sewer Camera Inspection",
@@ -133,8 +140,11 @@ const emergencyReasons = [
     {
       icon: Wrench,
       title: "Trenchless Sewer Repair",
-      description: "Advanced no-dig sewer repair and replacement that saves your landscaping and property.",
-      features: ["No-Dig Solution", "Minimal Disruption", "Cost-Effective", "Permanent Repair"]
+      // Links down to the trenchless cluster hub rather than competing with it
+      // for the same queries. See seo/trenchless-cluster-architecture.md §2.
+      href: "/services/plumbing/trenchless-sewer-repair",
+      description: "Sewer repair and replacement worked through compact access pits instead of a trench down the yard — where the camera inspection shows your line qualifies.",
+      features: ["Access Pits, Not a Trench", "Landscaping Usually Intact", "Pipe Bursting & Lining", "Camera Inspection First"]
     }
   ];
 
@@ -382,7 +392,15 @@ const emergencyReasons = [
                           <IconComponent className="h-8 w-8 sm:h-10 sm:w-10 text-blue-400 group-hover:text-white transition-all duration-500" />
                         </div>
                       </div>
-                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-blue-100 transition-colors duration-300">{service.title}</h3>
+                      <h3 className="text-xl font-bold text-white mb-3 group-hover:text-blue-100 transition-colors duration-300">
+                        {service.href ? (
+                          <Link href={service.href} className="hover:text-blue-300 transition-colors duration-300">
+                            {service.title}
+                          </Link>
+                        ) : (
+                          service.title
+                        )}
+                      </h3>
                     </CardHeader>
                     <CardContent className="px-6 pb-8">
                       <p className="text-gray-300 mb-6 leading-relaxed text-center group-hover:text-gray-200 transition-colors duration-300">{service.description}</p>

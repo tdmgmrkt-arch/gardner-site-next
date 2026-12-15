@@ -53,6 +53,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     '/services/plumbing/no-hot-water',
     '/services/plumbing/backflow-prevention',
     '/services/plumbing/industrial-plumbing',
+    // Trenchless sewer & pipe bursting cluster — Phase 1
+    // (seo/trenchless-cluster-architecture.md). Phases 2-6 append here.
+    '/services/plumbing/trenchless-sewer-repair',
+    '/services/plumbing/pipe-bursting',
+    '/services/plumbing/trenchless-sewer-replacement',
   ];
 
   // HVAC service pages
