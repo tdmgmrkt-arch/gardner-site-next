@@ -28,23 +28,13 @@ import {
   Droplets,
   Clock,
 } from "lucide-react";
-import { ImagePromptPlaceholder } from "./ImagePromptPlaceholder";
 import {
   serviceAreas,
   cityLinks,
   approvedPricing,
 } from "@/data/trenchlessCluster";
 
-// ─── Image prompts (sourced from seo/trenchless-image-prompts/phase-1-core-trio.md) ───
-
-const HERO_PROMPT =
-  "Photo of a plumbing technician kneeling on a residential front lawn beside an open sewer cleanout, holding a cable-mounted inspection camera reel and looking at a small monitor propped on the grass. The lawn is intact — no trench, no excavation. Technician wears a light gray button-up work shirt with a red patch on the left chest, navy work pants, dark navy ball cap, black work boots. Southern California suburban home with stucco exterior and drought-tolerant landscaping behind. Hard midday directional sunlight, documentary photography, 50mm equivalent lens. Style and likeness of attached reference image.";
-
-const HERO_NEGATIVE =
-  "no stock photo look, no safety vest, no hi-vis orange or yellow, no white hard hat, no open trench, no backhoe, no visible equipment branding or logos, no text overlay, no watermark, no cartoon, no illustration, no excessive lens flare";
-
-const HERO_REF =
-  "Attach the two real Gardner team reference photos (provided 2026-06-12) — uniform & likeness reference. Don't describe face, age, or ethnicity.";
+// Hero image prompts live in seo/trenchless-image-prompts/phase-1-core-trio.md
 
 /**
  * Verified project example for this page.
@@ -302,18 +292,17 @@ export function TrenchlessSewerRepair() {
 
             {/* Right Column — Hero Image */}
             <div className="relative group animate-slide-up">
-              <ImagePromptPlaceholder
-                slot="hero"
-                aspectRatio="5 / 3"
-                targetWidth={1000}
-                targetHeight={600}
-                targetFileName="trenchless/trenchless-sewer-repair-hero.webp"
-                prompt={HERO_PROMPT}
-                negativePrompt={HERO_NEGATIVE}
-                referenceImageNote={HERO_REF}
-                altText="Gardner Plumbing Co. technician running a sewer camera inspection from a cleanout on an intact Murrieta front lawn before recommending trenchless repair"
-                className="w-full h-[400px] lg:h-[500px] rounded-3xl"
-              />
+              <div className="relative overflow-hidden rounded-3xl shadow-luxury hover:shadow-2xl transition-all duration-500">
+                <Image
+                  src="/trenchless/trenchless-sewer-repair-hero.webp"
+                  alt="Gardner Plumbing Co. technician running a sewer camera inspection from a cleanout on an intact Murrieta front lawn before recommending trenchless repair"
+                  width={1000}
+                  height={600}
+                  priority
+                  className="w-full h-[400px] lg:h-[500px] object-cover rounded-3xl"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/40 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-700 rounded-3xl"></div>
+              </div>
             </div>
           </div>
         </div>
