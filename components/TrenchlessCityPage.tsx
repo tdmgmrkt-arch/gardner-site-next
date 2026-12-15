@@ -44,24 +44,46 @@ import type { TrenchlessCity } from "@/data/trenchlessCities";
  * genuine local framing (housing era, pipe material, a city-specific concern)
  * rather than a find-and-replace.
  *
- * Hero photography reuses real Gardner crew images already in /public, one per
- * city, so these nine pages add no AI image-generation burden.
+ * Hero photography reuses the trenchless image set rather than generating nine
+ * more, so these pages add no image-generation burden. See CITY_HERO_IMAGE.
  */
 
-/** Real crew photos already in /public — one per city, so no two pages match. */
+/**
+ * Hero photo per city, drawn from the trenchless image set rather than the
+ * generic crew photos these pages first shipped with. Those showed a van or a
+ * technician arriving and depicted no trenchless work at all; these show the
+ * cleanout, the access pit, the camera monitor and staged pipe.
+ *
+ * Six images across nine cities, so three repeat. That is a deliberate trade:
+ * an on-topic photo that appears twice beats a unique one that is off-topic.
+ * Each is matched to the city's content angle.
+ */
 const CITY_HERO_IMAGE: Record<string, string> = {
-  temecula: "/gardnertecharrival.webp",
-  menifee: "/gardnertecharrival2.webp",
-  "lake-elsinore": "/gardnertecharrival3.webp",
-  perris: "/gardnertech.webp",
-  hemet: "/gardnertech2.webp",
-  "san-jacinto": "/gardnercrewarrival.webp",
-  corona: "/GardnerTechVanTools.webp",
-  riverside: "/gardnerteammembersunloading.webp",
-  "moreno-valley": "/gardnerhydrojetservice.webp",
+  // Diagnosis-led: newer tract housing where the finding is usually a belly
+  // or a settled joint rather than material failure.
+  "moreno-valley": "/trenchless/sewer-camera-inspection-hero.webp",
+  perris: "/trenchless/sewer-line-repair-hero.webp",
+
+  // Intact lawn / camera at the cleanout: cities where protecting mature
+  // planting is the point.
+  riverside: "/trenchless/trenchless-sewer-repair-hero.webp",
+  "san-jacinto": "/trenchless/trenchless-sewer-repair-hero.webp",
+
+  // Access-pit work: strong pipe bursting markets, older jointed clay.
+  menifee: "/trenchless/pipe-bursting-hero.webp",
+  corona: "/trenchless/pipe-bursting-hero.webp",
+
+  // Homeowner consultation, driveway intact: markets where the decision is
+  // which method rather than whether to act.
+  temecula: "/trenchless/trenchless-sewer-replacement-hero.webp",
+  "lake-elsinore": "/trenchless/trenchless-sewer-replacement-hero.webp",
+
+  // Excavation with new pipe staged: oldest stock, where full replacement is
+  // more often the honest answer.
+  hemet: "/trenchless/sewer-line-replacement-hero.webp",
 };
 
-const FALLBACK_HERO = "/gardnertecharrival.webp";
+const FALLBACK_HERO = "/trenchless/trenchless-sewer-repair-hero.webp";
 
 export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
   const [isModalOpen, setIsModalOpen] = useState(false);
