@@ -2,7 +2,7 @@
 
 import {Breadcrumbs} from "@/components/Breadcrumbs"; // 
 import { useState } from "react";
-import { publishedReviews } from "@/lib/site-config";
+import { businessProfile, publishedReviews } from "@/lib/site-config";
 import Link from "next/link";
 import { Modal } from "./Modal";
 import Image from "next/image";
@@ -68,7 +68,7 @@ const [isModalOpen, setIsModalOpen] = useState(false);
   ];
 
   const certifications = [
-    { name: "California State License", number: "#1073177" },
+    { name: businessProfile.dbaLine, number: businessProfile.licenseLabel },
     { name: "Background Checked", status: "Technicians" },
     { name: "American Home Shield", rating: "Preferred Vendor" },
     { name: "Moen Certified", specialty: "Installer" }
@@ -353,7 +353,7 @@ const [isModalOpen, setIsModalOpen] = useState(false);
                   From our base in Murrieta, CA, we now serve over 15,000 active clients throughout Riverside County and beyond. Our philosophy of quality work and transparent pricing continues to guide us as we serve <Link href="/reviews" className="text-red-400 hover:text-red-300 underline">thousands of satisfied customers</Link> across the region.
                 </p>
                 <p>
-                  From <Link href="/services/plumbing/emergency-service" className="text-red-400 hover:text-red-300 underline">24/7 emergency repairs</Link> to complete system installations, we've built our reputation one satisfied customer at a time. Our team of licensed professionals (CSLB #1073177) brings decades of combined experience to every job, ensuring quality results you can count on according to <a href="https://www.contractorcheckup.com/articles/hiring-licensed-plumber/" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 underline">industry standards</a>.
+                  From <Link href="/services/plumbing/emergency-service" className="text-red-400 hover:text-red-300 underline">24/7 emergency repairs</Link> to complete system installations, we've built our reputation one satisfied customer at a time. Our team of licensed professionals ({businessProfile.legalDisclosure}) brings decades of combined experience to every job, ensuring quality results you can count on according to <a href="https://www.contractorcheckup.com/articles/hiring-licensed-plumber/" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 underline">industry standards</a>.
                 </p>
               </div>
               
@@ -612,6 +612,10 @@ const [isModalOpen, setIsModalOpen] = useState(false);
                 <h2 className="text-2xl sm:text-3xl font-bold text-white drop-shadow-lg">Licenses & Certifications</h2>
               </div>
             </div>
+
+            <p className="px-6 sm:px-8 pt-6 text-center text-sm sm:text-base text-gray-200">
+              {businessProfile.legalDisclosure}
+            </p>
             
             {/* Certifications Grid */}
             <div className="p-6 sm:p-8 lg:p-10">

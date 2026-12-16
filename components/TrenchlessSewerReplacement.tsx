@@ -693,7 +693,7 @@ export function TrenchlessSewerReplacement() {
                       CSLB #1073177
                     </div>
                     <div className="text-gray-300 text-xs">
-                      Licensed, Bonded &amp; Insured
+                      Nootbaar Plumbing Inc. dba Gardner Plumbing Co.
                     </div>
                   </div>
                 </div>
@@ -983,7 +983,7 @@ export function TrenchlessSewerReplacement() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 1,400+ Google reviews
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

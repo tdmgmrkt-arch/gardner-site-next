@@ -208,7 +208,7 @@ export function CleanVisitPromisePage({ reviewCount = publishedReviews.countLabe
             <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-300">
               <span className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />
-                <strong className="text-white">CSLB #1073177</strong>
+                <strong className="text-white">Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177</strong>
               </span>
               <span className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />

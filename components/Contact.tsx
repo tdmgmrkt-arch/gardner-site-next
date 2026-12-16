@@ -10,7 +10,8 @@ import Image from "next/image";
 import { Checkbox } from "./ui/checkbox";
 import { SmsConsentText } from "./SmsConsentText";
 import { Textarea } from "./ui/textarea";
-import { useState, type FormEvent, type ChangeEvent } from "react"; 
+import { useState, type FormEvent, type ChangeEvent } from "react";
+import { businessProfile } from "@/lib/site-config"; 
 import { Label } from "./ui/label";
 import { 
   Phone, 
@@ -370,6 +371,9 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
                     );
                   })}
                 </div>
+                <p className="mt-6 text-center text-sm text-gray-200">
+                  {businessProfile.legalDisclosure}
+                </p>
               </div>
             </div>
             
@@ -381,7 +385,7 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
                 </div>
                 <div className="min-w-0">
                   <h3 className="text-white font-semibold text-sm group-hover:text-green-100 transition-colors duration-300">Licensed & Insured</h3>
-                  <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Certified professionals</p>
+                  <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">{businessProfile.legalDisclosure}</p>
                 </div>
               </div>
 

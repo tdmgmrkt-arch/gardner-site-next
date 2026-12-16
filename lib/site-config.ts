@@ -19,7 +19,13 @@ export const publishedReviews = {
 
 export const businessProfile = {
   name: "Gardner Plumbing Co.",
+  /** Schema.org legalName. No dba suffix. */
   legalName: "Nootbaar Plumbing Inc",
+  /** Visible legal line, as the owner asked it written. */
+  dbaLine: "Nootbaar Plumbing Inc. dba Gardner Plumbing Co.",
+  licenseLabel: "CSLB #1073177",
+  legalDisclosure:
+    "Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177",
   legalNameWithDba: "Nootbaar Plumbing Inc (dba Gardner Plumbing Co.)",
   id: "https://gardnerplumbingco.com/#business",
   url: "https://gardnerplumbingco.com",

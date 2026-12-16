@@ -13,6 +13,7 @@ export const localBusinessSchema = {
   "@id": businessProfile.id,
   name: businessProfile.name,
   legalName: businessProfile.legalName,
+  alternateName: businessProfile.dbaLine,
   image: businessProfile.image,
   url: businessProfile.url,
   telephone: businessProfile.telephone,

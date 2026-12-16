@@ -5,6 +5,7 @@ import { Input } from "./ui/input";
 import { Phone, Mail, MapPin, Facebook, Youtube, Instagram, Star } from "lucide-react";
 import { useState } from "react";
 import { resetCookieConsent } from "./CookieConsentBanner";
+import { businessProfile } from "@/lib/site-config";
 
 const logo = "/gardner_logo.webp";
 
@@ -341,6 +342,9 @@ export function Footer() {
               </div>
             </div>
             <div className="mt-3 sm:mt-4 pt-3 sm:pt-4 border-t border-white/10 text-center">
+              <p className="text-gray-300 text-xs sm:text-sm mb-2">
+                {businessProfile.legalDisclosure}
+              </p>
               <p className="text-gray-500 text-[11px] sm:text-xs">
                 Designed &amp; Developed by{" "}
                 <a

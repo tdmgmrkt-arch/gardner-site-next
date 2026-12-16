@@ -703,7 +703,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
             {[
               { icon: Star, stat: reviewCount, label: "Five-Star Google Reviews" },
               { icon: Award, stat: "30+", label: "Years Serving Southern California" },
-              { icon: Shield, stat: "CSLB\n#1073177", label: "Licensed, Bonded & Insured" },
+              { icon: Shield, stat: "CSLB #1073177", label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Co." },
               { icon: DollarSign, stat: "$0", label: "Trip Fee — Always Free" },
             ].map((item, idx) => {
               const Icon = item.icon;
