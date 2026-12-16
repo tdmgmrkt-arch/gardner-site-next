@@ -942,7 +942,7 @@ export function TrenchlessSewerRepair() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 1,400+ Google reviews
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

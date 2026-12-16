@@ -1,8 +1,8 @@
 {
   "$schema": "https://gardnerplumbingco.com/ai-actions.json",
   "business": {
-    "name": "Gardner Plumbing Co.",
-    "legal_name": "Nootbaar Plumbing Inc (dba Gardner Plumbing Co.)",
+    "name": "Gardner Plumbing Company",
+    "legal_name": "Nootbaar Plumbing Inc. dba Gardner Plumbing Company",
     "url": "https://gardnerplumbingco.com",
     "telephone": "+1-951-246-4337",
     "address": {

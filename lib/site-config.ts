@@ -18,15 +18,16 @@ export const publishedReviews = {
 } as const;
 
 export const businessProfile = {
-  name: "Gardner Plumbing Co.",
+  /** Formal DBA used in schema. Site headings still say Gardner Plumbing Co. */
+  name: "Gardner Plumbing Company",
   /** Schema.org legalName. No dba suffix. */
   legalName: "Nootbaar Plumbing Inc",
   /** Visible legal line, as the owner asked it written. */
-  dbaLine: "Nootbaar Plumbing Inc. dba Gardner Plumbing Co.",
+  dbaLine: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company",
   licenseLabel: "CSLB #1073177",
   legalDisclosure:
-    "Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177",
-  legalNameWithDba: "Nootbaar Plumbing Inc (dba Gardner Plumbing Co.)",
+    "Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177",
+  legalNameWithDba: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company",
   id: "https://gardnerplumbingco.com/#business",
   url: "https://gardnerplumbingco.com",
   telephone: "+1-951-246-4337",

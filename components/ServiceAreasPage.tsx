@@ -179,7 +179,7 @@ const stats = [
   {
     icon: Shield,
     value: "CSLB #1073177",
-    label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Co.",
+    label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company",
     sub: "C-36 Plumbing, B, and C-4",
     color: "blue" as const,
   },

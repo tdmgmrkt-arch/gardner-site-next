@@ -165,7 +165,7 @@ export function CleanVisitPromise({ reviewCount = publishedReviews.countLabel }:
           }}
         >
           <p className="text-sm sm:text-base font-semibold text-gray-300 tracking-wide">
-            <span className="text-red-400 font-bold">Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177</span>
+            <span className="text-red-400 font-bold">Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177</span>
             <span className="mx-3 text-gray-600" aria-hidden="true">·</span>
             {reviewCount} five-star Google reviews
             <span className="mx-3 text-gray-600" aria-hidden="true">·</span>

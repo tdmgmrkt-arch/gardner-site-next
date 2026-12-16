@@ -79,11 +79,11 @@ const pillars = [
     id: "licensed",
     icon: BadgeCheck,
     title: "Fully Licensed, Bonded & Insured",
-    tagline: "Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177. Fully licensed, bonded, and insured.",
+    tagline: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177. Fully licensed, bonded, and insured.",
     summary:
-      "Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177, fully bonded, fully insured.",
+      "Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177, fully bonded, fully insured.",
     mechanics: [
-      "Nootbaar Plumbing Inc. dba Gardner Plumbing Co. holds CSLB #1073177 — verify it at cslb.ca.gov at any time.",
+      "Nootbaar Plumbing Inc. dba Gardner Plumbing Company holds CSLB #1073177 — verify it at cslb.ca.gov at any time.",
       "Every technician dispatched to your home works under this license and meets CSLB qualification standards.",
       "We carry full liability insurance and workers' compensation — your property and our team are covered.",
       "Permits and city inspections are the property owner's responsibility under California law. When your job requires them, we'll tell you upfront and can coordinate the paperwork on your behalf — permit fees appear as a separate pass-through line on your quote.",
@@ -222,7 +222,7 @@ export function OurGuarantee({ reviewCount = publishedReviews.countLabel, rating
               <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-300">
                 <span className="flex items-center gap-2">
                   <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />
-                  <strong className="text-white">Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177</strong>
+                  <strong className="text-white">Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177</strong>
                 </span>
                 <span className="flex items-center gap-2">
                   <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />

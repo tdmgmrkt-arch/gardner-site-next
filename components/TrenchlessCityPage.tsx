@@ -319,7 +319,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
                         Serving {city.name}
                       </div>
                       <div className="text-gray-300 text-xs">
-                        Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177 · 30+ Years
+                        Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ Years
                       </div>
                     </div>
                   </div>
@@ -806,7 +806,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 1,400+ Google reviews
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

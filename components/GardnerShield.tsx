@@ -297,7 +297,7 @@ export function GardnerShield({
               {/* Trust strip */}
               <p className="text-base text-gray-400 mb-10 font-medium">
                 {reviewCount} Five-Star Google Reviews &nbsp;&middot;&nbsp;{" "}
-                {ratingLabel}&#9733; Rated &nbsp;&middot;&nbsp; Nootbaar Plumbing Inc. dba Gardner Plumbing Co. &nbsp;&middot;&nbsp; CSLB #1073177 &nbsp;&middot;&nbsp; 30+ Years
+                {ratingLabel}&#9733; Rated &nbsp;&middot;&nbsp; Nootbaar Plumbing Inc. dba Gardner Plumbing Company &nbsp;&middot;&nbsp; CSLB #1073177 &nbsp;&middot;&nbsp; 30+ Years
               </p>
 
               {/* Key benefits grid */}
@@ -1157,7 +1157,7 @@ export function GardnerShield({
               </p>
 
               <p className="text-sm text-gray-500 mb-8">
-                Nootbaar Plumbing Inc. dba Gardner Plumbing Co. &nbsp;&middot;&nbsp; CSLB #1073177 &nbsp;&middot;&nbsp; Licensed, Bonded &amp; Insured &nbsp;&middot;&nbsp;{" "}
+                Nootbaar Plumbing Inc. dba Gardner Plumbing Company &nbsp;&middot;&nbsp; CSLB #1073177 &nbsp;&middot;&nbsp; Licensed, Bonded &amp; Insured &nbsp;&middot;&nbsp;{" "}
                 {reviewCount} Five-Star Google Reviews
               </p>
 
@@ -1171,7 +1171,7 @@ export function GardnerShield({
                 }}
               >
                 <p className="text-sm sm:text-base font-semibold text-gray-300 tracking-wide text-center">
-                  <span className="text-red-400 font-bold">Nootbaar Plumbing Inc. dba Gardner Plumbing Co. · CSLB #1073177</span>
+                  <span className="text-red-400 font-bold">Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177</span>
                   <span className="mx-3 text-gray-600" aria-hidden="true">
                     &middot;
                   </span>
