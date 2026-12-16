@@ -156,7 +156,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed, Bonded & Insured",
     description:
-      "Every electrician on our team carries a valid CA C-10 contractor license and passes background verification before entering your home.",
+      "Electricians on our team are background-checked before entering your home.",
   },
   {
     icon: DollarSign,

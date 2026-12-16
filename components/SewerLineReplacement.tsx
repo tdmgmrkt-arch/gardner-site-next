@@ -658,7 +658,7 @@ export function SewerLineReplacement() {
             </h2>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
               30+ years on Riverside County sewer laterals, CSLB #1073177, and
-              900+ five-star Google reviews behind the recommendation.
+              1,400+ Google reviews behind the recommendation.
             </p>
           </div>
 
@@ -906,7 +906,7 @@ export function SewerLineReplacement() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

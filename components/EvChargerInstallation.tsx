@@ -156,7 +156,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Every tech holds a valid CA C-10 electrical license. Charger installations involve 240V circuits — this is not a DIY or handyman scope.",
+      "Charger installations involve 240V circuits — this is not a DIY or handyman scope.",
   },
   {
     icon: DollarSign,

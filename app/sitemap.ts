@@ -189,9 +189,10 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Service pages
     ...plumbingPages.map((url) => serviceEntry(url, 0.8)),
     ...hvacPages.map((url) => serviceEntry(url, 0.8)),
-    // Electrical routes are intentionally NOT submitted: license 871464 carries C-20
-    // and C-38 but no C-10, so the electrical pages make no licensure claim and are
-    // held out of the sitemap until a C-10 is verified. Array kept for that day.
+    // Electrical routes are intentionally NOT submitted. CSLB #1073177
+    // (Nootbaar Plumbing Inc) is C-36, B, and C-4 — it has no C-10. The hub
+    // and these subpages stay out of the sitemap until a client confirms a
+    // C-10 and that these URLs should be indexed. Array kept for that day.
     // ...electricalPages.map((url) => serviceEntry(url, 0.8)),
 
     // City-specific pages

@@ -693,7 +693,7 @@ export function TrenchlessSewerReplacement() {
                       CSLB #1073177
                     </div>
                     <div className="text-gray-300 text-xs">
-                      Licensed, Bonded &amp; Insured
+                      Nootbaar Plumbing Inc. dba Gardner Plumbing Company
                     </div>
                   </div>
                 </div>
@@ -722,7 +722,7 @@ export function TrenchlessSewerReplacement() {
                 Plumbing Co. itemizes the method, the restoration standard, and
                 the permit handling so you can set our quote beside another one
                 and see where they actually differ. 30+ years in Riverside
-                County, 900+ five-star Google reviews, CSLB #1073177.
+                County, 1,400+ Google reviews, CSLB #1073177.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
@@ -983,7 +983,7 @@ export function TrenchlessSewerReplacement() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

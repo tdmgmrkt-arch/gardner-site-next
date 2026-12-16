@@ -3,7 +3,7 @@ import { StoryTestimonials, STORIES_TRANSPARENT_PRICING } from "@/components/Sto
 import { FinalCallCta } from "@/components/FinalCallCta";
 import Script from "next/script";
 import { getGoogleReviews, formatRating, formatReviewCount } from "@/lib/google-reviews";
-import { siteConfig } from "@/lib/site-config";
+import { businessProfile, siteConfig } from "@/lib/site-config";
 
 export const metadata = {
   title: "Transparent Pricing",
@@ -55,23 +55,7 @@ const serviceSchema = {
   description:
     "Gardner Plumbing Co. provides free in-home estimates with written, flat-rate pricing for all plumbing services in Riverside County and neighboring communities. No trip fees, no surprise charges.",
   provider: {
-    "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
-    telephone: "+1-951-246-4337",
-    url: "https://gardnerplumbingco.com",
-    address: {
-      "@type": "PostalAddress",
-      addressLocality: "Murrieta",
-      addressRegion: "CA",
-      addressCountry: "US",
-    },
-    hasCredential: "CSLB #1073177",
-    aggregateRating: {
-      "@type": "AggregateRating",
-      ratingValue: "4.9",
-      reviewCount: "900",
-      bestRating: "5",
-    },
+    "@id": businessProfile.id,
   },
   areaServed: [
     "Banning, CA",

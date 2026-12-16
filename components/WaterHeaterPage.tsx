@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SchedulerModal } from "./SchedulerModal";
 import { useState } from "react";
@@ -58,7 +59,7 @@ type WaterHeaterPageProps = {
   reviewCount?: string;
 };
 
-export function WaterHeaterPage({ reviewCount = "900+" }: WaterHeaterPageProps = {}) {
+export function WaterHeaterPage({ reviewCount = publishedReviews.countLabel }: WaterHeaterPageProps = {}) {
 const [isModalOpen, setIsModalOpen] = useState(false);
 
 const emergencyReasons = [

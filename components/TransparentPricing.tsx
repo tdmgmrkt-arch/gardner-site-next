@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -357,7 +358,7 @@ type TransparentPricingProps = {
   ratingLabel?: string
 }
 
-export function TransparentPricing({ reviewCount = "900+", ratingLabel = "4.9" }: TransparentPricingProps) {
+export function TransparentPricing({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: TransparentPricingProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (
@@ -702,7 +703,7 @@ export function TransparentPricing({ reviewCount = "900+", ratingLabel = "4.9" }
             {[
               { icon: Star, stat: reviewCount, label: "Five-Star Google Reviews" },
               { icon: Award, stat: "30+", label: "Years Serving Southern California" },
-              { icon: Shield, stat: "CSLB\n#1073177", label: "Licensed, Bonded & Insured" },
+              { icon: Shield, stat: "CSLB #1073177", label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company" },
               { icon: DollarSign, stat: "$0", label: "Trip Fee — Always Free" },
             ].map((item, idx) => {
               const Icon = item.icon;

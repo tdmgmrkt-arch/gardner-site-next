@@ -611,7 +611,7 @@ export function SewerLineRepair() {
                 cannot see, which is why it attracts more overselling than any
                 other repair. Gardner Plumbing Co. has worked on these lines
                 across Riverside County for 30+ years under CSLB #1073177, with
-                900+ five-star Google reviews. If the camera shows a repair, we
+                1,400+ Google reviews. If the camera shows a repair, we
                 quote a repair.
               </p>
 
@@ -858,7 +858,7 @@ export function SewerLineRepair() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

@@ -5,6 +5,7 @@ import { Input } from "./ui/input";
 import { Phone, Mail, MapPin, Facebook, Youtube, Instagram, Star } from "lucide-react";
 import { useState } from "react";
 import { resetCookieConsent } from "./CookieConsentBanner";
+import { businessProfile } from "@/lib/site-config";
 
 const logo = "/gardner_logo.webp";
 
@@ -329,7 +330,7 @@ export function Footer() {
                 <a href="/terms-and-services" className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover-lift">
                   Terms of Service
                 </a>
-                <a href="/sitemap_index.xml" className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover-lift">
+                <a href="/sitemap.xml" className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover-lift">
                   Sitemap
                 </a>
                 <button
@@ -341,6 +342,9 @@ export function Footer() {
               </div>
             </div>
             <div className="mt-3 sm:mt-4 pt-3 sm:pt-4 border-t border-white/10 text-center">
+              <p className="text-gray-300 text-xs sm:text-sm mb-2">
+                {businessProfile.legalDisclosure}
+              </p>
               <p className="text-gray-500 text-[11px] sm:text-xs">
                 Designed &amp; Developed by{" "}
                 <a

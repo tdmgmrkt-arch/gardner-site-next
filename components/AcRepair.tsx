@@ -154,7 +154,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed HVAC Technicians",
     description:
-      "Every tech carries a valid CA HVAC license and passes background verification before stepping into your home.",
+      "Techs are background-checked before stepping into your home.",
   },
   {
     icon: DollarSign,

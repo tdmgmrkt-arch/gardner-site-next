@@ -1,7 +1,7 @@
 import { GardnerShield } from "@/components/GardnerShield";
 import type { Metadata } from "next";
 import { getGoogleReviews, formatRating, formatReviewCount } from "@/lib/google-reviews";
-import { siteConfig } from "@/lib/site-config";
+import { businessProfile, publishedReviews, siteConfig } from "@/lib/site-config";
 
 // ─── Metadata ─────────────────────────────────────────────────────────────────
 
@@ -31,9 +31,7 @@ export const metadata: Metadata = {
 
 // ─── JSON-LD ──────────────────────────────────────────────────────────────────
 
-function buildSchemas(reviewCount: string, ratingLabel: string) {
-  const ratingValue = parseFloat(ratingLabel) || 4.9;
-  const ratingCountNum = parseInt(reviewCount.replace(/\D/g, ""), 10) || 900;
+function buildSchemas() {
 
   const webPageSchema = {
     "@context": "https://schema.org",
@@ -68,25 +66,7 @@ function buildSchemas(reviewCount: string, ratingLabel: string) {
     description:
       "Annual home systems membership program: Plumbing Shield ($249/yr) with optional HVAC (+$99) and Electrical (+$49) add-ons. Scheduled maintenance, priority service, 10% off repairs, and no emergency overtime charges.",
     provider: {
-      "@type": "Plumber",
-      name: "Gardner Plumbing Co.",
-      telephone: "+19512464337",
-      url: "https://gardnerplumbingco.com",
-      address: {
-        "@type": "PostalAddress",
-        streetAddress: "30714 Wealth St",
-        addressLocality: "Murrieta",
-        addressRegion: "CA",
-        postalCode: "92563",
-        addressCountry: "US",
-      },
-      aggregateRating: {
-        "@type": "AggregateRating",
-        ratingValue: ratingValue,
-        reviewCount: ratingCountNum,
-        bestRating: 5,
-        worstRating: 1,
-      },
+      "@id": businessProfile.id,
     },
     areaServed: {
       "@type": "AdministrativeArea",
@@ -227,7 +207,7 @@ export default async function GardnerShieldRoute() {
     "4.9";
 
   const { webPageSchema, serviceSchema, faqSchema, breadcrumbSchema } =
-    buildSchemas(reviewCount, ratingLabel);
+    buildSchemas();
 
   return (
     <div className="bg-background text-foreground min-h-screen">

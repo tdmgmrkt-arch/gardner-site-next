@@ -691,9 +691,9 @@ export function PipeBursting() {
                     <Award className="h-4 w-4 text-white" />
                   </div>
                   <div>
-                    <div className="text-white font-bold text-sm">900+</div>
+                    <div className="text-white font-bold text-sm">1,400+</div>
                     <div className="text-gray-300 text-xs">
-                      Five-Star Google Reviews
+                      Google Reviews
                     </div>
                   </div>
                 </div>
@@ -981,7 +981,7 @@ export function PipeBursting() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

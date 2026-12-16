@@ -1,25 +1,17 @@
 /**
  * Server Component wrapper for Header.
  *
- * Fetches live Google review data (24h ISR cache) and passes
- * the rating label + compact badge node down to the Header client
- * component as props, keeping all Header client state untouched.
+ * Passes the shared published rating into the client Header. The compact
+ * badge reads the same constant, so the header cannot show a different count.
  */
 import { Header } from "@/components/Header"
 import GoogleRatingBadge from "@/components/GoogleRatingBadge"
-import { getGoogleReviews, formatRating } from "@/lib/google-reviews"
-import { siteConfig } from "@/lib/site-config"
+import { publishedReviews } from "@/lib/site-config"
 
-export default async function HeaderShell() {
-  const data = await getGoogleReviews()
-  const ratingLabel =
-    formatRating(data.rating) ??
-    formatRating(siteConfig.googleRatingFallback.rating) ??
-    "4.9"
-
+export default function HeaderShell() {
   return (
     <Header
-      ratingLabel={ratingLabel}
+      ratingLabel={publishedReviews.ratingLabel}
       ratingBadge={<GoogleRatingBadge variant="compact" />}
     />
   )

@@ -153,7 +153,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Every tech holds a valid CA C-10 electrical license. No subcontracting rewire work to uncredentialed crews.",
+      "Rewire work stays with our own crew.",
   },
   {
     icon: Home,

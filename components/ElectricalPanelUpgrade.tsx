@@ -154,7 +154,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Every tech on our electrical team holds a valid CA C-10 license and passes background verification before working in your home.",
+      "Techs on our electrical team are background-checked before working in your home.",
   },
   {
     icon: DollarSign,

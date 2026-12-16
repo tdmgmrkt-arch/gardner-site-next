@@ -7,6 +7,7 @@ import { Button } from "./ui/button";
 import { SchedulerModal } from "./SchedulerModal";
 import { Modal } from "./Modal";
 import { LeadForm } from "./LeadForm";
+import { publishedReviews } from "@/lib/site-config";
 
 type ReviewsCarouselProps = {
   reviewCount?: string;
@@ -15,8 +16,8 @@ type ReviewsCarouselProps = {
 };
 
 const ReviewsCarousel: FC<ReviewsCarouselProps> = ({
-  reviewCount = "900+",
-  ratingLabel = "5-Star",
+  reviewCount = publishedReviews.countLabel,
+  ratingLabel = publishedReviews.ratingLabel,
   ratingBadge,
 }) => {
   const reviews = [
@@ -81,9 +82,9 @@ const ReviewsCarousel: FC<ReviewsCarouselProps> = ({
             rel="noopener noreferrer"
             className="text-gray-300 text-sm font-semibold mb-4 flex items-center justify-center gap-2 hover:text-white transition-colors"
           >
-            <span className="text-white font-bold text-lg">5-Star Rating</span>
+            <span className="text-white font-bold text-lg">{ratingLabel} Rating</span>
             <span className="text-gray-400 font-medium">
-              on Google from <span className="text-white font-semibold">{reviewCount} Reviews</span>
+              on Google · <span className="text-white font-semibold">{reviewCount} Google reviews</span>
             </span>
           </a>
         </>
@@ -283,7 +284,7 @@ export function Hero({ reviewCount, ratingLabel, ratingBadge }: HeroProps = {}) 
             </div>
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
               <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 flex-shrink-0" />
-              <span className="whitespace-nowrap">{reviewCount ?? "900+"} 5-Star Google Reviews</span>
+              <span className="whitespace-nowrap">{reviewCount ?? publishedReviews.countLabel} Google reviews</span>
             </div>
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
               <svg className="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">

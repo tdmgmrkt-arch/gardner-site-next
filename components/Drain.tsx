@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import {Breadcrumbs} from "@/components/Breadcrumbs"; // 
 import { SchedulerModal } from "./SchedulerModal";
 import { useState } from "react";
@@ -56,7 +57,7 @@ type DrainProps = {
   reviewCount?: string;
 };
 
-export function Drain({ reviewCount = "900+" }: DrainProps = {}) {
+export function Drain({ reviewCount = publishedReviews.countLabel }: DrainProps = {}) {
 
 const [isModalOpen, setIsModalOpen] = useState(false);
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Button } from "./ui/button";
 import Link from "next/link";
@@ -203,7 +204,7 @@ const promise = [
   {
     icon: Shield,
     title: "Fully Licensed, Bonded & Insured",
-    desc: "CSLB #1073177, fully bonded, fully insured.",
+    desc: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177, fully bonded, fully insured.",
   },
 ];
 
@@ -277,7 +278,7 @@ type EmergencyProps = {
   ratingLabel?: string
 }
 
-export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: EmergencyProps) {
+export function Emergency({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: EmergencyProps) {
   return (
     <div className="min-h-screen">
 
@@ -362,7 +363,7 @@ export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: Emergen
                 {[
                   { icon: PhoneCall, text: "Live Dispatchers 24/7/365" },
                   { icon: Clock, text: "45-Min Arrival — Core Area" },
-                  { icon: Shield, text: "CSLB #1073177 Licensed" },
+                  { icon: Shield, text: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177" },
                   { icon: DollarSign, text: "Written Upfront Estimate" },
                 ].map((item, i) => (
                   <div key={i} className="flex items-center gap-3 text-gray-300">

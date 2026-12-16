@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import Link from "next/link";
 import { Modal } from "./Modal";
 import { LeadForm } from "./LeadForm";
@@ -17,7 +18,7 @@ import {
 
 type ReviewsProps = { reviewCount?: string; ratingLabel?: string };
 
-export function Reviews({ reviewCount = "500+", ratingLabel = "4.9" }: ReviewsProps = {}) {
+export function Reviews({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: ReviewsProps = {}) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   const reviews = [

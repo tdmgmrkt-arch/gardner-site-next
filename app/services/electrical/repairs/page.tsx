@@ -94,7 +94,7 @@ const serviceSchema = {
   "@type": "Service",
   name: "Electrical Repair & Safety Services",
   description:
-    "Electrical repairs, 24/7 emergency electrician, safety inspections, and whole-home surge protection for Murrieta, Temecula, and the Inland Empire. Licensed C-10 electrical contractor.",
+    "Electrical repairs, 24/7 emergency electrician, safety inspections, and whole-home surge protection for Murrieta, Temecula, and the Inland Empire.",
   provider: {
     "@type": "Electrician",
     name: "Gardner Plumbing Co.",

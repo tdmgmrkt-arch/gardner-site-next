@@ -155,7 +155,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Every tech holds a valid CA C-10 electrical license. When permits are required, we coordinate the application process — inspection scheduling is handled as part of the job.",
+      "When permits are required, we coordinate the application process — inspection scheduling is handled as part of the job.",
   },
   {
     icon: Users,

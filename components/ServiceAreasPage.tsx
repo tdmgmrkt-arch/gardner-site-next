@@ -179,8 +179,8 @@ const stats = [
   {
     icon: Shield,
     value: "CSLB #1073177",
-    label: "Licensed, Bonded & Insured",
-    sub: "C-36 Plumbing license — confirmed 2026",
+    label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company",
+    sub: "C-36 Plumbing, B, and C-4",
     color: "blue" as const,
   },
   {

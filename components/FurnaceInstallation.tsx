@@ -153,7 +153,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed HVAC Technicians",
     description:
-      "Every technician carries a valid CA HVAC license. All installations are code-compliant and documented.",
+      "All installations are code-compliant and documented.",
   },
   {
     icon: DollarSign,

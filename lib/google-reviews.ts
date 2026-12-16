@@ -1,3 +1,5 @@
+import { publishedReviews } from "@/lib/site-config"
+
 /**
  * Server-side Google Places API (New) integration.
  *
@@ -29,6 +31,19 @@ export type GoogleReviewData = {
   isLive: boolean
 }
 
+/**
+ * Rating and count shown on the site are the shared published figures, not
+ * the live Places total. Review text may still come from the API. This keeps
+ * every page and the schema on one number.
+ */
+function withPublishedCounts(data: GoogleReviewData): GoogleReviewData {
+  return {
+    ...data,
+    rating: publishedReviews.rating,
+    userRatingCount: publishedReviews.reviewCount,
+  }
+}
+
 const FALLBACK: GoogleReviewData = {
   rating: null,
   userRatingCount: null,
@@ -48,7 +63,7 @@ export async function getGoogleReviews(): Promise<GoogleReviewData> {
         "[google-reviews] missing GOOGLE_PLACES_API_KEY or GOOGLE_PLACE_ID — using fallback"
       )
     }
-    return FALLBACK
+    return withPublishedCounts(FALLBACK)
   }
 
   try {
@@ -66,7 +81,7 @@ export async function getGoogleReviews(): Promise<GoogleReviewData> {
       console.error(
         `[google-reviews] Places API ${res.status}: ${body.slice(0, 200)}`
       )
-      return FALLBACK
+      return withPublishedCounts(FALLBACK)
     }
 
     const data = (await res.json()) as {
@@ -91,16 +106,16 @@ export async function getGoogleReviews(): Promise<GoogleReviewData> {
       publishTime: r.publishTime,
     }))
 
-    return {
+    return withPublishedCounts({
       rating: typeof data.rating === "number" ? data.rating : null,
       userRatingCount:
         typeof data.userRatingCount === "number" ? data.userRatingCount : null,
       reviews,
       isLive: true,
-    }
+    })
   } catch (err) {
     console.error("[google-reviews] fetch failed:", err)
-    return FALLBACK
+    return withPublishedCounts(FALLBACK)
   }
 }
 

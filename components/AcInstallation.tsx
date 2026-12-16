@@ -153,7 +153,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed HVAC Technicians",
     description:
-      "Every technician carries a valid CA HVAC license and passes background verification. All installations meet Riverside County code requirements.",
+      "Technicians are background-checked before the job. All installations meet Riverside County code requirements.",
   },
   {
     icon: DollarSign,

@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { SchedulerModal } from "./SchedulerModal";
 import { Button } from "./ui/button";
@@ -53,7 +54,7 @@ type LeakDetectionProps = {
   reviewCount?: string;
 };
 
-export function LeakDetection({ reviewCount = "900+" }: LeakDetectionProps = {}) {
+export function LeakDetection({ reviewCount = publishedReviews.countLabel }: LeakDetectionProps = {}) {
 const emergencyReasons = [
     "Major water leak detected",
     "Sudden water pressure drop",

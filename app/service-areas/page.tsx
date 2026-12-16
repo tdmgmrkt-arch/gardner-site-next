@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { ServiceAreasPage as ServiceAreas } from "@/components/ServiceAreasPage";
+import { localBusinessSchema } from "@/lib/local-business";
 
 // ─── Metadata ─────────────────────────────────────────────────────────────────
 
@@ -77,85 +78,11 @@ const webPageSchema = {
   dateModified: "2026-06-30",
 };
 
-const localBusinessSchema = {
-  "@context": "https://schema.org",
-  "@type": "Plumber",
-  name: "Gardner Plumbing Co.",
-  image: "https://gardnerplumbingco.com/GardnerTechVanTools.webp",
-  url: "https://gardnerplumbingco.com",
-  telephone: "+1-951-246-4337",
-  priceRange: "$$",
-  address: {
-    "@type": "PostalAddress",
-    addressLocality: "Murrieta",
-    addressRegion: "CA",
-    postalCode: "92562",
-    addressCountry: "US",
-  },
-  geo: {
-    "@type": "GeoCoordinates",
-    latitude: 33.4936,
-    longitude: -117.1484,
-  },
-  hasCredential: {
-    "@type": "EducationalOccupationalCredential",
-    credentialCategory: "license",
-    name: "CSLB License #1073177",
-    recognizedBy: {
-      "@type": "Organization",
-      name: "Contractors State License Board",
-      sameAs: "https://www.cslb.ca.gov",
-    },
-  },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: "4.9",
-    reviewCount: "900",
-    bestRating: "5",
-    worstRating: "1",
-  },
-  areaServed: [
-    { "@type": "City", name: "Banning", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Beaumont", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Calimesa", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Cherry Valley", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Corona", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Eastvale", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Hemet", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Jurupa Valley", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Lake Elsinore", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Menifee", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Mentone", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Moreno Valley", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Murrieta", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Pedley", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Perris", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Redlands", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Riverside", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "San Jacinto", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Temecula", containedInPlace: { "@type": "State", name: "California" } },
-    { "@type": "City", name: "Yucaipa", containedInPlace: { "@type": "State", name: "California" } },
-  ],
-  openingHoursSpecification: [
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-      opens: "08:00",
-      closes: "17:00",
-    },
-    {
-      "@type": "OpeningHoursSpecification",
-      dayOfWeek: ["Saturday", "Sunday"],
-      description: "Emergency service only",
-    },
-  ],
-  sameAs: [
-    "https://www.facebook.com/people/Gardner-Plumbing-Company/100063665179161/",
-    "https://www.instagram.com/gardnerplumbingco/",
-    "https://www.yelp.com/biz/gardner-plumbing-company-murrieta-9",
-  ],
-};
-
+// Same Plumber entity as the sitewide block (street, ZIP 92563, Murrieta
+// geo, legal name, CSLB #1073177, published review count). Emitting that
+// object again keeps this page from publishing a second business. The old
+// block used ZIP 92562 and the Temecula centroid. Hours stay on the sitewide
+// block and are not redefined here.
 const faqSchema = {
   "@context": "https://schema.org",
   "@type": "FAQPage",

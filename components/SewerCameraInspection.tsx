@@ -627,7 +627,7 @@ export function SewerCameraInspection() {
             </h2>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
               Gardner Plumbing Co. has been reading Riverside County sewer lines
-              for 30+ years under CSLB #1073177, backed by 900+ five-star Google
+              for 30+ years under CSLB #1073177, backed by 1,400+ Google reviews Google
               reviews.
             </p>
           </div>
@@ -874,7 +874,7 @@ export function SewerCameraInspection() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

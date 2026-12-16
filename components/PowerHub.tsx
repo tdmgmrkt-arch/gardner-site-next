@@ -157,7 +157,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed, Bonded & Insured",
     description:
-      "Every electrician holds a valid CA C-10 contractor license. Every job is done right and documented.",
+      "Every job is documented before we leave.",
   },
   {
     icon: DollarSign,
