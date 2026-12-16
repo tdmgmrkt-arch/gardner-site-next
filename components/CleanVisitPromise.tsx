@@ -1,3 +1,4 @@
+import { publishedReviews } from "@/lib/site-config";
 import Link from "next/link";
 import {
   Home,
@@ -47,7 +48,7 @@ type CleanVisitPromiseProps = {
   reviewCount?: string;
 };
 
-export function CleanVisitPromise({ reviewCount = "900+" }: CleanVisitPromiseProps = {}) {
+export function CleanVisitPromise({ reviewCount = publishedReviews.countLabel }: CleanVisitPromiseProps = {}) {
   return (
     <section
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"

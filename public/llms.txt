@@ -1,6 +1,6 @@
 # Gardner Plumbing Co.
 
-> Gardner Plumbing Co. is a licensed, insured plumbing company serving Riverside County, California for over 30 years. Available 24/7 for emergency services. Phone: (951) 246-4337. Based in Temecula/Murrieta area.
+> Gardner Plumbing Co. is a licensed, insured plumbing company serving Riverside County, California for over 30 years. Available 24/7 for emergency services. Phone: (951) 246-4337. Based in Murrieta, California.
 
 For structured, machine-readable customer actions (book online, request estimate, emergency phone), see: https://gardnerplumbingco.com/ai-actions.json
 

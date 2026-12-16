@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Button } from "./ui/button";
 import Link from "next/link";
@@ -277,7 +278,7 @@ type EmergencyProps = {
   ratingLabel?: string
 }
 
-export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: EmergencyProps) {
+export function Emergency({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: EmergencyProps) {
   return (
     <div className="min-h-screen">
 

@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -103,7 +104,7 @@ type CleanVisitPromisePageProps = {
   ratingLabel?: string
 }
 
-export function CleanVisitPromisePage({ reviewCount = "900+", ratingLabel = "4.9" }: CleanVisitPromisePageProps) {
+export function CleanVisitPromisePage({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: CleanVisitPromisePageProps) {
   return (
     <>
       {/* ── HERO ──────────────────────────────────── */}

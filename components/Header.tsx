@@ -5,6 +5,7 @@ import { SchedulerModal } from "./SchedulerModal";
 import { Button } from "./ui/button";
 import { Phone, Mail, Menu, MapPin, ChevronDown, Clock, Star, X, Wrench, Home, User, BanknoteIcon, Facebook, Instagram, Calendar, Snowflake, Zap, Info, ShieldCheck, Sparkles, Receipt, FileCheck, Shield, Siren, BookOpen } from "lucide-react";
 import { useState, useCallback, useRef, useEffect } from "react";
+import { publishedReviews } from "@/lib/site-config";
 
 const logo = "/gardner_logo.webp";
 
@@ -86,7 +87,7 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
     { href: "/transparent-pricing",       label: "Transparent Pricing",     desc: "Flat-rate, no surprises",      icon: Receipt },
     { href: "/warranty",                  label: "Warranty Info",           desc: "Coverage details",             icon: FileCheck },
     { href: "/financing",                 label: "Financing",               desc: "Payment options",              icon: BanknoteIcon },
-    { href: "/reviews",                   label: "Customer Reviews",        desc: ratingLabel ? `${ratingLabel}★ rated · 900+ reviews` : "900+ five-star reviews", icon: Star },
+    { href: "/reviews",                   label: "Customer Reviews",        desc: `${ratingLabel ?? publishedReviews.ratingLabel}★ rated · ${publishedReviews.summary}`, icon: Star },
     { href: "/plumbing-help",             label: "Plumbing Help",          desc: "Emergency & problem guides",   icon: BookOpen },
   ];
 

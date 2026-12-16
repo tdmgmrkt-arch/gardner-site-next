@@ -2,12 +2,14 @@
   "$schema": "https://gardnerplumbingco.com/ai-actions.json",
   "business": {
     "name": "Gardner Plumbing Co.",
-    "legal_name": "Gardner Plumbing Co.",
+    "legal_name": "Nootbaar Plumbing Inc (dba Gardner Plumbing Co.)",
     "url": "https://gardnerplumbingco.com",
     "telephone": "+1-951-246-4337",
     "address": {
+      "street": "30714 Wealth St",
       "locality": "Murrieta",
       "region": "CA",
+      "postal_code": "92563",
       "country": "US"
     },
     "hours": "24/7",

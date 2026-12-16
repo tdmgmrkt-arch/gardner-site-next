@@ -1,3 +1,4 @@
+import { publishedReviews } from "@/lib/site-config";
 import Link from "next/link";
 import {
   ShieldCheck,
@@ -39,7 +40,7 @@ type GardnerPromiseProps = {
   reviewCount?: string;
 };
 
-export function GardnerPromise({ reviewCount = "900+" }: GardnerPromiseProps = {}) {
+export function GardnerPromise({ reviewCount = publishedReviews.countLabel }: GardnerPromiseProps = {}) {
   return (
     <section
       className="relative py-16 sm:py-20 lg:py-28 overflow-hidden"

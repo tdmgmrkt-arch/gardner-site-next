@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -357,7 +358,7 @@ type TransparentPricingProps = {
   ratingLabel?: string
 }
 
-export function TransparentPricing({ reviewCount = "900+", ratingLabel = "4.9" }: TransparentPricingProps) {
+export function TransparentPricing({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: TransparentPricingProps) {
   const [isModalOpen, setIsModalOpen] = useState(false);
 
   return (

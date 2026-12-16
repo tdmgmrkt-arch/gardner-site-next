@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { useState } from "react";
 import Link from "next/link";
 import Image from "next/image";
@@ -229,7 +230,7 @@ type GardnerShieldProps = {
 // ─── Component ────────────────────────────────────────────────────────────────
 
 export function GardnerShield({
-  reviewCount = "900+",
+  reviewCount = publishedReviews.countLabel,
   ratingLabel = "4.9",
 }: GardnerShieldProps) {
   const [selectedTier, setSelectedTier] = useState<string>("");

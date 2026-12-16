@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
@@ -138,7 +139,7 @@ type OurGuaranteeProps = {
   ratingLabel?: string
 }
 
-export function OurGuarantee({ reviewCount = "900+", ratingLabel = "4.9" }: OurGuaranteeProps) {
+export function OurGuarantee({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: OurGuaranteeProps) {
   return (
     <div className="min-h-screen">
       {/* ── HERO ──────────────────────────────────── */}

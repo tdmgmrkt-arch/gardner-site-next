@@ -166,7 +166,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
       icon: Award,
       title: "30+ Years in Riverside County",
       description:
-        "Three decades on local sewer laterals and 900+ five-star Google reviews behind every recommendation.",
+        "Three decades on local sewer laterals and 1,400+ Google reviews behind every recommendation.",
     },
   ];
 
@@ -806,7 +806,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

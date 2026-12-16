@@ -1,6 +1,6 @@
 import {Breadcrumbs} from "@/components/Breadcrumbs";
 import { getGoogleReviews, formatRating, formatReviewCount } from "@/lib/google-reviews";
-import { siteConfig } from "@/lib/site-config";
+import { publishedReviews, siteConfig } from "@/lib/site-config";
 import { SchedulerModal } from "./SchedulerModal";
 import { Button } from "./ui/button";
 import Image from "next/image";
@@ -43,7 +43,6 @@ export const featuredReviews = [
     name: "Sarah Johnson",
     location: "Temecula, CA",
     rating: 5,
-    date: "2 weeks ago",
     service: "Water Heater Installation",
     review: "Outstanding service from start to finish! Gardner Plumbing installed our new tankless water heater professionally and efficiently. The technician was knowledgeable, clean, and explained everything clearly. We've had hot water instantly ever since. Highly recommend!",
     verified: true
@@ -52,7 +51,6 @@ export const featuredReviews = [
     name: "Mike Rodriguez",
     location: "Murrieta, CA", 
     rating: 5,
-    date: "1 month ago",
     service: "Emergency Repair",
     review: "Called Gardner Plumbing on a Sunday night when our water heater started leaking everywhere. They came out within 2 hours and fixed the problem completely. Fair pricing and exceptional emergency service. These guys are the real deal!",
     verified: true
@@ -61,7 +59,6 @@ export const featuredReviews = [
     name: "Jennifer Chen",
     location: "Menifee, CA",
     rating: 5,
-    date: "3 weeks ago", 
     service: "Drain Cleaning",
     review: "Professional, reliable, and honest. Gardner Plumbing cleared our stubborn kitchen drain that other companies couldn't fix. They arrived on time, diagnosed the issue quickly, and had us back to normal in no time. Fair pricing too!",
     verified: true
@@ -70,7 +67,6 @@ export const featuredReviews = [
     name: "David Thompson",
     location: "Corona, CA",
     rating: 5,
-    date: "1 week ago",
     service: "Plumbing Repair",
     review: "Excellent workmanship and customer service. Fixed multiple plumbing issues in our older home with expertise and care. The technician was courteous, explained the work needed, and cleaned up afterwards. Will definitely use again!",
     verified: true
@@ -79,7 +75,6 @@ export const featuredReviews = [
     name: "Maria Gonzalez",
     location: "Lake Elsinore, CA",
     rating: 5,
-    date: "2 months ago",
     service: "Water Heater Maintenance",
     review: "Gardner Plumbing has been maintaining our water heater for 3 years now. Always professional, always on time, and they've kept our 12-year-old unit running like new. Their maintenance program is worth every penny!",
     verified: true
@@ -88,7 +83,6 @@ export const featuredReviews = [
     name: "Robert Kim",
     location: "Perris, CA",
     rating: 5,
-    date: "3 days ago",
     service: "Pipe Repair",
     review: "Quick response for a burst pipe emergency. The team arrived within an hour, assessed the damage, and had everything repaired the same day. Professional, efficient, and reasonably priced. Saved us from a major disaster!",
     verified: true
@@ -98,9 +92,9 @@ export const featuredReviews = [
 export const reviewStats = [
   {
     icon: "Star",
-    title: "5.0 Star Rating",
-    description: "Average rating from 500+ verified customers across Riverside County",
-    value: "5.0/5"
+    title: `${publishedReviews.ratingLabel} Star Rating`,
+    description: `Average rating from ${publishedReviews.summary}`,
+    value: `${publishedReviews.ratingLabel}/5`
   },
   {
     icon: "ThumbsUp",
@@ -126,8 +120,8 @@ export const reviewStats = [
 export const platforms = [
   {
     name: "Google Reviews",
-    rating: 4.9,
-    reviews: "400+",
+    rating: publishedReviews.rating,
+    reviews: publishedReviews.countLabel,
     icon: "G"
   },
   {
@@ -355,7 +349,7 @@ export async function FullReviews() {
               <Star className="h-6 w-6 text-white animate-pulse" />
               <span className="text-white font-bold text-lg">Experience Our 5-Star Service</span>
               <span className="text-red-100">Call Now: (951) 246-4337</span>
-              <span className="text-white font-semibold">Join 1,200+ Satisfied Customers!</span>
+              <span className="text-white font-semibold">{publishedReviews.summary}</span>
             </div>
           </div>
         </div>
@@ -596,8 +590,6 @@ export async function FullReviews() {
               <div className="flex items-center gap-2 text-sm text-gray-400">
                 <MapPin className="h-3 w-3" />
                 <span>{review.location}</span>
-                <span>•</span>
-                <span>{review.date}</span>
               </div>
             </div>
           </div>

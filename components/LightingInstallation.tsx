@@ -156,7 +156,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Every technician carries a valid CA electrical license and passes background verification before entering your home.",
+      "Technicians are background-checked before entering your home.",
   },
   {
     icon: DollarSign,

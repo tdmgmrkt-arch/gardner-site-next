@@ -1,6 +1,7 @@
 // BurstPipes.tsx
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import {Breadcrumbs} from "@/components/Breadcrumbs"; // 
 import { SchedulerModal } from "./SchedulerModal";
 import { useState } from "react";
@@ -55,7 +56,7 @@ type BurstPipesProps = {
   reviewCount?: string;
 };
 
-export function BurstPipes({ reviewCount = "900+" }: BurstPipesProps = {}) {
+export function BurstPipes({ reviewCount = publishedReviews.countLabel }: BurstPipesProps = {}) {
 const [isModalOpen, setIsModalOpen] = useState(false);
 
 const emergencyReasons = [

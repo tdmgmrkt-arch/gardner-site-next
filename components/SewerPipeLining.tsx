@@ -627,7 +627,7 @@ export function SewerPipeLining() {
             </h2>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
               30+ years on Riverside County sewer laterals, CSLB #1073177, and
-              900+ five-star Google reviews. Published pricing on{" "}
+              1,400+ Google reviews. Published pricing on{" "}
               <Link
                 href="/transparent-pricing"
                 className="text-red-400 hover:text-red-300 underline"
@@ -880,7 +880,7 @@ export function SewerPipeLining() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

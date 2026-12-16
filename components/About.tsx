@@ -2,6 +2,7 @@
 
 import {Breadcrumbs} from "@/components/Breadcrumbs"; // 
 import { useState } from "react";
+import { publishedReviews } from "@/lib/site-config";
 import Link from "next/link";
 import { Modal } from "./Modal";
 import Image from "next/image";
@@ -35,7 +36,7 @@ const [isModalOpen, setIsModalOpen] = useState(false);
     { icon: Calendar, number: "30+", text: "Years in Business", subtext: "Since 1995" },
     { icon: Users, number: "15,000+", text: "Active Clients", subtext: "Trusted Customers" },
     { icon: Wrench, number: "25,000+", text: "Jobs Completed", subtext: "Successful Projects" },
-    { icon: Star, number: "5.0", text: "Average Rating", subtext: "600+ Reviews" }
+    { icon: Star, number: publishedReviews.ratingLabel, text: "Average Rating", subtext: publishedReviews.summary }
   ];
 
   const values = [
@@ -69,12 +70,12 @@ const [isModalOpen, setIsModalOpen] = useState(false);
   const certifications = [
     { name: "California State License", number: "#1073177" },
     { name: "Background Checked", status: "Technicians" },
-    { name: "American Home Shield", rating: "Preffered Vendor" },
+    { name: "American Home Shield", rating: "Preferred Vendor" },
     { name: "Moen Certified", specialty: "Installer" }
   ];
 
   const timeline = [
-    { year: "1995", event: "Founded as Nootbar Plumbing", description: "Started serving Riverside County with commitment to quality and integrity" },
+    { year: "1995", event: "Founded as Nootbaar Plumbing", description: "Started serving Riverside County with commitment to quality and integrity" },
     { year: "2010", event: "Commercial Division", description: "Expanded services to include commercial and industrial plumbing projects" },
     { year: "2015", event: "24/7 Emergency Service", description: "Launched round-the-clock emergency response for our community" },
     { year: "2020", event: "Gardner Family Ownership", description: "Gardner Family assumes ownership in September, continuing same ethics and professionalism" },
@@ -172,7 +173,7 @@ const [isModalOpen, setIsModalOpen] = useState(false);
         </div>
 
         <p className="text-lg text-gray-300 leading-relaxed max-w-xl mb-8">
-          Founded in 1995 as Nootbar Plumbing and family-owned by the Gardner family since 2020, we've spent three decades serving homes, HOAs, and small-to-mid commercial properties throughout Riverside County. Based in Murrieta, our same-team, same-values approach is why 15,000+ neighbors trust us — and why our 900+ five-star Google reviews sound like they're written by family.
+          Founded in 1995 as Nootbaar Plumbing and family-owned by the Gardner family since 2020, we've spent three decades serving homes, HOAs, and small-to-mid commercial properties throughout Riverside County. Based in Murrieta, our same-team, same-values approach is why 15,000+ neighbors trust us — and why our 1,400+ Google reviews sound like they're written by family.
         </p>
         
         <div className="flex flex-col sm:flex-row gap-4">
@@ -346,7 +347,7 @@ const [isModalOpen, setIsModalOpen] = useState(false);
               
               <div className="space-y-6 text-gray-300 leading-relaxed">
                 <p className="text-lg">
-                  Gardner Plumbing Company was founded in 1995 as Nootbar Plumbing with a clear mission: provide honest, reliable plumbing services to our community. In September 2020, the Gardner Family assumed ownership, continuing the same commitment to ethics and professionalism that built our reputation.
+                  Gardner Plumbing Company was founded in 1995 as Nootbaar Plumbing with a clear mission: provide honest, reliable plumbing services to our community. In September 2020, the Gardner Family assumed ownership, continuing the same commitment to ethics and professionalism that built our reputation.
                 </p>
                 <p>
                   From our base in Murrieta, CA, we now serve over 15,000 active clients throughout Riverside County and beyond. Our philosophy of quality work and transparent pricing continues to guide us as we serve <Link href="/reviews" className="text-red-400 hover:text-red-300 underline">thousands of satisfied customers</Link> across the region.
@@ -793,7 +794,7 @@ const [isModalOpen, setIsModalOpen] = useState(false);
               </div>
               <div className="flex items-center gap-2">
                 <Star className="h-4 w-4 text-yellow-400" />
-                <span>5.0 Star Rating</span>
+                <span>4.9 Star Rating</span>
               </div>
             </div>
           </div>

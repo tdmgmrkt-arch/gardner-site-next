@@ -1,3 +1,5 @@
+import { publishedReviews } from "@/lib/site-config";
+
 /**
  * Shared constants for the trenchless sewer & pipe bursting cluster.
  *
@@ -93,7 +95,7 @@ export const trenchlessFacts = {
   phoneHref: "tel:9512464337",
   cslb: "CSLB #1073177",
   yearsInBusiness: "30+ years",
-  reviews: "900+ five-star Google reviews",
+  reviews: publishedReviews.summary,
   serviceAreaPhrase: "across Riverside County and neighboring communities",
 } as const;
 

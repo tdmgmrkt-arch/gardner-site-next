@@ -607,7 +607,7 @@ export function TrenchlessSewerRepair() {
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
                 Gardner Plumbing Co. has worked on sewer laterals across
                 Riverside County and neighboring communities for 30+ years,
-                backed by 900+ five-star Google reviews and CSLB #1073177. Sewer
+                backed by 1,400+ Google reviews and CSLB #1073177. Sewer
                 work is the part of plumbing where the temptation to sell a
                 method before diagnosing the problem is strongest — which is
                 exactly why the camera goes in first and the footage gets shown
@@ -942,7 +942,7 @@ export function TrenchlessSewerRepair() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

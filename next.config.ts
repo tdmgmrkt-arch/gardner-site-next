@@ -38,6 +38,11 @@ const nextConfig: NextConfig = {
   // Redirects for old/broken URLs
   async redirects() {
     return [
+      // Retired 2025 sitemap index and its child files. They listed old
+      // /services/{slug} URLs that 308 to /services/plumbing/{slug}.
+      { source: '/sitemap_index.xml', destination: '/sitemap.xml', permanent: true },
+      { source: '/sitemap-services.xml', destination: '/sitemap.xml', permanent: true },
+      { source: '/sitemap-blog.xml', destination: '/sitemap.xml', permanent: true },
       {
         source: '/water-heater-solutions',
         destination: '/services/plumbing/water-heater-service',
