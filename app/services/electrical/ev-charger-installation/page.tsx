@@ -96,7 +96,7 @@ const serviceSchema = {
     "Professional Level 2 EV charger installation services for residential properties across Murrieta, Temecula, and the Inland Empire. Dedicated 240V circuits, panel assessment, NEC 625 compliant.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

@@ -217,7 +217,7 @@ const faqs = [
       <>
         Yes — and many Inland Empire homeowners do exactly this. Our{" "}
         <Link
-          href="/services/maintenance-plans"
+          href="/gardner-shield"
           className="text-red-400 hover:text-red-300 underline"
         >
           home maintenance plan

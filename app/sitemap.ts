@@ -28,7 +28,6 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const tradeHubs = [
     '/services',
     '/services/hvac',
-    '/services/maintenance-plans',
     '/services/plumbing/drain-cleaning',
   ];
 

@@ -97,7 +97,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Gardner Plumbing Co.",
+      "name": "Gardner Plumbing Company",
       "logo": {
         "@type": "ImageObject",
         "url": "https://gardnerplumbingco.com/gardner_logo.webp"

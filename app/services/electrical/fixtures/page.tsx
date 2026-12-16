@@ -96,7 +96,7 @@ const serviceSchema = {
     "Residential electrical fixture installation for Murrieta, Temecula, and the Inland Empire. Lighting installation, outlets and switches, ceiling fans, smart home wiring, and pool & spa electrical.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

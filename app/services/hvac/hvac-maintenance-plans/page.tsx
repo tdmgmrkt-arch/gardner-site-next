@@ -52,7 +52,7 @@ const faqs = [
   {
     question: "Do you offer a combined HVAC and plumbing maintenance plan?",
     answer:
-      "Our HVAC maintenance plans cover heating and cooling systems. We also offer a separate plumbing maintenance plan at /services/maintenance-plans covering water heater, shut-off valves, drain health, and other home plumbing systems. Both plans can run simultaneously — many homeowners carry both as a complete home comfort package. Call to ask about bundle pricing when enrolling in more than one plan.",
+      "Our HVAC maintenance plans cover heating and cooling systems. We also offer a separate plumbing maintenance plan at /gardner-shield covering water heater, shut-off valves, drain health, and other home plumbing systems. Both plans can run simultaneously — many homeowners carry both as a complete home comfort package. Call to ask about bundle pricing when enrolling in more than one plan.",
   },
 ];
 
@@ -98,7 +98,7 @@ const serviceSchema = {
     "HVAC maintenance plan covering heating and cooling systems for residential properties across Murrieta, Temecula, and the Inland Empire. Two annual visits, priority scheduling, and plan-member repair discounts.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

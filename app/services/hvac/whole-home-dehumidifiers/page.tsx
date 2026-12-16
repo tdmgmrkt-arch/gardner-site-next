@@ -98,7 +98,7 @@ const serviceSchema = {
     "Whole-home dehumidifier installation for residential properties across Murrieta, Temecula, and the Inland Empire. Source identification first, then moisture control for poolside homes, post-flood spaces, and below-grade environments.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

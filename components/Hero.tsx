@@ -8,6 +8,7 @@ import { SchedulerModal } from "./SchedulerModal";
 import { Modal } from "./Modal";
 import { LeadForm } from "./LeadForm";
 import { publishedReviews } from "@/lib/site-config";
+import { STORIES_GENERAL } from "@/components/StoryTestimonials";
 
 type ReviewsCarouselProps = {
   reviewCount?: string;
@@ -20,23 +21,11 @@ const ReviewsCarousel: FC<ReviewsCarouselProps> = ({
   ratingLabel = publishedReviews.ratingLabel,
   ratingBadge,
 }) => {
-  const reviews = [
-    {
-      id: 1,
-      text: "Gardner Plumbing Co. was fantastic! They were quick, professional, and fixed my issue perfectly. Highly recommend their service!",
-      author: "Jane D.",
-    },
-    {
-      id: 2,
-      text: "Great experience with this team. They were knowledgeable and friendly. The work was done efficiently and the price was fair.",
-      author: "John S.",
-    },
-    {
-      id: 3,
-      text: "I had a major leak, and they responded immediately. The technician was great and solved the problem with no hassle. A true lifesaver.",
-      author: "Robert C.",
-    },
-  ];
+  const reviews = STORIES_GENERAL.slice(0, 3).map((story, index) => ({
+    id: index + 1,
+    text: story.body,
+    author: story.author,
+  }));
 
   const [currentReview, setCurrentReview] = useState(0);
 
@@ -89,7 +78,7 @@ const ReviewsCarousel: FC<ReviewsCarouselProps> = ({
           </a>
         </>
       )}
-      <div className="relative overflow-hidden h-20 sm:h-24">
+      <div className="relative overflow-hidden h-36 sm:h-40">
         {reviews.map((review, index) => (
           <div
             key={review.id}

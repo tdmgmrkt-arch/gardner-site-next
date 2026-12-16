@@ -95,7 +95,7 @@ const serviceSchema = {
     "Indoor air quality services for residential properties across Murrieta, Temecula, and the Inland Empire. Air duct cleaning, whole-home air filtration systems, humidifiers, and dehumidifiers.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

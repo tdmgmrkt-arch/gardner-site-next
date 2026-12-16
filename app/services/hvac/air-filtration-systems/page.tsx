@@ -99,7 +99,7 @@ const serviceSchema = {
     "Whole-home air filtration system installation for residential properties across Murrieta, Temecula, and the Inland Empire. MERV 13–16 media filters, electronic air cleaners, UV-C purifier installation.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

@@ -64,7 +64,7 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
     "Sewer Line Replacement":
       "/services/plumbing/sewer-line-replacement",
     "Sewer Pipe Lining": "/services/plumbing/sewer-pipe-lining",
-    "Maintenance Plans": "/services/maintenance-plans",
+    "Maintenance Plans": "/gardner-shield",
     "Industrial Plumbing": "/services/plumbing/industrial-plumbing",
     "Backflow Prevention": "/services/plumbing/backflow-prevention",
     "Moen Flo Installation" : "/services/plumbing/moen-flo-installation",
@@ -97,7 +97,7 @@ export function Header({ ratingLabel, ratingBadge }: HeaderProps = {}) {
     "Backflow Prevention": "/services/plumbing/backflow-prevention",
     "Hydro Jetting": "/services/plumbing/hydro-jetting",
     "Sewer & Septic": "/services/plumbing/sewer-and-septic",
-    "Maintenance Plans": "/services/maintenance-plans",
+    "Maintenance Plans": "/gardner-shield",
     "System Inspections": "/services/plumbing/65-point-inspection",
   };
 

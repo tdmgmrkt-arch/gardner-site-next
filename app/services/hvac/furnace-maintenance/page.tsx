@@ -94,7 +94,7 @@ const serviceSchema = {
     "Annual furnace tune-up and safety inspection for residential properties across Murrieta, Temecula, and the Inland Empire. Combustion analysis, burner cleaning, igniter test, flame sensor cleaning.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

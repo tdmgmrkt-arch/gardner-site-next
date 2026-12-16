@@ -94,7 +94,7 @@ const serviceSchema = {
     "Full sewer lateral replacement for residential properties across Murrieta and Riverside County, by open excavation or trenchless method. Camera inspection and line locating establish which method the property allows before an itemised written quote is issued.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

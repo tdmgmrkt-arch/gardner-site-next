@@ -95,7 +95,7 @@ const serviceSchema = {
     "Professional smart home electrical wiring for residential properties across Murrieta, Temecula, and the Inland Empire. Dedicated circuits, smart switch wiring, C-wire installation, and low-voltage hub cabling.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

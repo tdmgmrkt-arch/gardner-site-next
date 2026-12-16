@@ -96,7 +96,7 @@ const serviceSchema = {
     "Professional outlet and switch installation for residential properties across Murrieta, Temecula, and the Inland Empire. GFCI outlets, USB-integrated outlets, dimmer switches, and smart switches.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

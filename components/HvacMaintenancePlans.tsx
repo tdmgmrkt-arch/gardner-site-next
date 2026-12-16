@@ -254,7 +254,7 @@ const faqs = [
         Our HVAC maintenance plans cover heating and cooling systems. We also
         offer a separate{" "}
         <Link
-          href="/services/maintenance-plans"
+          href="/gardner-shield"
           className="text-red-400 hover:text-red-300 underline"
         >
           plumbing maintenance plan

@@ -99,7 +99,7 @@ const serviceSchema = {
     "Trenchless sewer line repair and replacement for residential properties across Murrieta and Riverside County. Camera inspection establishes the fault before a method is recommended; work is performed through compact access points rather than a full-length trench.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

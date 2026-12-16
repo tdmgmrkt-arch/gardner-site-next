@@ -85,7 +85,7 @@ const serviceSchema = {
   "description": "Comprehensive 65-point plumbing inspection covering pipes, fixtures, water heaters, and gas lines. Detailed written report and expert recommendations. Serving Riverside County and neighboring communities.",
   "provider": {
     "@type": "Plumber",
-    "name": "Gardner Plumbing Co.",
+    "name": "Gardner Plumbing Company",
     "telephone": "+1-951-246-4337",
     "url": "https://gardnerplumbingco.com",
     "hasCredential": "CSLB #1073177"

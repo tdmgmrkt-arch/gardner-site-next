@@ -97,7 +97,7 @@ const serviceSchema = {
     "Complete HVAC services for residential properties across Murrieta, Temecula, and the Inland Empire. AC repair and installation, furnace repair and installation, heat pumps, and indoor air quality solutions.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

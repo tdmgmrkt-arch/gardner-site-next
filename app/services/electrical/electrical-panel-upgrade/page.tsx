@@ -95,7 +95,7 @@ const serviceSchema = {
     "Professional electrical panel upgrade services for residential properties across Murrieta, Temecula, and the Inland Empire. 100A to 200A upgrades, breaker box replacement, SCE coordination, and code-compliant work.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

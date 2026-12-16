@@ -96,7 +96,7 @@ const serviceSchema = {
     "Professional air duct cleaning services for residential properties across Murrieta, Temecula, and the Inland Empire. NADCA-standard methodology, negative pressure vacuuming, video documentation before and after.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {
