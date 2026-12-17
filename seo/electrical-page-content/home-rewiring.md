@@ -282,7 +282,7 @@ A: A full rewire replaces every branch circuit in the home — from the panel to
 
 **Q6: How much does home rewiring cost in Murrieta?**
 
-A: Costs vary significantly based on scope. A single-circuit addition or correction runs $300 to $800. A partial rewire covering one room or zone typically ranges from $1,500 to $4,000. A full home rewire — all circuits replaced, permit and inspection coordination available — generally runs $8,000 to $18,000 for a standard Inland Empire single-family home, with cost driven by square footage, access conditions, and whether a panel upgrade is included. We provide itemized written quotes after the assessment visit. There is no charge for the assessment on rewiring projects. For projects where cost is a concern, our [financing page](/financing) covers available payment options — including 0% deferred financing on qualifying electrical work.
+A: Costs vary significantly based on scope. A single-circuit addition or correction runs $300 to $800. A partial rewire covering one room or zone typically ranges from $1,500 to $4,000. A full home rewire — all circuits replaced, permit and inspection coordination available — generally runs $8,000 to $18,000 for a standard Inland Empire single-family home, with cost driven by square footage, access conditions, and whether a panel upgrade is included. We provide itemized written quotes after the assessment visit. There is no charge for the assessment on rewiring projects. For projects where cost is a concern, our [financing page](/financing) covers available payment options. Flexible financing options are available on approved credit. Rates, terms, and promotional offers are set by the lending partner at the time of application.
 
 *(116 words)*
 

@@ -423,7 +423,7 @@ Intent: Transactional
 | /services/electrical/power-systems-and-upgrades/ev-charger-installation | "EV charger installation", "most EV chargers require a panel upgrade first" | [R] |
 | /services/electrical/power-systems-and-upgrades/generator-installation | "generator installation", "generators need a transfer switch on your panel" | [R] |
 | /services/electrical/maintenance-safety-repairs/safety-inspections | "electrical inspection", "get a safety inspection before your panel upgrade" | [O] |
-| /financing | "panel upgrade financing", "0% financing on electrical upgrades" | [O] |
+| /financing | "panel upgrade financing", "flexible financing on electrical upgrades" | [O] |
 
 **Links IN (minimum 3):**
 - /services/electrical/power-systems-and-upgrades [M]
@@ -483,7 +483,7 @@ Intent: Transactional
 | /services/electrical/power-systems-and-upgrades/electrical-panels | "panel upgrade", "most homes need a panel check before EV charger installation" | [R] |
 | /services/electrical/installation-and-fixtures/smart-home-solutions | "smart home integration", "pair your EV charger with smart energy management" | [R] |
 | /services/electrical/power-systems-and-upgrades/generator-installation | "home generator", "EV battery + generator = whole-home backup" | [O] |
-| /financing | "EV charger financing", "0% financing on EV installation" | [O] |
+| /financing | "EV charger financing", "flexible financing on EV installation" | [O] |
 
 **Links IN (minimum 3):**
 - /services/electrical/power-systems-and-upgrades [M]

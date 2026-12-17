@@ -269,8 +269,9 @@ const faqs = [
         >
           financing page
         </Link>{" "}
-        covers available payment options — including 0% deferred financing on
-        qualifying electrical work.
+        covers available payment options. Flexible financing options are
+        available on approved credit. Rates, terms, and promotional offers are
+        set by the lending partner at the time of application.
       </>
     ),
   },

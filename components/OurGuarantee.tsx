@@ -63,17 +63,17 @@ const pillars = [
     id: "no-trip-fees",
     icon: Tag,
     title: "No Trip Fee on Scheduled Visits",
-    tagline: "A scheduled estimate visit has no trip fee.",
+    tagline: "Scheduled in-home estimates are free. Zero obligation.",
     summary:
-      "Scheduled visits have no trip fee, dispatch fee, or service-call fee, and there is no obligation to proceed. After-hours emergency dispatch fees may apply.",
+      "Scheduled in-home estimates are free, with zero obligation to proceed. Scheduled visits have no trip fee, dispatch fee, or service-call fee. After-hours emergency dispatch fees may apply.",
     mechanics: [
-      "We send a licensed technician to your home to assess the problem and quote the repair. A scheduled visit has no trip fee.",
+      "We send a licensed technician to your home for a scheduled in-home estimate to assess the problem and quote the repair. That visit is free, with zero obligation to proceed.",
       "A scheduled visit has no dispatch fee, service-call fee, or fuel surcharge. After-hours emergency dispatch fees may apply. The office or technician confirms any charges.",
       "If you receive the estimate and decide not to proceed, you owe nothing.",
       "We never use pressure tactics or inflated 'book rate' pricing to manufacture urgency.",
     ],
     scenario:
-      "Example: You think you have a slab leak. We arrive for a scheduled visit, assess, and quote the repair. You want a second opinion before committing. That's fine — a scheduled estimate visit has no trip fee, and we'll be here when you're ready. After-hours emergency dispatch fees may apply.",
+      "Example: You think you have a slab leak. We arrive for a scheduled visit, assess, and quote the repair. You want a second opinion before committing. That's fine — the scheduled in-home estimate is free, with zero obligation, and we'll be here when you're ready. After-hours emergency dispatch fees may apply.",
   },
   {
     id: "licensed",
