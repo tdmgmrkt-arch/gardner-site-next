@@ -1,7 +1,7 @@
 import type { Metadata } from "next";
 import Script from "next/script";
 import { ServiceAreasPage as ServiceAreas } from "@/components/ServiceAreasPage";
-import { localBusinessSchema } from "@/lib/local-business";
+import { getLocalBusinessSchema } from "@/lib/local-business";
 
 // ─── Metadata ─────────────────────────────────────────────────────────────────
 
@@ -140,7 +140,9 @@ const faqSchema = {
 
 // ─── Page ─────────────────────────────────────────────────────────────────────
 
-export default function ServiceAreasPage() {
+export default async function ServiceAreasPage() {
+  const businessSchema = await getLocalBusinessSchema();
+
   return (
     <>
       <Script
@@ -158,7 +160,7 @@ export default function ServiceAreasPage() {
       <Script
         id="schema-local-business-service-areas"
         type="application/ld+json"
-        dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
         strategy="beforeInteractive"
       />
       <Script

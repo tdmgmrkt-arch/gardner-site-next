@@ -1,4 +1,5 @@
-import { businessProfile, publishedReviews } from "@/lib/site-config";
+import { fallbackSchemaAggregateRating, getSchemaAggregateRating } from "@/lib/google-reviews";
+import { businessProfile } from "@/lib/site-config";
 
 /**
  * One Plumber entity for the whole site. Pages that need to mention the
@@ -86,13 +87,7 @@ export const localBusinessSchema = {
       sameAs: "https://www.cslb.ca.gov",
     },
   },
-  aggregateRating: {
-    "@type": "AggregateRating",
-    ratingValue: publishedReviews.ratingLabel,
-    reviewCount: String(publishedReviews.reviewCount),
-    bestRating: "5",
-    worstRating: "1",
-  },
+  aggregateRating: fallbackSchemaAggregateRating,
   description:
     "Reliable plumbing services in Riverside County for over 30 years. Licensed, insured, and available 24/7 for emergency plumbing services.",
   paymentAccepted: "Cash, Credit Card, Check, Financing Available",
@@ -136,3 +131,11 @@ export const localBusinessSchema = {
     ],
   },
 };
+
+/** Sitewide Plumber JSON-LD. aggregateRating refreshes daily when Places env vars are set. */
+export async function getLocalBusinessSchema() {
+  return {
+    ...localBusinessSchema,
+    aggregateRating: await getSchemaAggregateRating(),
+  };
+}

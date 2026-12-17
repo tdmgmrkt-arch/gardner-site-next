@@ -308,32 +308,8 @@ export function StoryTestimonials({
   const goPrev = () => setIndex((i) => (i - 1 + total) % total);
   const goNext = () => setIndex((i) => (i + 1) % total);
 
-  const reviewSchemas = stories.map((s) => ({
-    "@context": "https://schema.org",
-    "@type": "Review",
-    reviewBody: s.body,
-    datePublished: s.isoDate,
-    author: {
-      "@type": "Person",
-      name: s.author,
-    },
-    itemReviewed: {
-      "@id": "https://gardnerplumbingco.com/#business",
-    },
-    about: s.service,
-  }));
-
   return (
     <section className="py-16 sm:py-20 lg:py-28 relative overflow-hidden">
-      {/* Per-review schema — all 6 emit so AI engines can cite any of them */}
-      {reviewSchemas.map((schema, i) => (
-        <script
-          key={i}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
-      ))}
-
       <div
         className="absolute inset-0"
         style={{

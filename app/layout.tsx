@@ -8,7 +8,7 @@ import Script from "next/script";
 import { AcsbScript } from "@/components/AcsbScript";
 import { CookieConsentBanner } from "@/components/CookieConsentBanner";
 import { HolidayClosureBanner } from "@/components/HolidayClosureBanner";
-import { localBusinessSchema } from "@/lib/local-business";
+import { getLocalBusinessSchema } from "@/lib/local-business";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://gardnerplumbingco.com'),
@@ -57,11 +57,13 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
+  const businessSchema = await getLocalBusinessSchema();
+
   return (
     <html lang="en">
       <head>
@@ -81,7 +83,7 @@ export default function RootLayout({
         <Script
           id="local-business-schema"
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
           strategy="beforeInteractive"
         />
         {/* ServiceTitan DNI */}
