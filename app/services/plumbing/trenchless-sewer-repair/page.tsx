@@ -43,7 +43,7 @@ const faqs = [
   },
   {
     question: "What does trenchless sewer work cost in Murrieta?",
-    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. Trenchless sewer line repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Pipe bursting is quoted per project rather than from a standard rate, because length, depth, pit placement, and surface restoration move the number more than footage alone does. Every job gets a written estimate before work begins, and there is no trip fee for the visit.`,
+    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. Trenchless sewer line repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Pipe bursting is quoted per project rather than from a standard rate, because length, depth, pit placement, and surface restoration move the number more than footage alone does. Every job gets a written estimate before work begins, and a scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "How long does the work take?",

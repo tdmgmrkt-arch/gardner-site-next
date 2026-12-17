@@ -196,7 +196,7 @@ export function TermsServ() {
               </div>
               <div>
                 <p className="font-semibold">Email</p>
-                <p className="text-gray-300">support@gardnerplumbing.com</p>
+                <p className="text-gray-300">office@gardnerplumbingco.com</p>
               </div>
               <div>
                 <p className="font-semibold">Service Area</p>

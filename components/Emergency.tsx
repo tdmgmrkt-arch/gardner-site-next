@@ -198,8 +198,8 @@ const promise = [
   },
   {
     icon: DollarSign,
-    title: "No Trip Fees, No Pressure",
-    desc: "Free in-home estimates. No dispatch fee, no service-call fee, no obligation to proceed.",
+    title: "No Trip Fee on Scheduled Visits",
+    desc: "Scheduled visits have no trip fee, dispatch fee, or service-call fee, and there is no obligation to proceed. After-hours emergency dispatch fees may apply.",
   },
   {
     icon: Shield,
@@ -1072,7 +1072,7 @@ export function Emergency({ reviewCount = publishedReviews.countLabel, ratingLab
           {/* Inline CTA */}
           <div className="glassmorphism-dark rounded-2xl sm:rounded-3xl p-6 sm:p-8 border border-white/10 shadow-luxury hover-lift text-center">
             <p className="text-gray-300 mb-6">
-              Unsure if it's an emergency? Call and a live dispatcher will guide you through shutting off water or gas and determine whether immediate dispatch is necessary.
+              Unsure if it's an emergency? Call and a live dispatcher will help you shut off the water, when it is safe to do so, and will determine whether immediate dispatch is necessary. Dispatchers do not guide callers through shutting off gas.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:9512464337">

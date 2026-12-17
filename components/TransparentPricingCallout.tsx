@@ -21,7 +21,7 @@ const examples = [
 
 const guarantees = [
   { icon: FileText, text: "Written estimate before work begins" },
-  { icon: Ban, text: "No trip fees, no service-call fees" },
+  { icon: Ban, text: "No trip fee on scheduled visits. After-hours fees may apply" },
   { icon: Receipt, text: "Flat-rate pricing — no hourly surprises" },
 ];
 
@@ -74,7 +74,7 @@ export function TransparentPricingCallout() {
           </h2>
 
           <p className="text-base sm:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">
-            Flat-rate pricing, written estimates, no trip fees. Here's what typical Riverside County jobs actually run — no bait-and-switch, no hourly guessing.
+            Flat-rate pricing and written estimates. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply. Here's what typical Riverside County jobs actually run — no bait-and-switch, no hourly guessing.
           </p>
         </div>
 

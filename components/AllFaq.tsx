@@ -40,7 +40,7 @@ const faqCategories = [
       { question: "What's the difference between hydro-jetting and snaking?", answer: "Snaking clears clogs but leaves buildup; jetting fully cleans pipe walls." },
       { question: "Can hydro-jetting remove tree roots?", answer: "Yes, with specialized nozzles to cut and flush roots out completely." },
       { question: "How long does hydro-jetting take?", answer: "Usually 1–2 hours for homes, longer for commercial systems." },
-      { question: "How often should I have my septic tank pumped?", answer: "Every 3 to 5 years, depending on the size of your tank, the number of people in your household, and your water usage." },
+      { question: "Do you pump or clean septic tanks?", answer: "No. Gardner Plumbing does not perform septic tank pumping or septic tank cleaning. We repair and replace sewer lines and service the plumbing lines on properties that use a septic system." },
       { question: "What shouldn't I put down my drains or in my septic system?", answer: "Avoid flushing anything other than human waste and toilet paper. Do not put grease, coffee grounds, 'flushable' wipes, or harsh chemicals down your drains." },
     ]
   },

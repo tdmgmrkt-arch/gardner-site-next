@@ -218,7 +218,7 @@ export default async function PipeBurstPage() {
         <GardnerPromise reviewCount={reviewCount} />
         <FinalCallCta
           heading="Stop the Water. Call Now."
-          subheading="Gardner Plumbing Co. dispatches licensed plumbers to homes across Riverside County and neighboring communities — 24 hours a day, 7 days a week. No trip fees. Written estimate before work begins. CSLB #1073177."
+          subheading="Gardner Plumbing Co. dispatches licensed plumbers to homes across Riverside County and neighboring communities — 24 hours a day, 7 days a week. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply. Written estimate before work begins. CSLB #1073177."
         />
       </main>
     </div>

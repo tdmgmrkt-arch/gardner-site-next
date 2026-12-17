@@ -165,7 +165,7 @@ const faqs = [
   {
     question: "What does pipe bursting cost in Murrieta?",
     answer:
-      "Pipe bursting is quoted per project rather than from a published per-foot rate, because the variables that move the price — depth, pit placement, surface restoration, permits — vary more between jobs than footage does. For reference, our published sewer pricing covers camera inspection at $250 to $400 and conventional sewer line replacement at $50 to $250 per linear foot. Your pipe bursting quote is prepared after the camera inspection and given to you in writing before work begins. There is no trip fee for the visit and no obligation to proceed.",
+      "Pipe bursting is quoted per project rather than from a published per-foot rate, because the variables that move the price — depth, pit placement, surface restoration, permits — vary more between jobs than footage does. For reference, our published sewer pricing covers camera inspection at $250 to $400 and conventional sewer line replacement at $50 to $250 per linear foot. Your pipe bursting quote is prepared after the camera inspection and given to you in writing before work begins. A scheduled visit has no trip fee and there is no obligation to proceed. After-hours emergency dispatch fees may apply.",
   },
   {
     question: "What happens to my lawn, driveway, and landscaping?",
@@ -277,7 +277,7 @@ export function PipeBursting() {
                   { icon: Droplets, text: "Full-Run Replacement" },
                   { icon: Award, text: "Can Upsize Diameter" },
                   { icon: DollarSign, text: "Written Estimate First" },
-                  { icon: Phone, text: "No Trip Fees" },
+                  { icon: Phone, text: "No Trip Fee on Scheduled Visits" },
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-3 text-gray-300">
                     <item.icon className="h-5 w-5 text-green-400" />
@@ -374,7 +374,7 @@ export function PipeBursting() {
                   </div>
                 </Link>
                 <span className="text-red-100 font-semibold text-sm sm:text-base">
-                  Get a second opinion — camera inspection, no trip fee
+                  Get a second opinion — a scheduled camera inspection has no trip fee. After-hours fees may apply
                 </span>
               </div>
             </div>

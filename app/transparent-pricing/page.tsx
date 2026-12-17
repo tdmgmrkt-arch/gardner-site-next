@@ -8,14 +8,14 @@ import { businessProfile, siteConfig } from "@/lib/site-config";
 export const metadata = {
   title: "Transparent Pricing",
   description:
-    "Gardner Plumbing Co. provides upfront, written pricing for all plumbing repairs and installations in Riverside County and neighboring communities. No trip fees, no hidden charges — ever.",
+    "Gardner Plumbing Co. provides upfront, written pricing for all plumbing repairs and installations in Riverside County and neighboring communities. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply.",
   alternates: {
     canonical: "/transparent-pricing",
   },
   openGraph: {
     title: "Transparent Pricing | Gardner Plumbing Co.",
     description:
-      "Gardner Plumbing Co. provides upfront, written pricing for all plumbing repairs and installations in Riverside County and neighboring communities. No trip fees, no hidden charges — ever.",
+      "Gardner Plumbing Co. provides upfront, written pricing for all plumbing repairs and installations in Riverside County and neighboring communities. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply.",
     url: "/transparent-pricing",
     images: ["/gardner_logo.webp"],
   },
@@ -23,7 +23,7 @@ export const metadata = {
     card: "summary_large_image",
     title: "Transparent Pricing | Gardner Plumbing Co.",
     description:
-      "Upfront, written plumbing pricing with no trip fees. Serving Riverside County and neighboring communities for 30+ years.",
+      "Upfront, written plumbing pricing. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply. Serving Riverside County and neighboring communities for 30+ years.",
   },
 };
 
@@ -53,7 +53,7 @@ const serviceSchema = {
   "@type": "Service",
   name: "Transparent Plumbing Pricing",
   description:
-    "Gardner Plumbing Co. provides free in-home estimates with written, flat-rate pricing for all plumbing services in Riverside County and neighboring communities. No trip fees, no surprise charges.",
+    "Gardner Plumbing Co. provides free in-home estimates with written, flat-rate pricing for all plumbing services in Riverside County and neighboring communities. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply.",
   provider: {
     "@id": businessProfile.id,
   },
@@ -82,9 +82,7 @@ const serviceSchema = {
   serviceType: "Plumbing",
   offers: {
     "@type": "Offer",
-    description: "Free in-home estimate — no trip fee, no obligation",
-    price: "0",
-    priceCurrency: "USD",
+    description: "Scheduled in-home estimate — no trip fee. After-hours emergency dispatch fees may apply",
     availability: "https://schema.org/InStock",
   },
 };
@@ -107,7 +105,7 @@ const faqSchema = {
       name: "Does Gardner Plumbing Co. charge a trip fee?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Gardner Plumbing Co. does not charge a trip fee, dispatch fee, or service call fee. The estimate visit is free.",
+        text: "Scheduled visits have no trip fee, dispatch fee, or service-call fee, and the estimate visit is free. After-hours emergency dispatch fees may apply. The office or technician confirms any charges.",
       },
     },
     {
@@ -222,7 +220,7 @@ export default async function TransparentPricingPage() {
         />
         <FinalCallCta
           heading="Get a Written, Upfront Quote"
-          subheading="Every quote is documented before any work begins. Call now or request a free estimate online — no trip fees, no hidden charges."
+          subheading="Every quote is documented before any work begins. Call now or request a free estimate online — no trip fee on scheduled visits. After-hours emergency dispatch fees may apply."
         />
       </main>
     </div>

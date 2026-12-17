@@ -116,7 +116,7 @@ const faqSchema = {
       name: "Is there a trip charge for cities farther from Murrieta?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "No. Gardner Plumbing Co. does not charge trip fees or service-call fees to any of our 20 service cities. The Gardner Promise includes free in-home estimates and no dispatch fee — regardless of whether the call is in Murrieta or Banning.",
+        text: "Scheduled visits have no trip fee or service-call fee in any of our 20 service cities, including Murrieta and Banning. After-hours emergency dispatch fees may apply. The office or technician confirms any charges.",
       },
     },
     {

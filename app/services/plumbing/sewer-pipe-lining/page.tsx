@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question: "What does sewer pipe lining cost?",
-    answer: `Trenchless sewer line repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. For comparison, conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, typically ${approvedPricing.traditionalReplacementProject} for a complete residential line, and a sewer camera inspection runs ${approvedPricing.cameraInspection}. The band is wide because depth, access, diameter, and how much cleaning the host pipe needs first all move the figure. Your own number comes in writing after the inspection, with no trip fee for the visit.`,
+    answer: `Trenchless sewer line repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. For comparison, conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, typically ${approvedPricing.traditionalReplacementProject} for a complete residential line, and a sewer camera inspection runs ${approvedPricing.cameraInspection}. The band is wide because depth, access, diameter, and how much cleaning the host pipe needs first all move the figure. Your own number comes in writing after the inspection, with no trip fee on a scheduled visit. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "Will lining work on my line?",

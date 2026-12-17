@@ -149,7 +149,7 @@ const faqs = [
   },
   {
     question: "What does a sewer camera inspection cost in Murrieta?",
-    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. That is a published figure on our pricing page rather than a number that moves depending on what the camera finds. There is no trip fee for the visit. If the inspection leads to work, you get a written estimate for that work before anything is scheduled, and the price on the estimate is the price on the invoice.`,
+    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. That is a published figure on our pricing page rather than a number that moves depending on what the camera finds. A scheduled visit has no trip fee. After-hours emergency dispatch fees may apply. If the inspection leads to work, you get a written estimate for that work before anything is scheduled, and the price on the estimate is the price on the invoice.`,
   },
   {
     question: "What do I actually get at the end of it?",
@@ -272,7 +272,7 @@ export function SewerCameraInspection() {
                     text: `${approvedPricing.cameraInspection}`,
                   },
                   { icon: Shield, text: "Findings, Not a Sales Pitch" },
-                  { icon: Phone, text: "No Trip Fees" },
+                  { icon: Phone, text: "No Trip Fee on Scheduled Visits" },
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-3 text-gray-300">
                     <item.icon className="h-5 w-5 text-green-400" />
@@ -849,7 +849,7 @@ export function SewerCameraInspection() {
               Book a Sewer Camera Inspection
             </h2>
             <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
-              {approvedPricing.cameraInspection}, no trip fee, and you watch the
+              {approvedPricing.cameraInspection}. A scheduled visit has no trip fee. After-hours emergency dispatch fees may apply. You watch the
               footage with the technician. Whatever comes next gets a written
               estimate before it is scheduled.
             </p>

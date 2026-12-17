@@ -24,9 +24,9 @@ const pillars = [
   },
   {
     icon: Tag,
-    title: "No Trip Fees, No Pressure",
+    title: "No Trip Fee on Scheduled Visits",
     description:
-      "Free in-home estimates. No dispatch fee, no service-call fee, no obligation to proceed.",
+      "Scheduled visits have no trip fee, dispatch fee, or service-call fee, and there is no obligation to proceed. After-hours emergency dispatch fees may apply.",
   },
   {
     icon: BadgeCheck,

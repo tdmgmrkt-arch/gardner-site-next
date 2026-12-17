@@ -199,7 +199,7 @@ export default async function SlabLeakPage() {
         <GardnerPromise reviewCount={reviewCount} />
         <FinalCallCta
           heading="Call Gardner Plumbing Co. Now"
-          subheading="Slab leak detection and repair throughout Riverside County and neighboring communities. CSLB #1073177. 1,400+ Google reviews. No trip fees. Written estimate before work begins."
+          subheading="Slab leak detection and repair throughout Riverside County and neighboring communities. CSLB #1073177. 1,400+ Google reviews. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply. Written estimate before work begins."
         />
       </main>
     </div>

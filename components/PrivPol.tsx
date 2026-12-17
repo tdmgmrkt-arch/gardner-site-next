@@ -182,7 +182,7 @@ export function PrivPol() {
                 <Phone className="h-4 w-4 text-red-500" /> (951) 246-4337
               </li>
               <li className="flex items-center gap-2">
-                <Mail className="h-4 w-4 text-red-500" /> gardnerplumbingco@gmail.com
+                <Mail className="h-4 w-4 text-red-500" /> office@gardnerplumbingco.com
               </li>
               <li className="flex items-center gap-2">
                 <MapPin className="h-4 w-4 text-red-500" /> Riverside County, CA
