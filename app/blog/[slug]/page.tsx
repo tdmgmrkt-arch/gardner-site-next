@@ -92,7 +92,7 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
     "dateModified": post.date,
     "author": {
       "@type": "Organization",
-      "name": post.author,
+      "name": "Gardner Plumbing Company",
       "url": "https://gardnerplumbingco.com"
     },
     "publisher": {

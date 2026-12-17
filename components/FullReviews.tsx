@@ -561,7 +561,7 @@ export async function FullReviews() {
               </h2>
               
               <p className="text-lg text-gray-300 mb-8 leading-relaxed">
-                Our commitment to excellence and customer satisfaction has earned us thousands of 5-star reviews. Here's what sets us apart:
+                Our commitment to excellence and customer satisfaction has earned a 4.9 rating on Google from 1,400+ reviews. Here's what sets us apart:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">

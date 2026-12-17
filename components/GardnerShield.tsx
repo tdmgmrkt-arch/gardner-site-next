@@ -296,7 +296,7 @@ export function GardnerShield({
 
               {/* Trust strip */}
               <p className="text-base text-gray-400 mb-10 font-medium">
-                {reviewCount} Five-Star Google Reviews &nbsp;&middot;&nbsp;{" "}
+                {reviewCount} Google reviews &nbsp;&middot;&nbsp;{" "}
                 {ratingLabel}&#9733; Rated &nbsp;&middot;&nbsp; Nootbaar Plumbing Inc. dba Gardner Plumbing Company &nbsp;&middot;&nbsp; CSLB #1073177 &nbsp;&middot;&nbsp; 30+ Years
               </p>
 
@@ -1158,7 +1158,7 @@ export function GardnerShield({
 
               <p className="text-sm text-gray-500 mb-8">
                 Nootbaar Plumbing Inc. dba Gardner Plumbing Company &nbsp;&middot;&nbsp; CSLB #1073177 &nbsp;&middot;&nbsp; Licensed, Bonded &amp; Insured &nbsp;&middot;&nbsp;{" "}
-                {reviewCount} Five-Star Google Reviews
+                {reviewCount} Google reviews
               </p>
 
               {/* Trust strip */}
@@ -1175,7 +1175,7 @@ export function GardnerShield({
                   <span className="mx-3 text-gray-600" aria-hidden="true">
                     &middot;
                   </span>
-                  {reviewCount} five-star Google reviews
+                  {reviewCount} Google reviews
                   <span className="mx-3 text-gray-600" aria-hidden="true">
                     &middot;
                   </span>

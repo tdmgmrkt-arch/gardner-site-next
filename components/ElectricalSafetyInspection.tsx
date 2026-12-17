@@ -153,7 +153,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Inspections are performed by licensed CA electricians, not home inspectors with a general checklist. Electrical code expertise matters when the report is being reviewed by an insurer or real estate attorney.",
+      "Inspections are performed by trained technicians, not home inspectors with a general checklist. Electrical code expertise matters when the report is being reviewed by an insurer or real estate attorney.",
   },
   {
     icon: Clock,

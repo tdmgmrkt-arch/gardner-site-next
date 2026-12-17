@@ -685,7 +685,7 @@ export function EmergencyElectrical() {
                 Temecula, Menifee, and the greater Inland Empire (CSLB #1073177 &mdash;
                 C-36 Plumbing, B General Building, C-4 Boiler and Hot Water Heating). Our electrical team responds to emergencies around the clock
                 — averaging 60-minute on-site arrival across our primary service
-                area. In 4.9 stars across hundreds of Google reviews, fast
+                area. In 4.9 stars across 1,400+ Google reviews, fast
                 emergency response is the quality homeowners mention most.
               </p>
 

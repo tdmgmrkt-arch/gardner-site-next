@@ -212,7 +212,7 @@ export function CleanVisitPromisePage({ reviewCount = publishedReviews.countLabe
               </span>
               <span className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />
-                {reviewCount} five-star Google reviews
+                {reviewCount} Google reviews
               </span>
               <span className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />

@@ -413,7 +413,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
 
               {/* Trust strip */}
               <p className="text-base text-gray-400 mb-10 font-medium">
-                30+ Years &nbsp;·&nbsp; {reviewCount} Five-Star Google Reviews &nbsp;·&nbsp; No Trip Fees, No Surprises &nbsp;·&nbsp; CSLB #1073177
+                30+ Years &nbsp;·&nbsp; {reviewCount} Google reviews &nbsp;·&nbsp; No Trip Fees, No Surprises &nbsp;·&nbsp; CSLB #1073177
               </p>
 
               {/* Key trust points */}
@@ -701,7 +701,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
           {/* Trust strip — stats moved below grid */}
           <div className="mt-12 grid grid-cols-2 lg:grid-cols-4 gap-4">
             {[
-              { icon: Star, stat: reviewCount, label: "Five-Star Google Reviews" },
+              { icon: Star, stat: reviewCount, label: "Google reviews" },
               { icon: Award, stat: "30+", label: "Years Serving Southern California" },
               { icon: Shield, stat: "CSLB #1073177", label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company" },
               { icon: DollarSign, stat: "$0", label: "Trip Fee — Always Free" },

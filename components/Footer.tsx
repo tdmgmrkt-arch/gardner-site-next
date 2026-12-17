@@ -317,7 +317,7 @@ export function Footer() {
           <div className="glassmorphism-dark rounded-xl sm:rounded-2xl p-4 sm:p-6 shadow-luxury">
             <div className="flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4">
               <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
-                <p className="text-gray-400 text-xs sm:text-sm">© {new Date().getFullYear()} Gardner Plumbing Co. All rights reserved.</p>
+                <p className="text-gray-400 text-xs sm:text-sm">© {new Date().getFullYear()} Gardner Plumbing Company. All rights reserved.</p>
                 <div className="flex items-center gap-1 sm:gap-2 text-xs sm:text-sm">
                   <Star className="h-3 w-3 sm:h-4 sm:w-4 text-yellow-400 drop-shadow-sm" />
                   <span className="text-gray-400">4.9★ Rated Service</span>
