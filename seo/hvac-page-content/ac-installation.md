@@ -177,7 +177,7 @@ Why Choose Our HVAC Team
 
 ### Section Intro Paragraph (60 words)
 ```
-Gardner Plumbing Co. is a licensed HVAC contractor serving Murrieta, Temecula, Menifee, and the greater Inland Empire (CA Contractor's License {{CSLB_C20_LICENSE_TBD}}). Our HVAC team has installed over 500 cooling systems across Riverside County — from single-zone replacements in Canyon Lake to full-home central air builds in new construction in Menifee. Financing options available for qualified homeowners — ask about [0% AC financing](/financing) when you call.
+Gardner Plumbing Co. is a licensed HVAC contractor serving Murrieta, Temecula, Menifee, and the greater Inland Empire (CA Contractor's License {{CSLB_C20_LICENSE_TBD}}). Our HVAC team has installed over 500 cooling systems across Riverside County — from single-zone replacements in Canyon Lake to full-home central air builds in new construction in Menifee. Financing options available for qualified homeowners — see our [flexible financing options](/financing). Rates, terms, and promotional offers are set by the lending partner at the time of application.
 ```
 
 ### 4 Benefit Cards
@@ -366,7 +366,7 @@ New AC installation across Murrieta, Temecula, and the Inland Empire. Proper loa
 ### Optional [O]
 | Anchor Text | href | Section |
 |---|---|---|
-| "0% AC financing" | `/financing` | Why Choose Us intro (written above) |
+| "flexible financing options" | `/financing` | Why Choose Us intro (written above) |
 | "Financing options" | `/financing` | FAQ Q3 answer (written above) |
 
 ---

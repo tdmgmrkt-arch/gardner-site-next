@@ -29,9 +29,6 @@ import {
   CheckCircle,
   ArrowRight,
   CreditCard,
-  Percent,
-  Tag,
-  Gift
 } from "lucide-react";
 
 export function Contact() {
@@ -449,7 +446,7 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           
-          {/* Left Column - Contact Form & Special Offers */}
+          {/* Left Column - Contact Form & Flexible Financing */}
           <div className="space-y-8 animate-fade-in">
             {/* Contact Form */}
             <div
@@ -642,48 +639,44 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
               </form>
             </div>
             
-            {/* Special Offers Card */}
+            {/* Flexible Financing Card */}
             <div className="glassmorphism-dark rounded-3xl backdrop-blur-xl border border-white/10 shadow-luxury overflow-hidden hover-lift animate-slide-up">
               <div className="relative overflow-hidden px-6 sm:px-8 py-6 sm:py-8" style={{ background: `linear-gradient(135deg, #8B0000 0%, #DC2626 50%, #B91C1C 100%)`, boxShadow: `inset 0 2px 0 rgba(255, 255, 255, 0.2), inset 0 -2px 0 rgba(0, 0, 0, 0.2), 0 8px 32px rgba(139, 0, 0, 0.4)` }}>
                 <div className="relative flex items-center justify-center gap-4">
                   <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm border border-white/30 shadow-inner">
-                    <Gift className="h-6 w-6 text-white drop-shadow-sm" />
+                    <CreditCard className="h-6 w-6 text-white drop-shadow-sm" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white drop-shadow-lg">Special Offers</h3>
+                  <h3 className="text-2xl font-bold text-white drop-shadow-lg">Flexible Financing</h3>
                 </div>
               </div>
               <div className="p-6 sm:p-8">
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                <p className="text-gray-300 mb-6 leading-relaxed text-center">
+                  Flexible financing options available on approved credit. Rates, terms, and promotional offers are set by the lending partner at the time of application.
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                   <div className="flex flex-col items-center text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 group">
                     <div className="w-12 h-12 bg-gradient-to-br from-green-600 to-green-500 rounded-xl flex items-center justify-center shadow-lg mb-3 group-hover:scale-110 transition-transform duration-300">
                       <CreditCard className="h-6 w-6 text-white drop-shadow-sm" />
                     </div>
                     <h4 className="text-white font-bold text-sm mb-1 group-hover:text-green-100 transition-colors duration-300">Financing Available</h4>
-                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Easy payment plans</p>
+                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">On approved credit</p>
                   </div>
                   <div className="flex flex-col items-center text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 group">
                     <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-500 rounded-xl flex items-center justify-center shadow-lg mb-3 group-hover:scale-110 transition-transform duration-300">
-                      <Percent className="h-6 w-6 text-white drop-shadow-sm" />
+                      <Shield className="h-6 w-6 text-white drop-shadow-sm" />
                     </div>
-                    <h4 className="text-white font-bold text-sm mb-1 group-hover:text-blue-100 transition-colors duration-300">0% APR Plans</h4>
-                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Qualified customers</p>
-                  </div>
-                  <div className="flex flex-col items-center text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 group">
-                    <div className="w-12 h-12 bg-gradient-to-br from-purple-600 to-purple-500 rounded-xl flex items-center justify-center shadow-lg mb-3 group-hover:scale-110 transition-transform duration-300">
-                      <Tag className="h-6 w-6 text-white drop-shadow-sm" />
-                    </div>
-                    <h4 className="text-white font-bold text-sm mb-1 group-hover:text-purple-100 transition-colors duration-300">Exclusive Coupons</h4>
-                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Save on services</p>
+                    <h4 className="text-white font-bold text-sm mb-1 group-hover:text-blue-100 transition-colors duration-300">Lending Partners</h4>
+                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">GreenSky and Service Finance</p>
                   </div>
                 </div>
-                <a href = "/financing">
+                <Link href="/financing">
                 <Button className="w-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white px-8 py-4 transition-all duration-300 rounded-xl shadow-lg border border-green-400/20 group">
                   <span className="flex items-center justify-center gap-3">
-                    <Gift className="h-5 w-5 group-hover:scale-110 transition-transform duration-300" />
-                    View Current Specials
+                    <ArrowRight className="h-5 w-5 group-hover:translate-x-0.5 transition-transform duration-300" />
+                    Explore Financing Options
                   </span>
                 </Button>
-                </a>
+                </Link>
               </div>
             </div>
           </div>

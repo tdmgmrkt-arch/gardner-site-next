@@ -679,14 +679,14 @@ export function AcInstallation() {
                 Ventilating and Air-Conditioning, plus C-38 Refrigeration). Our HVAC team has installed over 500 cooling systems across
                 Riverside County — from single-zone replacements in Canyon Lake
                 to full-home central air builds in new construction in Menifee.
-                Financing options available for qualified homeowners — ask about{" "}
+                Financing options available for qualified homeowners — see our{" "}
                 <Link
                   href="/financing"
                   className="text-red-400 hover:text-red-300 underline"
                 >
-                  0% AC financing
-                </Link>{" "}
-                when you call.
+                  flexible financing options
+                </Link>
+                . Rates, terms, and promotional offers are set by the lending partner at the time of application.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">

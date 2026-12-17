@@ -276,7 +276,7 @@ Intent: Transactional
 | /services/hvac/ac/ac-maintenance | "AC maintenance", "protect your new system with annual service" | [R] |
 | /services/hvac/ac/mini-split | "ductless mini-split systems", "no-duct installation option" | [R] |
 | /services/hvac/heating/heat-pump | "heat pump systems", "dual heating and cooling option" | [O] |
-| /financing | "AC financing", "0% financing options" | [O] |
+| /financing | "AC financing", "flexible financing options" | [O] |
 
 **Links IN:**
 - /services/hvac/ac [M]
