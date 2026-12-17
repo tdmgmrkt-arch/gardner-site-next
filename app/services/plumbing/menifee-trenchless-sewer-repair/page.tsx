@@ -15,7 +15,7 @@ export const metadata: Metadata = {
     title:
       "Trenchless Sewer Repair & Pipe Bursting in Menifee, CA | Gardner Plumbing Co.",
     description:
-      "No-dig sewer repair and pipe bursting for Menifee homes. We camera the line first, then recommend a method. Written estimate, no trip fee.",
+      "No-dig sewer repair and pipe bursting for Menifee homes. We camera the line first, then recommend a method. Written estimate. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply.",
     url: `https://gardnerplumbingco.com${path}`,
     images: ["/gardner_logo.webp"],
   },
@@ -28,7 +28,7 @@ const faqs = [
   { question: city.localConcern.question, answer: city.localConcern.answer },
   {
     question: `What does trenchless sewer work cost in ${city.name}?`,
-    answer: `Our published figures apply across the service area: a sewer camera inspection runs ${approvedPricing.cameraInspection}, trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot} — typically ${approvedPricing.traditionalReplacementProject} for a complete residential line. Pipe bursting is quoted per project rather than from a standard rate, because depth, access pit placement, surface restoration, and permits move the number more than footage alone does. Your own figure comes in writing after the camera inspection, and there is no trip fee for the visit.`,
+    answer: `Our published figures apply across the service area: a sewer camera inspection runs ${approvedPricing.cameraInspection}, trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot} — typically ${approvedPricing.traditionalReplacementProject} for a complete residential line. Pipe bursting is quoted per project rather than from a standard rate, because depth, access pit placement, surface restoration, and permits move the number more than footage alone does. Your own figure comes in writing after the camera inspection, and a scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: `Does trenchless really mean no digging in ${city.name}?`,

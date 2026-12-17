@@ -153,7 +153,7 @@ const faqs = [
   },
   {
     question: "What does sewer line repair cost in Murrieta?",
-    answer: `It depends entirely on what the camera finds, which is why the inspection comes first. For reference, our published figures are ${approvedPricing.cameraInspection} for a sewer camera inspection and ${approvedPricing.hydroJetting} for hydro jetting. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and full conventional replacement runs ${approvedPricing.traditionalReplacementPerFoot}. A localized repair sits well below a replacement — that gap is exactly why we diagnose before quoting. Your own number comes in writing after the inspection, with no trip fee for the visit.`,
+    answer: `It depends entirely on what the camera finds, which is why the inspection comes first. For reference, our published figures are ${approvedPricing.cameraInspection} for a sewer camera inspection and ${approvedPricing.hydroJetting} for hydro jetting. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and full conventional replacement runs ${approvedPricing.traditionalReplacementPerFoot}. A localized repair sits well below a replacement — that gap is exactly why we diagnose before quoting. Your own number comes in writing after the inspection, with no trip fee on a scheduled visit. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "Do you dig up the yard to repair a sewer line?",
@@ -183,7 +183,7 @@ const faqs = [
   {
     question: "How quickly can someone come out?",
     answer:
-      "An actively backing-up main line is an emergency and we dispatch 24/7 for it, every day of the year. A diagnostic visit for a line that is draining but behaving oddly gets scheduled normally. Either way there is no trip fee and no obligation to proceed with whatever we find. Call (951) 246-4337 and we will tell you honestly which of the two your situation is.",
+      "An actively backing-up main line is an emergency and we dispatch 24/7 for it, every day of the year. A diagnostic visit for a line that is draining but behaving oddly gets scheduled normally. A scheduled diagnostic visit has no trip fee, and there is no obligation to proceed with whatever we find. After-hours emergency dispatch fees may apply. Call (951) 246-4337 and we will tell you honestly which of the two your situation is.",
   },
 ];
 
@@ -365,7 +365,7 @@ export function SewerLineRepair() {
                   </div>
                 </Link>
                 <span className="text-red-100 font-semibold text-sm sm:text-base">
-                  24/7 emergency dispatch — no trip fee
+                  24/7 emergency dispatch. After-hours fees may apply
                 </span>
               </div>
             </div>

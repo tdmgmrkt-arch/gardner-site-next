@@ -11,7 +11,7 @@ export const metadata: Metadata = {
     title:
       "Sewer Camera Inspection Murrieta, CA | Video Pipe Inspection | Gardner Plumbing Co.",
     description:
-      "A camera run from the cleanout turns a hunch about your sewer line into a finding you can act on. Published price, no trip fee.",
+      "A camera run from the cleanout turns a hunch about your sewer line into a finding you can act on. Published price. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply.",
     url: "https://gardnerplumbingco.com/services/plumbing/sewer-camera-inspection",
     images: ["/gardner_logo.webp"],
   },
@@ -31,7 +31,7 @@ const faqs = [
   },
   {
     question: "What does a sewer camera inspection cost in Murrieta?",
-    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. That is a published figure on our pricing page rather than a number that moves depending on what the camera finds. There is no trip fee for the visit. If the inspection leads to work, you get a written estimate for that work before anything is scheduled, and the price on the estimate is the price on the invoice.`,
+    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. That is a published figure on our pricing page rather than a number that moves depending on what the camera finds. A scheduled visit has no trip fee. After-hours emergency dispatch fees may apply. If the inspection leads to work, you get a written estimate for that work before anything is scheduled, and the price on the estimate is the price on the invoice.`,
   },
   {
     question: "What do I actually get at the end of it?",

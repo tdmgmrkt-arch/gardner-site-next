@@ -90,12 +90,12 @@ const emergencyReasons = [
     {
       question: "Do you offer emergency gas line service?",
       answer:
-        "Yes! We provide 24/7 emergency gas line service throughout Riverside County. Call us immediately for urgent issues like gas leaks or gas smell emergencies.",
+        "If you smell gas or suspect a leak, leave the area safely right away. Avoid flames, switches, and anything that could spark. Do not look for the leak or operate a gas valve. From outside, call 911 and notify SoCalGas. Once the utility has secured the scene, call Gardner Plumbing at (951) 246-4337. Our licensed technicians can then locate and repair the gas line. We provide 24/7 gas line repair throughout Riverside County after the scene is safe.",
     },
     {
       question: "What are signs I need gas line repair?",
       answer:
-        "Common signs include: gas smell near appliances or outdoors, hissing sounds near gas lines, dead vegetation near gas lines, dirt blowing from underground, or appliances not working properly.",
+        "A rotten-egg or sulfur smell is the warning to leave. Do not stay to inspect lines, listen for the source, or check the meter. From outside, call 911 and SoCalGas, then call Gardner Plumbing for repair once the utility has secured the scene. Other problems that are not an active smell — an appliance that will not light, or a line that needs a new connection — can be scheduled with us directly.",
     },
     {
       question:
@@ -151,7 +151,7 @@ const services = [
       icon: AlertTriangle,
       title: "Emergency\nService",
       description:
-        "24/7 emergency gas line service for leaks, damage, or safety concerns - immediate response for gas emergencies throughout Riverside County.",
+        "Gas line repair after the utility has made the scene safe. If you smell gas, leave the area and call 911 and SoCalGas from outside before calling us.",
       features: [
         "24/7 Availability",
         "Immediate Response",

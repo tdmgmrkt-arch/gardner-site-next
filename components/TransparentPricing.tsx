@@ -44,7 +44,7 @@ const PHONE_DISPLAY = "(951) 246-4337";
 const PHONE_HREF = "tel:9512464337";
 
 const comparisonRows = [
-  { practice: "Trip fee or service call fee", competitors: "$75 – $300", gardner: "None" },
+  { practice: "Trip fee or service call fee", competitors: "$75 – $300", gardner: "None on scheduled visits" },
   { practice: "Written estimate before work begins", competitors: "Not always", gardner: "Always" },
   { practice: "Flat-rate pricing", competitors: "Varies", gardner: "Yes" },
   { practice: "Price changes after work starts", competitors: "Common", gardner: "Only with your approval" },
@@ -221,7 +221,7 @@ const faqs = [
   {
     question: "Does Gardner Plumbing Co. charge a trip fee?",
     answer:
-      "No. Gardner Plumbing Co. does not charge a trip fee, dispatch fee, or service call fee. The estimate visit is free.",
+      "Scheduled visits have no trip fee, dispatch fee, or service-call fee, and the estimate visit is free. After-hours emergency dispatch fees may apply. The office or technician confirms any charges.",
   },
   {
     question: "How much does drain cleaning cost in Southern California?",
@@ -394,7 +394,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
               <div className="inline-flex items-center gap-3 mb-8 px-6 py-3 bg-gradient-to-r from-red-600/20 to-red-500/20 rounded-full border border-red-500/30 backdrop-blur-sm">
                 <DollarSign className="h-5 w-5 text-red-400" />
                 <span className="text-red-400 font-semibold text-sm uppercase tracking-wider">
-                  No Surprises. No Trip Fees. Just Fair Prices.
+                  No Surprises. No Trip Fee on Scheduled Visits.
                 </span>
               </div>
 
@@ -413,7 +413,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
 
               {/* Trust strip */}
               <p className="text-base text-gray-400 mb-10 font-medium">
-                30+ Years &nbsp;·&nbsp; {reviewCount} Google reviews &nbsp;·&nbsp; No Trip Fees, No Surprises &nbsp;·&nbsp; CSLB #1073177
+                30+ Years &nbsp;·&nbsp; {reviewCount} Google reviews &nbsp;·&nbsp; No Trip Fee on Scheduled Visits &nbsp;·&nbsp; CSLB #1073177
               </p>
 
               {/* Key trust points */}
@@ -462,7 +462,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
               <div className="relative overflow-hidden rounded-3xl shadow-luxury hover:shadow-2xl transition-all duration-500">
                 <Image
                   src="/transparent-pricing.webp"
-                  alt="Gardner Plumbing Co. transparent pricing — upfront, written estimates with no trip fees"
+                  alt="Gardner Plumbing Co. transparent pricing — upfront, written estimates. No trip fee on scheduled visits"
                   width={1536}
                   height={1024}
                   priority
@@ -525,7 +525,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
               {/* 3 "No" promise badges */}
               <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 {[
-                  { label: "No Trip Fees", sub: "Free in-home estimates" },
+                  { label: "No Trip Fee on Scheduled Visits", sub: "After-hours fees may apply" },
                   { label: "No Surprise Add-Ons", sub: "Written quote = invoice" },
                   { label: "No Pressure Sales", sub: "Walk away anytime" },
                 ].map((item) => (
@@ -704,7 +704,7 @@ export function TransparentPricing({ reviewCount = publishedReviews.countLabel, 
               { icon: Star, stat: reviewCount, label: "Google reviews" },
               { icon: Award, stat: "30+", label: "Years Serving Southern California" },
               { icon: Shield, stat: "CSLB #1073177", label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company" },
-              { icon: DollarSign, stat: "$0", label: "Trip Fee — Always Free" },
+              { icon: DollarSign, stat: "Scheduled", label: "Visits have no trip fee. After-hours fees may apply." },
             ].map((item, idx) => {
               const Icon = item.icon;
               return (
