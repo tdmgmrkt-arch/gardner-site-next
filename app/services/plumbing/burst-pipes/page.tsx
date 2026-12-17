@@ -87,7 +87,7 @@ const serviceSchema = {
   "description": "24/7 emergency burst pipe repair, leak detection, slab leak repair, frozen pipe thawing, and whole-home repiping for residential and commercial properties across Riverside County and neighboring communities.",
   "provider": {
     "@type": "Plumber",
-    "name": "Gardner Plumbing Co.",
+    "name": "Gardner Plumbing Company",
     "telephone": "+1-951-246-4337",
     "url": "https://gardnerplumbingco.com",
     "hasCredential": "CSLB #1073177"

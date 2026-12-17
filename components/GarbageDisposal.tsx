@@ -158,7 +158,7 @@ const services = [
   {
     icon: Award,
     title: "Trusted Locally",
-    description: "Decades of service with 5-star reviews across Riverside County."
+    description: "Decades of service with a 4.9 rating on Google from 1,400+ reviews across Riverside County."
   }
 ];
 

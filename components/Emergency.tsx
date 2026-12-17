@@ -355,7 +355,7 @@ export function Emergency({ reviewCount = publishedReviews.countLabel, ratingLab
               <p className="text-xl text-gray-300 mb-6 leading-relaxed max-w-xl">
                 Gardner Plumbing Co. provides around-the-clock emergency plumbing across Riverside County and neighboring communities. With{" "}
                 <strong className="text-white">30+ years</strong> of experience,{" "}
-                <strong className="text-white">{reviewCount} five-star Google reviews</strong>, and a{" "}
+                <strong className="text-white">{reviewCount} Google reviews</strong>, and a{" "}
                 <strong className="text-white">45-minute arrival window</strong> in our core service area — a trained technician can be at your door fast.
               </p>
 
@@ -950,7 +950,7 @@ export function Emergency({ reviewCount = publishedReviews.countLabel, ratingLab
               </div>
               <div className="flex flex-col items-center gap-2">
                 <span className="text-3xl font-bold text-white">{reviewCount}</span>
-                <span className="text-gray-400 text-sm">Five-Star Google Reviews</span>
+                <span className="text-gray-400 text-sm">Google reviews</span>
               </div>
               <div className="flex flex-col items-center gap-2">
                 <span className="text-3xl font-bold text-white">25</span>

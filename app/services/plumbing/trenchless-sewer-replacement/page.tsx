@@ -103,7 +103,7 @@ const serviceSchema = {
     "Trenchless sewer lateral replacement for residential properties across Murrieta and Riverside County. Feasibility is established by camera inspection, access assessment, and permit review before a method is recommended and an itemized written quote is issued.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

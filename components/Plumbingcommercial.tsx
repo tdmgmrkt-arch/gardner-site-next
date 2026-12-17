@@ -98,7 +98,7 @@ export function Plumbingcommercial() {
       title: "Preventive Maintenance",
       desc: "Scheduled service to avoid failures and keep operations running.",
       bullets: ["Custom PM routes", "Reporting & tracking", "Priority response"],
-      link: "/services/maintenance-plans",
+      link: "/gardner-shield",
     },
     {
       icon: Shield,

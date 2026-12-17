@@ -94,7 +94,7 @@ const serviceSchema = {
     "Cured-in-place sewer pipe lining for residential properties across Murrieta and Riverside County. A resin liner is cured inside the existing lateral to form a continuous jointless pipe, where camera inspection confirms the host pipe qualifies.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

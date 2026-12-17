@@ -156,7 +156,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Every technician is a licensed CA electrician. Smart switch wiring, C-wire runs, and low-voltage cabling done to code.",
+      "Technicians are trained for smart-home wiring. Smart switch wiring, C-wire runs, and low-voltage cabling are done to code.",
   },
   {
     icon: Zap,

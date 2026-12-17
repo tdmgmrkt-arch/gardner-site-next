@@ -92,7 +92,7 @@ const serviceSchema = {
     "Professional AC repair services for residential properties across Murrieta, Temecula, and the Inland Empire. Same-day diagnostics, refrigerant leak repair, capacitor and compressor service.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

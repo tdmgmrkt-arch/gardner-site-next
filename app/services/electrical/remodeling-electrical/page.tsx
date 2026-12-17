@@ -37,7 +37,7 @@ const faqs = [
     question:
       "How does hiring one contractor for electrical, plumbing, and HVAC save money on a remodel?",
     answer:
-      "Multi-trade conflicts are a major source of remodel cost overruns. When separate contractors manage their own schedules, plumbing and electrical rough-in often collide — one trade installs pipes in locations that block the other's planned wire runs. Resolving those conflicts mid-project means rework, delay, and change orders. When the same contractor handles all three trades, the rough-in sequence is coordinated before anyone touches a wall. HVAC ductwork, plumbing drains, and electrical circuits are routed around each other in the planning phase rather than the demo phase. Our HVAC installation services at /services/hvac/ac-installation and plumbing services at /services/maintenance-plans are available on the same project timeline as your remodel electrical.",
+      "Multi-trade conflicts are a major source of remodel cost overruns. When separate contractors manage their own schedules, plumbing and electrical rough-in often collide — one trade installs pipes in locations that block the other's planned wire runs. Resolving those conflicts mid-project means rework, delay, and change orders. When the same contractor handles all three trades, the rough-in sequence is coordinated before anyone touches a wall. HVAC ductwork, plumbing drains, and electrical circuits are routed around each other in the planning phase rather than the demo phase. Our HVAC installation services at /services/hvac/ac-installation and plumbing services at /gardner-shield are available on the same project timeline as your remodel electrical.",
   },
   {
     question: "What electrical work does an ADU require in Riverside County?",
@@ -99,7 +99,7 @@ const serviceSchema = {
     "Professional remodeling and new construction electrical services across Murrieta, Temecula, and the Inland Empire. Rough-in wiring, finish electrical, ADU circuits, and multi-trade coordination.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

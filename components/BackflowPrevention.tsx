@@ -76,7 +76,7 @@ export function BackflowPrevention() {
       title: "Compliance Management",
       desc: "Complete program for property managers to track and schedule testing across multiple sites.",
       bullets: ["Annual reminders", "Multi-site portfolio tracking", "Digital records archive"],
-      link: "/services/maintenance-plans",
+      link: "/gardner-shield",
     },
   ];
 

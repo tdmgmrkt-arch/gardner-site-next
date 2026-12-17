@@ -68,7 +68,7 @@ const [isModalOpen, setIsModalOpen] = useState(false);
   ];
 
   const certifications = [
-    { name: businessProfile.dbaLine, number: businessProfile.licenseLabel },
+    { name: businessProfile.dbaLine, number: `· ${businessProfile.licenseLabel}` },
     { name: "Background Checked", status: "Technicians" },
     { name: "American Home Shield", rating: "Preferred Vendor" },
     { name: "Moen Certified", specialty: "Installer" }

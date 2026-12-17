@@ -92,12 +92,12 @@ export default function BlogPostPage({ params }: BlogPostPageProps) {
     "dateModified": post.date,
     "author": {
       "@type": "Organization",
-      "name": post.author,
+      "name": "Gardner Plumbing Company",
       "url": "https://gardnerplumbingco.com"
     },
     "publisher": {
       "@type": "Organization",
-      "name": "Gardner Plumbing Co.",
+      "name": "Gardner Plumbing Company",
       "logo": {
         "@type": "ImageObject",
         "url": "https://gardnerplumbingco.com/gardner_logo.webp"

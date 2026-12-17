@@ -70,8 +70,10 @@ export const localBusinessSchema = {
     },
   ],
   sameAs: [
-    "https://www.facebook.com/gardnerplumbingco",
-    "https://www.google.com/search?q=Gardner+Plumbing+Company",
+    "https://www.facebook.com/people/Gardner-Plumbing-Company/100063665179161/",
+    "https://www.instagram.com/gardnerplumbingco/",
+    "https://www.youtube.com/channel/UCn8DkWu_niFYrW7jCtsUkUg",
+    "https://www.yelp.com/biz/gardner-plumbing-company-murrieta-9",
   ],
   hasCredential: {
     "@type": "EducationalOccupationalCredential",

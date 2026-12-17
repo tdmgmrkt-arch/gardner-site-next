@@ -38,57 +38,6 @@ const iconMap = {
   Clock,
 };
 
-export const featuredReviews = [
-  {
-    name: "Sarah Johnson",
-    location: "Temecula, CA",
-    rating: 5,
-    service: "Water Heater Installation",
-    review: "Outstanding service from start to finish! Gardner Plumbing installed our new tankless water heater professionally and efficiently. The technician was knowledgeable, clean, and explained everything clearly. We've had hot water instantly ever since. Highly recommend!",
-    verified: true
-  },
-  {
-    name: "Mike Rodriguez",
-    location: "Murrieta, CA", 
-    rating: 5,
-    service: "Emergency Repair",
-    review: "Called Gardner Plumbing on a Sunday night when our water heater started leaking everywhere. They came out within 2 hours and fixed the problem completely. Fair pricing and exceptional emergency service. These guys are the real deal!",
-    verified: true
-  },
-  {
-    name: "Jennifer Chen",
-    location: "Menifee, CA",
-    rating: 5,
-    service: "Drain Cleaning",
-    review: "Professional, reliable, and honest. Gardner Plumbing cleared our stubborn kitchen drain that other companies couldn't fix. They arrived on time, diagnosed the issue quickly, and had us back to normal in no time. Fair pricing too!",
-    verified: true
-  },
-  {
-    name: "David Thompson",
-    location: "Corona, CA",
-    rating: 5,
-    service: "Plumbing Repair",
-    review: "Excellent workmanship and customer service. Fixed multiple plumbing issues in our older home with expertise and care. The technician was courteous, explained the work needed, and cleaned up afterwards. Will definitely use again!",
-    verified: true
-  },
-  {
-    name: "Maria Gonzalez",
-    location: "Lake Elsinore, CA",
-    rating: 5,
-    service: "Water Heater Maintenance",
-    review: "Gardner Plumbing has been maintaining our water heater for 3 years now. Always professional, always on time, and they've kept our 12-year-old unit running like new. Their maintenance program is worth every penny!",
-    verified: true
-  },
-  {
-    name: "Robert Kim",
-    location: "Perris, CA",
-    rating: 5,
-    service: "Pipe Repair",
-    review: "Quick response for a burst pipe emergency. The team arrived within an hour, assessed the damage, and had everything repaired the same day. Professional, efficient, and reasonably priced. Saved us from a major disaster!",
-    verified: true
-  }
-];
-
 export const reviewStats = [
   {
     icon: "Star",
@@ -127,7 +76,7 @@ export const platforms = [
   {
     name: "Yelp",
     rating: 4.8,
-    reviews: "100+",
+    reviews: "200+",
     icon: "Y"
   },
   {
@@ -522,8 +471,14 @@ export async function FullReviews() {
                       <Star key={i} className={`h-4 w-4 ${colors.stars} fill-current`} />
                     ))}
                   </div>
-                  <div className={`${colors.rating} font-bold text-xl mb-1`}>{platform.rating}</div>
-                  <div className="text-gray-400 text-sm">{platform.reviews} reviews</div>
+                  {platform.name === "Yelp" ? (
+                    <div className={`${colors.rating} font-bold text-xl mb-1`}>4.8 on Yelp, 200+ reviews</div>
+                  ) : (
+                    <>
+                      <div className={`${colors.rating} font-bold text-xl mb-1`}>{platform.rating}</div>
+                      <div className="text-gray-400 text-sm">{platform.reviews} reviews</div>
+                    </>
+                  )}
                 </div>
               );
             })}
@@ -531,147 +486,6 @@ export async function FullReviews() {
         </div>
       </div>
     </section>
-
-      {/* Featured Customer Reviews */}
-      <section className="py-16 sm:py-20 lg:py-28 relative overflow-hidden">
-        <div className="absolute inset-0">
-          <div 
-            className="absolute inset-0"
-            style={{ 
-              background: `
-                radial-gradient(ellipse at top, #1f2937 0%, #111827 50%, #000000 100%),
-                linear-gradient(135deg, #202020 0%, #374151 50%, #1f2937 100%)
-              `
-            }}
-          />
-        </div>
-
-        <div id = "customer-testimonials" className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-16 animate-fade-in">
-            <div className="inline-flex items-center gap-3 mb-8 px-6 py-3 bg-gradient-to-r from-green-600/20 to-green-500/20 rounded-full border border-green-500/30 backdrop-blur-sm">
-              <MessageCircle className="h-5 w-5 text-green-400" />
-              <span className="text-green-400 font-semibold text-sm uppercase tracking-wider">Customer Testimonials</span>
-            </div>
-            <h2 className="text-3xl sm:text-4xl lg:text-5xl font-bold text-white mb-8 drop-shadow-lg leading-tight">
-              Real Stories from <span className="text-gradient bg-gradient-to-r from-green-400 to-blue-600 bg-clip-text text-transparent">Real Customers</span>
-            </h2>
-            <p className="text-lg text-gray-300 leading-relaxed max-w-4xl mx-auto">
-              Read authentic reviews from homeowners throughout Riverside County who have experienced our exceptional <Link href="/services" className="text-red-400 hover:text-red-300 underline">plumbing services</Link> firsthand.
-            </p>
-          </div>
-
-          <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 animate-slide-up">
-            {featuredReviews.map((review, index) => (
-               <Card 
-      className="group relative border-none overflow-hidden shadow-luxury hover-lift transition-all duration-500" 
-      style={{ 
-        backgroundColor: '#202020',
-        backgroundImage: 'linear-gradient(145deg, #202020 0%, #1a1a1a 100%)',
-        animationDelay: `${index * 100}ms`
-      }}
-    >
-      <div className="absolute inset-0 bg-gradient-to-br from-green-500/10 via-transparent to-blue-500/10 opacity-0 group-hover:opacity-100 transition-opacity duration-500 rounded-lg"></div>
-      <div className="absolute inset-[1px] bg-gradient-to-br from-gray-800 to-gray-900 rounded-lg"></div>
-      
-      <div className="relative z-10 p-8">
-        {/* Review Header */}
-        <div className="flex items-start justify-between mb-6">
-          <div className="flex items-center gap-4">
-            <div className="w-12 h-12 bg-gradient-to-br from-green-600 to-green-500 rounded-full flex items-center justify-center font-bold text-white text-lg">
-              {review.name.charAt(0)}
-            </div>
-            <div>
-              <div className="flex items-center gap-2 mb-1">
-                <h4 className="font-bold text-white">{review.name}</h4>
-                {review.verified && (
-                  <BadgeCheck className="h-4 w-4 text-green-400" />
-                )}
-              </div>
-              <div className="flex items-center gap-2 text-sm text-gray-400">
-                <MapPin className="h-3 w-3" />
-                <span>{review.location}</span>
-              </div>
-            </div>
-          </div>
-          <div className="flex items-center gap-1">
-            {Array.from({ length: review.rating }).map((_, i) => (
-              <Star key={i} className="h-4 w-4 text-yellow-400 fill-current" />
-            ))}
-          </div>
-        </div>
-
-        {/* Service Badge */}
-        <div className="inline-flex items-center gap-2 mb-4 px-3 py-1 bg-gradient-to-r from-blue-600/20 to-blue-500/20 rounded-full border border-blue-500/30">
-          <Wrench className="h-3 w-3 text-blue-400" />
-          <span className="text-blue-400 text-xs font-medium">{review.service}</span>
-        </div>
-
-        {/* Review Text */}
-        <div className="relative">
-          <Quote className="absolute -top-2 -left-2 h-8 w-8 text-green-400/20" />
-          <p className="text-gray-300 leading-relaxed pl-6 group-hover:text-gray-200 transition-colors duration-300">
-            "{review.review}"
-          </p>
-        </div>
-      </div>
-    </Card>
-    ))}
-</div>
-
-          {/* Review Action Buttons */}
-          <div className="flex flex-col sm:flex-row gap-4 justify-center items-center mt-12">
-            <a href="https://www.google.com/search?q=gardner+plumbing+co+google+reviews&oq=gardner+plumbing+co+google+reviews&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigAdIBCDUyNDRqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&zx=1756502743158&no_sw_cr=1#lrd=0x80dc9d0f093fb225:0xef87e6a2bf83ed0f,3,,,,"
-              target="_blank"
-              rel="noopener noreferrer"
-            >
-              <Button className="bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white px-6 py-3 rounded-xl shadow-lg border border-green-400/20 group">
-                <span className="flex items-center justify-center gap-3">
-                  <Edit3 className="h-5 w-5 group-hover:scale-110 transition-transform duration-300" />
-                  Leave Us a Review
-                </span>
-              </Button>
-            </a>
-
-            
-                        <a href="https://www.google.com/search?q=gardner+plumbing+co+google+reviews&oq=gardner+plumbing+co+google+reviews&gs_lcrp=EgZjaHJvbWUyBggAEEUYOTIHCAEQIRigATIHCAIQIRigATIHCAMQIRigATIHCAQQIRigATIHCAUQIRigAdIBCDUyNDRqMGo3qAIAsAIA&sourceid=chrome&ie=UTF-8&zx=1756502743158&no_sw_cr=1#lrd=&mpd=~15743885065226403356/customers/reviews" 
-              target="_blank" 
-              rel="noopener noreferrer"
-            >
-              <Button className="bg-white text-gray-700 hover:bg-gray-50 border-2 border-gray-200 hover:border-gray-300 px-6 py-3 rounded-xl shadow-lg transition-all duration-300 group">
-                <span className="flex items-center justify-center gap-3">
-                  <div className="w-5 h-5 flex items-center justify-center">
-                    <svg viewBox="0 0 24 24" className="w-5 h-5">
-                      <path fill="#4285f4" d="M22.56 12.25c0-.78-.07-1.53-.2-2.25H12v4.26h5.92c-.26 1.37-1.04 2.53-2.21 3.31v2.77h3.57c2.08-1.92 3.28-4.74 3.28-8.09z"/>
-                      <path fill="#34a853" d="M12 23c2.97 0 5.46-.98 7.28-2.66l-3.57-2.77c-.98.66-2.23 1.06-3.71 1.06-2.86 0-5.29-1.93-6.16-4.53H2.18v2.84C3.99 20.53 7.7 23 12 23z"/>
-                      <path fill="#fbbc05" d="M5.84 14.09c-.22-.66-.35-1.36-.35-2.09s.13-1.43.35-2.09V7.07H2.18C1.43 8.55 1 10.22 1 12s.43 3.45 1.18 4.93l2.85-2.22.81-.62z"/>
-                      <path fill="#ea4335" d="M12 5.38c1.62 0 3.06.56 4.21 1.64l3.15-3.15C17.45 2.09 14.97 1 12 1 7.7 1 3.99 3.47 2.18 7.07l3.66 2.84c.87-2.6 3.3-4.53 6.16-4.53z"/>
-                    </svg>
-                  </div>
-                  <span className="font-medium">Read All Google Reviews</span>
-                </span>
-              </Button>
-            </a>
-
-            
-            <a href="https://www.yelp.com/biz/gardner-plumbing-company-murrieta-9" 
-              target="_blank" 
-              rel="noopener noreferrer"
-            >
-              <Button className="bg-[#d32323] hover:bg-[#b01e1e] text-white px-6 py-3 rounded-xl shadow-lg transition-all duration-300 group">
-                <span className="flex items-center justify-center gap-3">
-                  <div className="w-5 h-5 flex items-center justify-center">
-                    <svg viewBox="0 0 24 24" className="w-5 h-5 fill-current">
-                      <path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/>
-                    </svg>
-                  </div>
-                  <span className="font-medium">View All Yelp Reviews</span>
-                </span>
-              </Button>
-            </a>
-
-          </div>
-        </div>
-      </section>
 
       {/* Why Customers Choose Us */}
       <section className="py-16 sm:py-20 lg:py-28 relative overflow-hidden">
@@ -747,7 +561,7 @@ export async function FullReviews() {
               </h2>
               
               <p className="text-lg text-gray-300 mb-8 leading-relaxed">
-                Our commitment to excellence and customer satisfaction has earned us thousands of 5-star reviews. Here's what sets us apart:
+                Our commitment to excellence and customer satisfaction has earned a 4.9 rating on Google from 1,400+ reviews. Here's what sets us apart:
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-8">

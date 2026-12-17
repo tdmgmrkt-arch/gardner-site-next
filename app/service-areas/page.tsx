@@ -72,7 +72,7 @@ const webPageSchema = {
   isPartOf: {
     "@type": "WebSite",
     url: "https://gardnerplumbingco.com",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
   },
   breadcrumb: breadcrumbSchema,
   dateModified: "2026-06-30",

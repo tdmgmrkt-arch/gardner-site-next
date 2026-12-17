@@ -93,7 +93,7 @@ const serviceSchema = {
     "Ductless mini split AC installation and service for residential and commercial properties across Murrieta, Temecula, and the Inland Empire. Single-zone and multi-zone systems, licensed HVAC technicians.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

@@ -159,7 +159,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed HVAC Technicians",
     description:
-      "Every technician is licensed for HVAC work in California. Thermostat wiring touches your AC and furnace control boards — it's not a DIY job on modern systems.",
+      "Technicians are trained on HVAC controls. Thermostat wiring touches your AC and furnace control boards — it's not a DIY job on modern systems.",
   },
   {
     icon: Award,

@@ -90,7 +90,7 @@ const serviceSchema = {
     "Complete residential electrical services for Murrieta, Temecula, and the Inland Empire. Fixtures, panel upgrades, EV chargers, home rewiring, emergency electrician, safety inspections, and surge protection.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

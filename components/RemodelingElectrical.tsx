@@ -226,7 +226,7 @@ const faqs = [
         </Link>{" "}
         and{" "}
         <Link
-          href="/services/maintenance-plans"
+          href="/gardner-shield"
           className="text-red-400 hover:text-red-300 underline"
         >
           plumbing services

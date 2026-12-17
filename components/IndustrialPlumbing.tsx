@@ -89,7 +89,7 @@ export function IndustrialPlumbing() {
       title: "Shutdown Maintenance",
       desc: "Scheduled preventive maintenance and repairs during planned plant shutdowns.",
       bullets: ["Valve exercising programs", "System inspections", "Pre-shutdown planning"],
-      link: "/services/maintenance-plans",
+      link: "/gardner-shield",
     },
     {
       icon: Shield,

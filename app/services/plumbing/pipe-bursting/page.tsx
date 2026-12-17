@@ -100,7 +100,7 @@ const serviceSchema = {
     "Trenchless sewer lateral replacement by pipe bursting for residential properties across Murrieta and Riverside County. The existing pipe is fractured outward while a continuous HDPE pipe is pulled into its path through two compact access pits.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

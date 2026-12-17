@@ -95,7 +95,7 @@ const serviceSchema = {
     "Professional home rewiring services for residential properties across Murrieta, Temecula, and the Inland Empire. Knob-and-tube removal, aluminum wiring replacement, full and partial rewires.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

@@ -83,7 +83,7 @@ const serviceSchema = {
   description: `Trenchless sewer repair and pipe bursting for residential properties in ${city.name}, California. Camera inspection establishes pipe material, fault location and grade before a method is recommended.`,
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

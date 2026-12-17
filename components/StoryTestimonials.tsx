@@ -287,8 +287,6 @@ export const STORIES_EMERGENCY: StoryTestimonial[] = [
 ];
 
 
-const REVIEW_AGGREGATE_RATING = 4.9;
-
 type StoryTestimonialsProps = {
   /** Optional override for the section heading. */
   heading?: string;
@@ -319,20 +317,8 @@ export function StoryTestimonials({
       "@type": "Person",
       name: s.author,
     },
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: REVIEW_AGGREGATE_RATING,
-      bestRating: 5,
-      worstRating: 1,
-    },
     itemReviewed: {
-      "@type": "LocalBusiness",
-      name: "Gardner Plumbing Co.",
-      address: {
-        "@type": "PostalAddress",
-        addressRegion: "CA",
-        addressLocality: s.city.replace(", CA", ""),
-      },
+      "@id": "https://gardnerplumbingco.com/#business",
     },
     about: s.service,
   }));

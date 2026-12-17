@@ -91,7 +91,7 @@ const serviceSchema = {
     "Main sewer line repair for residential properties across Murrieta and Riverside County. Repeated backups are investigated with a camera inspection before a repair or replacement is recommended, and quoted in writing.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

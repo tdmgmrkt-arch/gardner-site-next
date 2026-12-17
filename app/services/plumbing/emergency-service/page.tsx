@@ -40,7 +40,7 @@ const serviceSchema = {
     "Gardner Plumbing Co. provides around-the-clock emergency plumbing services throughout Riverside County and neighboring communities. Live dispatchers, 45-minute arrival window in core areas, CSLB #1073177.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+19512464337",
     url: "https://gardnerplumbingco.com",
     address: {

@@ -97,7 +97,7 @@ const serviceSchema = {
     "Video sewer camera inspection and line locating for residential properties across Murrieta and Riverside County. Establishes pipe material, condition, fault location and route before any repair method is recommended.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {
