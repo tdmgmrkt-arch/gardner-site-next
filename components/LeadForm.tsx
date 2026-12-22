@@ -7,20 +7,7 @@ import { Label } from "./ui/label";
 import { Checkbox } from "./ui/checkbox";
 import { Phone } from "lucide-react";
 import { SmsConsentText } from "./SmsConsentText";
-
-// Extend window type for reCAPTCHA Enterprise
-declare global {
-  interface Window {
-    grecaptcha: {
-      enterprise: {
-        ready: (callback: () => void) => void;
-        execute: (siteKey: string, options: { action: string }) => Promise<string>;
-      };
-    };
-  }
-}
-
-const RECAPTCHA_SITE_KEY = "6LeEL0QsAAAAAOdOJFRc9PxAimmuVchWMVZjBcBk";
+import { Turnstile, isTurnstileUnavailable } from "./Turnstile";
 
 export function LeadForm() {
   const [formData, setFormData] = useState({
@@ -36,74 +23,57 @@ export function LeadForm() {
   const [success, setSuccess] = useState("");
   const [isSubmitting, setIsSubmitting] = useState(false);
 
+  /* Turnstile tokens are single-use: hand out a fresh one after any failure. */
+  const [turnstileReset, setTurnstileReset] = useState(0);
+
   const handleInputChange = (field: string, value: string | boolean) => {
     setFormData((prev) => ({ ...prev, [field]: value }));
   };
 
-  const executeRecaptcha = async (): Promise<string | null> => {
-    return new Promise((resolve) => {
-      if (!window.grecaptcha?.enterprise) {
-        console.error("reCAPTCHA Enterprise not loaded");
-        resolve(null);
-        return;
-      }
-
-      window.grecaptcha.enterprise.ready(async () => {
-        try {
-          const token = await window.grecaptcha.enterprise.execute(
-            RECAPTCHA_SITE_KEY,
-            { action: "SUBMIT_FORM" }
-          );
-          resolve(token);
-        } catch (error) {
-          console.error("reCAPTCHA execution error:", error);
-          resolve(null);
-        }
-      });
-    });
-  };
-
-  const verifyRecaptcha = async (token: string): Promise<boolean> => {
-    try {
-      const response = await fetch("/api/verify-recaptcha", {
-        method: "POST",
-        headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ token, action: "SUBMIT_FORM" }),
-      });
-
-      const data = await response.json();
-      return data.success === true;
-    } catch (error) {
-      console.error("reCAPTCHA verification error:", error);
-      return false;
-    }
-  };
-
-  const handleSubmit = async (e: React.FormEvent) => {
+  const handleSubmit = async (e: React.FormEvent<HTMLFormElement>) => {
     e.preventDefault();
     setIsSubmitting(true);
     setSuccess("");
 
+    /* The widget writes its token into a hidden input inside this form. */
+    const token = String(
+      new FormData(e.currentTarget).get("cf-turnstile-response") ?? ""
+    );
+
     try {
-      // Execute reCAPTCHA Enterprise
-      const recaptchaToken = await executeRecaptcha();
+      let verification = "unavailable";
 
-      if (!recaptchaToken) {
-        setSuccess("❌ Security verification failed. Please refresh and try again.");
+      /* The check is on screen but not finished: ask them to complete it. */
+      if (!token && !isTurnstileUnavailable()) {
+        setSuccess("❌ Please complete the security check above, then try again.");
+        return;
+      }
+
+      /* No token here means the widget could not load (ad blocker, network).
+         Skip verification and let the lead through tagged `unavailable`. */
+      try {
+        if (token) {
+          const res = await fetch("/api/verify-turnstile", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ token }),
+          });
+          const data = await res.json();
+          verification = data?.verification ?? "unavailable";
+        }
+      } catch (err) {
+        /* Network error reaching our own route - not a proven bot. */
+        console.error("Turnstile verification unreachable:", err);
+      }
+
+      /* Only an affirmative rejection blocks the lead. */
+      if (verification === "rejected") {
+        setSuccess("❌ Security check failed. Please try again.");
+        setTurnstileReset((n) => n + 1);
         setIsSubmitting(false);
         return;
       }
 
-      // Verify the token server-side
-      const isVerified = await verifyRecaptcha(recaptchaToken);
-
-      if (!isVerified) {
-        setSuccess("❌ Security check failed. Please try again later.");
-        setIsSubmitting(false);
-        return;
-      }
-
-      // Submit form to lead connector
       const response = await fetch(
         "https://services.leadconnectorhq.com/hooks/kfDjJzsEadItLomlnfYH/webhook-trigger/bc3b8cb4-2ed4-49b5-85a9-99ba593b29ad",
         {
@@ -119,6 +89,7 @@ export function LeadForm() {
             postal_code: formData.postalCode,
             desired_service: formData.desiredService,
             terms_and_conditions: formData.consent ? "true" : "false",
+            verification,
           }),
         }
       );
@@ -136,12 +107,15 @@ export function LeadForm() {
           desiredService: "",
           consent: false,
         });
+        setTurnstileReset((n) => n + 1);
       } else {
         setSuccess("❌ There was an error submitting the form. Please try again.");
+        setTurnstileReset((n) => n + 1);
       }
     } catch (err) {
-      console.error("⚡ Submission error:", err);
+      console.error("Submission error:", err);
       setSuccess("⚡ Submission failed, please check your connection and try again.");
+      setTurnstileReset((n) => n + 1);
     } finally {
       setIsSubmitting(false);
     }
@@ -339,6 +313,9 @@ export function LeadForm() {
             </span>
           </Label>
         </div>
+
+        {/* Bot check */}
+        <Turnstile action="lead" resetKey={turnstileReset} />
 
         {/* Submit */}
         <div>

@@ -9,6 +9,7 @@ import { Input } from "./ui/input";
 import Image from "next/image";
 import { Checkbox } from "./ui/checkbox";
 import { SmsConsentText } from "./SmsConsentText";
+import { Turnstile, isTurnstileUnavailable } from "./Turnstile";
 import { Textarea } from "./ui/textarea";
 import { useState, type FormEvent, type ChangeEvent } from "react"; 
 import { Label } from "./ui/label";
@@ -117,16 +118,56 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
   // State for submission success message
   const [success, setSuccess] = useState("");
 
+  /* Turnstile tokens are single-use: hand out a fresh one after any failure. */
+  const [turnstileReset, setTurnstileReset] = useState(0);
+
   // --- Event Handlers ---
 
   const handleInputChange = (field: string, value: string | boolean) => {
     setFormData((prev) => ({ ...prev, [field]: value }));
   };
 
-  const handleSubmit = async (e: FormEvent) => {
+  const handleSubmit = async (e: FormEvent<HTMLFormElement>) => {
     e.preventDefault();
 
+    /* The widget writes its token into a hidden input inside this form. */
+    const token = String(
+      new FormData(e.currentTarget).get("cf-turnstile-response") ?? ""
+    );
+
     try {
+      /* Only an affirmative rejection blocks the lead; an unreachable or
+         erroring check tags it instead, so a real customer is never lost. */
+      let verification = "unavailable";
+
+      /* The check is on screen but not finished: ask them to complete it. */
+      if (!token && !isTurnstileUnavailable()) {
+        setSuccess("❌ Please complete the security check above, then try again.");
+        return;
+      }
+
+      /* No token here means the widget could not load (ad blocker, network).
+         Skip verification and let the lead through tagged `unavailable`. */
+      try {
+        if (token) {
+          const res = await fetch("/api/verify-turnstile", {
+            method: "POST",
+            headers: { "Content-Type": "application/json" },
+            body: JSON.stringify({ token }),
+          });
+          const data = await res.json();
+          verification = data?.verification ?? "unavailable";
+        }
+      } catch (err) {
+        console.error("Turnstile verification unreachable:", err);
+      }
+
+      if (verification === "rejected") {
+        setSuccess("❌ Security check failed. Please try again.");
+        setTurnstileReset((n) => n + 1);
+        return;
+      }
+
       const response = await fetch(
         "https://services.leadconnectorhq.com/hooks/kfDjJzsEadItLomlnfYH/webhook-trigger/bc3b8cb4-2ed4-49b5-85a9-99ba593b29ad",
         {
@@ -142,6 +183,7 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
             postal_code: formData.postalCode,
             desired_service: formData.desiredService,
             terms_and_conditions: formData.consent,
+            verification,
           }),
         }
       );
@@ -157,12 +199,15 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
           desiredService: "",
           consent: false,
         });
+        setTurnstileReset((n) => n + 1);
       } else {
         setSuccess("❌ There was an error submitting the form. Please try again.");
+        setTurnstileReset((n) => n + 1);
       }
     } catch (err) {
       console.error("⚡ Submission error:", err);
       setSuccess("⚡ Submission failed, please check your connection and try again.");
+      setTurnstileReset((n) => n + 1);
     }
   };
 
@@ -619,6 +664,9 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
                     </span>
                   </Label>
                 </div>
+
+                {/* Bot check */}
+                <Turnstile action="lead" resetKey={turnstileReset} />
 
                 {/* Submit */}
                 <div className="pt-3 sm:pt-4">

@@ -224,10 +224,7 @@ export default function RootLayout({
           />
         </noscript>
         {/* Google reCAPTCHA Enterprise */}
-        <Script
-          src="https://www.google.com/recaptcha/enterprise.js?render=6LeEL0QsAAAAAOdOJFRc9PxAimmuVchWMVZjBcBk"
-          strategy="afterInteractive"
-        />
+        
       </head>
       <body className="bg-background text-foreground antialiased min-h-screen">
         {/* Holiday closure notice. Sits above the header in normal flow: it
