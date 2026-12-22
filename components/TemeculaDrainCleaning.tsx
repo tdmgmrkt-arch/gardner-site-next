@@ -707,7 +707,7 @@ export function TemeculaDrainCleaning() {
               </div>
               <div className="flex items-center gap-2">
                 <Star className="h-4 w-4 text-green-400" />
-                <span className="text-gray-300">5.0 Star Rating</span>
+                <span className="text-gray-300">4.9 Star Rating</span>
               </div>
             </div>
           </div>

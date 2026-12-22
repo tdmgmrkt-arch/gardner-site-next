@@ -87,7 +87,7 @@ const serviceSchema = {
   "description": "Non-invasive water leak detection using acoustic sensors, thermal imaging, and electronic equipment. Specialists in slab leaks, hidden pipe leaks, and emergency leak response across Riverside County and neighboring communities.",
   "provider": {
     "@type": "Plumber",
-    "name": "Gardner Plumbing Co.",
+    "name": "Gardner Plumbing Company",
     "telephone": "+1-951-246-4337",
     "url": "https://gardnerplumbingco.com",
     "hasCredential": "CSLB #1073177"

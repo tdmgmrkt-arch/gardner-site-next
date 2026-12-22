@@ -177,7 +177,7 @@ const faqs = [
   },
   {
     question: "What does sewer line replacement cost in Murrieta?",
-    answer: `Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, access and restoration. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. Pipe bursting is quoted per project rather than from a standard rate. The camera inspection that establishes which applies runs ${approvedPricing.cameraInspection}. Your own figure comes in writing after the inspection, and there is no trip fee for the visit.`,
+    answer: `Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, access and restoration. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. Pipe bursting is quoted per project rather than from a standard rate. The camera inspection that establishes which applies runs ${approvedPricing.cameraInspection}. Your own figure comes in writing after the inspection, and a scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "Do I need a permit, and who handles it?",
@@ -291,7 +291,7 @@ export function SewerLineReplacement() {
                   { icon: Camera, text: "Site Assessment First" },
                   { icon: FileText, text: "Itemised Written Quote" },
                   { icon: Shield, text: "Permit Coordination" },
-                  { icon: Phone, text: "No Trip Fees" },
+                  { icon: Phone, text: "No Trip Fee on Scheduled Visits" },
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-3 text-gray-300">
                     <item.icon className="h-5 w-5 text-green-400" />
@@ -658,7 +658,7 @@ export function SewerLineReplacement() {
             </h2>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
               30+ years on Riverside County sewer laterals, CSLB #1073177, and
-              900+ five-star Google reviews behind the recommendation.
+              1,400+ Google reviews behind the recommendation.
             </p>
           </div>
 
@@ -906,7 +906,7 @@ export function SewerLineReplacement() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

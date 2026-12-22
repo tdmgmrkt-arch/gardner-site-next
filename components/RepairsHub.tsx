@@ -155,7 +155,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed, Bonded & Insured",
     description:
-      "Every electrician holds a valid CA C-10 contractor license and passes background verification. No unlicensed repair work — the license is on every invoice.",
+      "Techs are background-checked before the job, and the work is documented on the invoice.",
   },
   {
     icon: DollarSign,

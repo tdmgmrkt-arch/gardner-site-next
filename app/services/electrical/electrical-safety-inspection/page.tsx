@@ -94,7 +94,7 @@ const serviceSchema = {
     "Licensed electrical safety inspections for residential properties across Murrieta, Temecula, and the Inland Empire. Pre-sale, pre-purchase, insurance underwriting, NEC code compliance, and post-storm inspections with written reports.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

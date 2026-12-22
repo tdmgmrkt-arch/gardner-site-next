@@ -93,7 +93,7 @@ const serviceSchema = {
     "Professional lighting installation for residential properties across Murrieta, Temecula, and the Inland Empire. Recessed lighting, LED retrofits, landscape lighting, and outdoor fixtures.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

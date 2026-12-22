@@ -49,7 +49,7 @@ const faqs = [
   {
     question: "How much does home rewiring cost in Murrieta?",
     answer:
-      "Costs vary significantly based on scope. A single-circuit addition or correction runs $300 to $800. A partial rewire covering one room or zone typically ranges from $1,500 to $4,000. A full home rewire — all circuits replaced, inspection completed — generally runs $8,000 to $18,000 for a standard Inland Empire single-family home, with cost driven by square footage, access conditions, and whether a panel upgrade is included. Permit fees are listed as a pass-through line on your quote where required. We provide itemized written quotes after the assessment visit. There is no charge for the assessment on rewiring projects. For projects where cost is a concern, our financing page at /financing covers available payment options — including 0% deferred financing on qualifying electrical work.",
+      "Costs vary significantly based on scope. A single-circuit addition or correction runs $300 to $800. A partial rewire covering one room or zone typically ranges from $1,500 to $4,000. A full home rewire — all circuits replaced, inspection completed — generally runs $8,000 to $18,000 for a standard Inland Empire single-family home, with cost driven by square footage, access conditions, and whether a panel upgrade is included. Permit fees are listed as a pass-through line on your quote where required. We provide itemized written quotes after the assessment visit. There is no charge for the assessment on rewiring projects. For projects where cost is a concern, our financing page at /financing covers available payment options. Flexible financing options are available on approved credit. Rates, terms, and promotional offers are set by the lending partner at the time of application.",
   },
 ];
 
@@ -95,7 +95,7 @@ const serviceSchema = {
     "Professional home rewiring services for residential properties across Murrieta, Temecula, and the Inland Empire. Knob-and-tube removal, aluminum wiring replacement, full and partial rewires.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

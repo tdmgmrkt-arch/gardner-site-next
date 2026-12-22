@@ -166,7 +166,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
       icon: Award,
       title: "30+ Years in Riverside County",
       description:
-        "Three decades on local sewer laterals and 900+ five-star Google reviews behind every recommendation.",
+        "Three decades on local sewer laterals and 1,400+ Google reviews behind every recommendation.",
     },
   ];
 
@@ -177,7 +177,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
     },
     {
       question: `What does trenchless sewer work cost in ${city.name}?`,
-      answer: `Our published figures apply across the service area: a sewer camera inspection runs ${approvedPricing.cameraInspection}, trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot} — typically ${approvedPricing.traditionalReplacementProject} for a complete residential line. Pipe bursting is quoted per project rather than from a standard rate, because depth, access pit placement, surface restoration, and permits move the number more than footage alone does. Your own figure comes in writing after the camera inspection, and there is no trip fee for the visit.`,
+      answer: `Our published figures apply across the service area: a sewer camera inspection runs ${approvedPricing.cameraInspection}, trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot} — typically ${approvedPricing.traditionalReplacementProject} for a complete residential line. Pipe bursting is quoted per project rather than from a standard rate, because depth, access pit placement, surface restoration, and permits move the number more than footage alone does. Your own figure comes in writing after the camera inspection, and a scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.`,
     },
     {
       question: `Does trenchless really mean no digging in ${city.name}?`,
@@ -265,7 +265,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
                   { icon: Camera, text: "Camera Inspection First" },
                   { icon: Shield, text: "Licensed & Insured" },
                   { icon: DollarSign, text: "Written Estimate First" },
-                  { icon: Phone, text: "No Trip Fees" },
+                  { icon: Phone, text: "No Trip Fee on Scheduled Visits" },
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-3 text-gray-300">
                     <item.icon className="h-5 w-5 text-green-400" />
@@ -319,7 +319,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
                         Serving {city.name}
                       </div>
                       <div className="text-gray-300 text-xs">
-                        CSLB #1073177 · 30+ Years
+                        Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ Years
                       </div>
                     </div>
                   </div>
@@ -377,7 +377,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
                   </div>
                 </Link>
                 <span className="text-red-100 font-semibold text-sm sm:text-base">
-                  24/7 emergency dispatch — no trip fee
+                  24/7 emergency dispatch. After-hours fees may apply
                 </span>
               </div>
             </div>
@@ -783,7 +783,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
             <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
               A camera inspection ends the guessing. You see the footage, you
               get the findings, and you get a written estimate before any work
-              begins — with no trip fee for the visit.
+              begins. A scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:9512464337">
@@ -806,7 +806,7 @@ export function TrenchlessCityPage({ city }: { city: TrenchlessCity }) {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

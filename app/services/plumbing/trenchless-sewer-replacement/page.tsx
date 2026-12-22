@@ -44,7 +44,7 @@ const faqs = [
   },
   {
     question: "What does sewer line replacement cost in Murrieta?",
-    answer: `Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. The camera inspection that establishes which applies runs ${approvedPricing.cameraInspection}. Pipe bursting is quoted per project rather than from a standard rate. Your own number comes in writing after the inspection, and there is no trip fee for the visit.`,
+    answer: `Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. The camera inspection that establishes which applies runs ${approvedPricing.cameraInspection}. Pipe bursting is quoted per project rather than from a standard rate. Your own number comes in writing after the inspection, and a scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "Will my driveway or patio have to be cut?",
@@ -103,7 +103,7 @@ const serviceSchema = {
     "Trenchless sewer lateral replacement for residential properties across Murrieta and Riverside County. Feasibility is established by camera inspection, access assessment, and permit review before a method is recommended and an itemized written quote is issued.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

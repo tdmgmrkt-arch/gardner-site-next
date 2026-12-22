@@ -8,14 +8,14 @@ import type { Metadata } from "next";
 export const metadata: Metadata = {
   title: "The Gardner Promise — Our 30-Day Callback Guarantee",
   description:
-    "Written estimates, no trip fees, clean visits, and a 30-day guarantee — or we come back free. Gardner Plumbing Co. covers parts and labor. CSLB #1073177.",
+    "Scheduled in-home estimates are free, with zero obligation. No trip fee on scheduled visits, clean visits, and a 30-day guarantee — or we come back free. After-hours emergency dispatch fees may apply. Gardner Plumbing Co. covers parts and labor. CSLB #1073177.",
   alternates: {
     canonical: "/guarantee",
   },
   openGraph: {
     title: "The Gardner Promise — 30-Day Callback Guarantee | Gardner Plumbing Co.",
     description:
-      "Written estimates, no trip fees, clean visits, and a 30-day guarantee — or we come back free. Gardner Plumbing Co. covers parts and labor. CSLB #1073177.",
+      "Scheduled in-home estimates are free, with zero obligation. No trip fee on scheduled visits, clean visits, and a 30-day guarantee — or we come back free. After-hours emergency dispatch fees may apply. Gardner Plumbing Co. covers parts and labor. CSLB #1073177.",
     url: "/guarantee",
     images: ["/gardner_logo.webp"],
   },
@@ -23,7 +23,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "The Gardner Promise — 30-Day Callback Guarantee | Gardner Plumbing Co.",
     description:
-      "Written estimates, no trip fees, clean visits, and a 30-day guarantee — or we come back free. Gardner Plumbing Co. covers parts and labor. CSLB #1073177.",
+      "Scheduled in-home estimates are free, with zero obligation. No trip fee on scheduled visits, clean visits, and a 30-day guarantee — or we come back free. After-hours emergency dispatch fees may apply. Gardner Plumbing Co. covers parts and labor. CSLB #1073177.",
   },
 };
 
@@ -35,7 +35,7 @@ const webPageSchema = {
   "@type": "WebPage",
   name: "The Gardner Promise — 30-Day Callback Guarantee",
   description:
-    "Gardner Plumbing Co. backs every service call with a 30-day callback guarantee (parts and labor covered), written estimates, no trip fees, and CSLB #1073177 licensing.",
+    "Gardner Plumbing Co. backs every service call with a 30-day callback guarantee (parts and labor covered) and written estimates. Scheduled in-home estimates are free, with zero obligation. Scheduled visits have no trip fee. After-hours emergency dispatch fees may apply. CSLB #1073177.",
   url: "https://gardnerplumbingco.com/guarantee",
   breadcrumb: {
     "@type": "BreadcrumbList",

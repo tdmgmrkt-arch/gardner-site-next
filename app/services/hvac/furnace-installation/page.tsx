@@ -92,7 +92,7 @@ const serviceSchema = {
     "Professional furnace installation services for residential properties across Murrieta, Temecula, and the Inland Empire. Expert sizing, gas and electric systems, permit coordination, upfront pricing.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

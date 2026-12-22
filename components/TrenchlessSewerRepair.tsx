@@ -159,7 +159,7 @@ const faqs = [
   },
   {
     question: "What does trenchless sewer work cost in Murrieta?",
-    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. Trenchless sewer line repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Pipe bursting is quoted per project rather than from a standard rate, because length, depth, pit placement, and surface restoration move the number more than footage alone does. Every job gets a written estimate before work begins, and there is no trip fee for the visit.`,
+    answer: `A sewer camera inspection runs ${approvedPricing.cameraInspection}. Trenchless sewer line repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Pipe bursting is quoted per project rather than from a standard rate, because length, depth, pit placement, and surface restoration move the number more than footage alone does. Every job gets a written estimate before work begins, and a scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "How long does the work take?",
@@ -256,7 +256,7 @@ export function TrenchlessSewerRepair() {
                   { icon: Camera, text: "Camera Inspection First" },
                   { icon: Shield, text: "Licensed & Insured" },
                   { icon: DollarSign, text: "Written Estimate First" },
-                  { icon: Phone, text: "No Trip Fees" },
+                  { icon: Phone, text: "No Trip Fee on Scheduled Visits" },
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-3 text-gray-300">
                     <item.icon className="h-5 w-5 text-green-400" />
@@ -354,7 +354,7 @@ export function TrenchlessSewerRepair() {
                   </div>
                 </Link>
                 <span className="text-red-100 font-semibold text-sm sm:text-base">
-                  24/7 emergency dispatch — no trip fee
+                  24/7 emergency dispatch. After-hours fees may apply
                 </span>
               </div>
             </div>
@@ -420,7 +420,7 @@ export function TrenchlessSewerRepair() {
                 href="/services/plumbing/sewer-and-septic"
                 className="text-red-400 hover:text-red-300 underline"
               >
-                sewer and septic services
+                sewer line services
               </Link>
               .
             </p>
@@ -607,7 +607,7 @@ export function TrenchlessSewerRepair() {
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
                 Gardner Plumbing Co. has worked on sewer laterals across
                 Riverside County and neighboring communities for 30+ years,
-                backed by 900+ five-star Google reviews and CSLB #1073177. Sewer
+                backed by 1,400+ Google reviews and CSLB #1073177. Sewer
                 work is the part of plumbing where the temptation to sell a
                 method before diagnosing the problem is strongest — which is
                 exactly why the camera goes in first and the footage gets shown
@@ -919,7 +919,7 @@ export function TrenchlessSewerRepair() {
             <p className="text-lg text-gray-300 mb-8 max-w-2xl mx-auto leading-relaxed">
               A camera inspection ends the guessing. You see the footage, you
               get the findings, and you get a written estimate before any work
-              begins — with no trip fee for the visit.
+              begins. A scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:9512464337">
@@ -942,7 +942,7 @@ export function TrenchlessSewerRepair() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

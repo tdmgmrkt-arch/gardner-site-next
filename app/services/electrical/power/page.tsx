@@ -95,7 +95,7 @@ const serviceSchema = {
     "Power system upgrades for residential properties in Murrieta, Temecula, and the Inland Empire. Electrical panel upgrades, home rewiring, EV charger installation, generator hookups, and remodeling electrical.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

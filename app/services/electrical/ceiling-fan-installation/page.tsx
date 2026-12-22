@@ -95,7 +95,7 @@ const serviceSchema = {
     "Professional ceiling fan installation and replacement for residential properties across Murrieta, Temecula, and the Inland Empire. New installs, fan replacements, smart fan wiring, and outdoor fans.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

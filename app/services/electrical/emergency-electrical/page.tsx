@@ -94,7 +94,7 @@ const serviceSchema = {
     "24/7 emergency electrician serving Murrieta, Temecula, and the Inland Empire. Sparking outlets, burning smells, power loss, water and electrical contact — licensed electricians with average 60-minute arrival across the primary service area.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

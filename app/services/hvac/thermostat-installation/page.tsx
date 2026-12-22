@@ -97,7 +97,7 @@ const serviceSchema = {
     "Professional HVAC thermostat installation and configuration services across Murrieta, Temecula, and the Inland Empire. Smart, programmable, and multi-stage thermostat installs with full system compatibility verification.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

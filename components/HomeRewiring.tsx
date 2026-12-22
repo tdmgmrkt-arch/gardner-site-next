@@ -153,7 +153,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed Electricians",
     description:
-      "Every tech holds a valid CA C-10 electrical license. No subcontracting rewire work to uncredentialed crews.",
+      "Rewire work stays with our own crew.",
   },
   {
     icon: Home,
@@ -269,8 +269,9 @@ const faqs = [
         >
           financing page
         </Link>{" "}
-        covers available payment options — including 0% deferred financing on
-        qualifying electrical work.
+        covers available payment options. Flexible financing options are
+        available on approved credit. Rates, terms, and promotional offers are
+        set by the lending partner at the time of application.
       </>
     ),
   },

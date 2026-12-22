@@ -287,8 +287,6 @@ export const STORIES_EMERGENCY: StoryTestimonial[] = [
 ];
 
 
-const REVIEW_AGGREGATE_RATING = 4.9;
-
 type StoryTestimonialsProps = {
   /** Optional override for the section heading. */
   heading?: string;
@@ -310,44 +308,8 @@ export function StoryTestimonials({
   const goPrev = () => setIndex((i) => (i - 1 + total) % total);
   const goNext = () => setIndex((i) => (i + 1) % total);
 
-  const reviewSchemas = stories.map((s) => ({
-    "@context": "https://schema.org",
-    "@type": "Review",
-    reviewBody: s.body,
-    datePublished: s.isoDate,
-    author: {
-      "@type": "Person",
-      name: s.author,
-    },
-    reviewRating: {
-      "@type": "Rating",
-      ratingValue: REVIEW_AGGREGATE_RATING,
-      bestRating: 5,
-      worstRating: 1,
-    },
-    itemReviewed: {
-      "@type": "LocalBusiness",
-      name: "Gardner Plumbing Co.",
-      address: {
-        "@type": "PostalAddress",
-        addressRegion: "CA",
-        addressLocality: s.city.replace(", CA", ""),
-      },
-    },
-    about: s.service,
-  }));
-
   return (
     <section className="py-16 sm:py-20 lg:py-28 relative overflow-hidden">
-      {/* Per-review schema — all 6 emit so AI engines can cite any of them */}
-      {reviewSchemas.map((schema, i) => (
-        <script
-          key={i}
-          type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }}
-        />
-      ))}
-
       <div
         className="absolute inset-0"
         style={{

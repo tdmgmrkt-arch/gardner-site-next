@@ -62,7 +62,7 @@ export function FinalCallCta({
         </div>
 
         <p className="text-sm text-gray-500">
-          <strong className="text-gray-400">CSLB #1073177</strong> · Licensed,
+          <strong className="text-gray-400">Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177</strong> · Licensed,
           Bonded &amp; Insured
         </p>
       </div>

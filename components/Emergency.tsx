@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
 import { Button } from "./ui/button";
 import Link from "next/link";
@@ -197,13 +198,13 @@ const promise = [
   },
   {
     icon: DollarSign,
-    title: "No Trip Fees, No Pressure",
-    desc: "Free in-home estimates. No dispatch fee, no service-call fee, no obligation to proceed.",
+    title: "No Trip Fee on Scheduled Visits",
+    desc: "Scheduled visits have no trip fee, dispatch fee, or service-call fee, and there is no obligation to proceed. After-hours emergency dispatch fees may apply.",
   },
   {
     icon: Shield,
     title: "Fully Licensed, Bonded & Insured",
-    desc: "CSLB #1073177, fully bonded, fully insured.",
+    desc: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177, fully bonded, fully insured.",
   },
 ];
 
@@ -277,7 +278,7 @@ type EmergencyProps = {
   ratingLabel?: string
 }
 
-export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: EmergencyProps) {
+export function Emergency({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: EmergencyProps) {
   return (
     <div className="min-h-screen">
 
@@ -354,7 +355,7 @@ export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: Emergen
               <p className="text-xl text-gray-300 mb-6 leading-relaxed max-w-xl">
                 Gardner Plumbing Co. provides around-the-clock emergency plumbing across Riverside County and neighboring communities. With{" "}
                 <strong className="text-white">30+ years</strong> of experience,{" "}
-                <strong className="text-white">{reviewCount} five-star Google reviews</strong>, and a{" "}
+                <strong className="text-white">{reviewCount} Google reviews</strong>, and a{" "}
                 <strong className="text-white">45-minute arrival window</strong> in our core service area — a trained technician can be at your door fast.
               </p>
 
@@ -362,7 +363,7 @@ export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: Emergen
                 {[
                   { icon: PhoneCall, text: "Live Dispatchers 24/7/365" },
                   { icon: Clock, text: "45-Min Arrival — Core Area" },
-                  { icon: Shield, text: "CSLB #1073177 Licensed" },
+                  { icon: Shield, text: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177" },
                   { icon: DollarSign, text: "Written Upfront Estimate" },
                 ].map((item, i) => (
                   <div key={i} className="flex items-center gap-3 text-gray-300">
@@ -949,7 +950,7 @@ export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: Emergen
               </div>
               <div className="flex flex-col items-center gap-2">
                 <span className="text-3xl font-bold text-white">{reviewCount}</span>
-                <span className="text-gray-400 text-sm">Five-Star Google Reviews</span>
+                <span className="text-gray-400 text-sm">Google reviews</span>
               </div>
               <div className="flex flex-col items-center gap-2">
                 <span className="text-3xl font-bold text-white">25</span>
@@ -1071,7 +1072,7 @@ export function Emergency({ reviewCount = "900+", ratingLabel = "4.9" }: Emergen
           {/* Inline CTA */}
           <div className="glassmorphism-dark rounded-2xl sm:rounded-3xl p-6 sm:p-8 border border-white/10 shadow-luxury hover-lift text-center">
             <p className="text-gray-300 mb-6">
-              Unsure if it's an emergency? Call and a live dispatcher will guide you through shutting off water or gas and determine whether immediate dispatch is necessary.
+              Unsure if it's an emergency? Call and a live dispatcher will help you shut off the water, when it is safe to do so, and will determine whether immediate dispatch is necessary. Dispatchers do not guide callers through shutting off gas.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a href="tel:9512464337">

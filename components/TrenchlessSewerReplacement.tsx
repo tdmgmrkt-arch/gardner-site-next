@@ -194,7 +194,7 @@ const faqs = [
   },
   {
     question: "What does sewer line replacement cost in Murrieta?",
-    answer: `Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. The camera inspection that establishes which applies runs ${approvedPricing.cameraInspection}. Pipe bursting is quoted per project rather than from a standard rate. Your own number comes in writing after the inspection, and there is no trip fee for the visit.`,
+    answer: `Conventional sewer line replacement runs ${approvedPricing.traditionalReplacementPerFoot}, which typically works out to ${approvedPricing.traditionalReplacementProject} for a complete residential line depending on length, depth, and access. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}. The camera inspection that establishes which applies runs ${approvedPricing.cameraInspection}. Pipe bursting is quoted per project rather than from a standard rate. Your own number comes in writing after the inspection, and a scheduled visit has no trip fee. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "Will my driveway or patio have to be cut?",
@@ -215,7 +215,7 @@ const faqs = [
           href="/services/plumbing/sewer-and-septic"
           className="text-red-400 hover:text-red-300 underline"
         >
-          sewer and septic services
+          sewer line services
         </Link>{" "}
         for the wider range of sewer work we handle.
       </>
@@ -304,7 +304,7 @@ export function TrenchlessSewerReplacement() {
                   { icon: FileText, text: "Written Quote First" },
                   { icon: Shield, text: "Feasibility Confirmed" },
                   { icon: Wrench, text: "Permit Coordination" },
-                  { icon: Phone, text: "No Trip Fees" },
+                  { icon: Phone, text: "No Trip Fee on Scheduled Visits" },
                 ].map((item, idx) => (
                   <div key={idx} className="flex items-center gap-3 text-gray-300">
                     <item.icon className="h-5 w-5 text-green-400" />
@@ -693,7 +693,7 @@ export function TrenchlessSewerReplacement() {
                       CSLB #1073177
                     </div>
                     <div className="text-gray-300 text-xs">
-                      Licensed, Bonded &amp; Insured
+                      Nootbaar Plumbing Inc. dba Gardner Plumbing Company
                     </div>
                   </div>
                 </div>
@@ -722,7 +722,7 @@ export function TrenchlessSewerReplacement() {
                 Plumbing Co. itemizes the method, the restoration standard, and
                 the permit handling so you can set our quote beside another one
                 and see where they actually differ. 30+ years in Riverside
-                County, 900+ five-star Google reviews, CSLB #1073177.
+                County, 1,400+ Google reviews, CSLB #1073177.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
@@ -983,7 +983,7 @@ export function TrenchlessSewerReplacement() {
               </Button>
             </div>
             <p className="text-sm text-gray-500 mt-6">
-              Gardner Plumbing Co. · CSLB #1073177 · 30+ years · 900+ five-star
+              Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177 · 30+ years · 1,400+ Google reviews
               Google reviews
             </p>
           </div>

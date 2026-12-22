@@ -1,30 +1,29 @@
 "use client";
 
+import { useEffect, useState } from "react";
 import { CalendarX, Phone, X } from "lucide-react";
 
 /** localStorage key. Bump the suffix if this banner is ever reused for another holiday. */
 const DISMISS_KEY = "gpc-holiday-thanksgiving-2026";
 
 /**
+ * Office reopened Mon Nov 30, 2026 at 8:00 AM Pacific. After this instant the
+ * notice must not be in the HTML. A class toggled on <html> was not enough:
+ * React hydration wiped it, so the stale Thanksgiving line stayed visible and
+ * in search snippets.
+ *
+ * To reuse: set ENDS_AT to the morning the office reopens, update the copy
+ * below, and deploy before the closure. A build after ENDS_AT omits the bar.
+ * If a build from before ENDS_AT is still cached, the effect below removes it
+ * in the browser once the date has passed.
+ */
+const ENDS_AT = Date.parse("2026-11-30T08:00:00-08:00");
+
+/**
  * Thanksgiving closure notice (2026).
  *
  * Office closed Thu Nov 26 through Sun Nov 29; emergency line runs the whole
  * time. Back to regular hours Mon Nov 30, 8:00 AM PT.
- *
- * TEMPORARY, AND IT RETIRES ITSELF. The matching pre-paint gate in
- * app/layout.tsx adds `.gpc-holiday-hidden` to <html> once the closure has
- * passed (Mon Nov 30 2026, 8:00 AM PT) or the visitor has dismissed it, and
- * app/global.css hides this element on that class. Nobody has to remember to
- * take it down, and it will not still be sitting there at Christmas.
- *
- * Deleting the component, its import, the <head> gate and the CSS rule is the
- * tidy follow-up, but nothing breaks if that slips — after the end date this
- * renders into the HTML and is hidden before first paint.
- *
- * WHY THE MARKUP IS NOT GATED ON CLIENT STATE: it ships in the server-rendered
- * HTML and is hidden by CSS. Letting React insert an in-flow bar after
- * hydration pushes the whole page down — that cost ~0.096 CLS when the rebrand
- * bar was built that way. Same reasoning, same fix.
  *
  * WHY IT SITS ABOVE <HeaderShell />: the header's own utility strip is in flow
  * and its <nav> is `sticky top-0`, so a bar above both scrolls away normally
@@ -43,15 +42,30 @@ const DISMISS_KEY = "gpc-holiday-thanksgiving-2026";
  * a span.
  */
 export function HolidayClosureBanner() {
+  const [visible, setVisible] = useState(() => Date.now() < ENDS_AT);
+
+  useEffect(() => {
+    if (Date.now() >= ENDS_AT) {
+      setVisible(false);
+      return;
+    }
+    try {
+      if (window.localStorage.getItem(DISMISS_KEY) === "1") setVisible(false);
+    } catch {
+      // Private mode: the notice stays for this page view only.
+    }
+  }, []);
+
   function dismiss() {
-    // Hide immediately. This shift is user-initiated, so it is excluded from CLS.
-    document.documentElement.classList.add("gpc-holiday-hidden");
+    setVisible(false);
     try {
       window.localStorage.setItem(DISMISS_KEY, "1");
     } catch {
       // Private mode / storage blocked: it stays dismissed for this page view only.
     }
   }
+
+  if (!visible) return null;
 
   return (
     <div

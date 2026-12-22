@@ -1,5 +1,6 @@
 "use client";
 
+import { publishedReviews } from "@/lib/site-config";
 import Link from "next/link";
 import Image from "next/image";
 import { Breadcrumbs } from "@/components/Breadcrumbs";
@@ -103,7 +104,7 @@ type CleanVisitPromisePageProps = {
   ratingLabel?: string
 }
 
-export function CleanVisitPromisePage({ reviewCount = "900+", ratingLabel = "4.9" }: CleanVisitPromisePageProps) {
+export function CleanVisitPromisePage({ reviewCount = publishedReviews.countLabel, ratingLabel = "4.9" }: CleanVisitPromisePageProps) {
   return (
     <>
       {/* ── HERO ──────────────────────────────────── */}
@@ -207,11 +208,11 @@ export function CleanVisitPromisePage({ reviewCount = "900+", ratingLabel = "4.9
             <div className="flex flex-wrap gap-x-6 gap-y-3 text-sm text-gray-300">
               <span className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />
-                <strong className="text-white">CSLB #1073177</strong>
+                <strong className="text-white">Nootbaar Plumbing Inc. dba Gardner Plumbing Company · CSLB #1073177</strong>
               </span>
               <span className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />
-                {reviewCount} five-star Google reviews
+                {reviewCount} Google reviews
               </span>
               <span className="flex items-center gap-2">
                 <CheckCircle className="h-4 w-4 text-red-400" aria-hidden="true" />

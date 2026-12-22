@@ -128,7 +128,7 @@ export function Financing() {
     {
       question: "What are the interest rates for financing?",
       answer:
-        "Rates vary based on your credit profile, the loan amount, and the term length. Both programs offer a variety of plans, and we'll help you review the plan options currently available for your project.",
+        "Flexible financing options are available on approved credit. Rates, terms, and promotional offers are set by the lending partner at the time of application.",
     },
     {
       question: "Is a credit check required?",
@@ -304,25 +304,14 @@ export function Financing() {
               </p>
 
               <div className="space-y-3 mb-6 flex-1">
-                <h4 className="text-sm font-semibold text-green-400 uppercase tracking-wider">Current Plans</h4>
+                <h4 className="text-sm font-semibold text-green-400 uppercase tracking-wider">How Financing Works</h4>
 
-                {/* Promo Plan 1 — No Interest if Paid in Full (Deferred Interest) */}
                 <div className="p-3 rounded-lg border border-green-500/20 bg-black/30">
                   <h5 className="text-base font-semibold text-white mb-1">
-                    No Interest if Paid in Full in 12 Months<sup>1</sup>
-                  </h5>
-                  <p className="text-xs text-gray-300 italic leading-snug">
-                    Interest is billed during promo period but will be waived if the amount financed is paid in full before promo period expires.
-                  </p>
-                </div>
-
-                {/* Promo Plan 2 — Fixed Rate */}
-                <div className="p-3 rounded-lg border border-green-500/20 bg-black/30">
-                  <h5 className="text-base font-semibold text-white mb-1">
-                    11.99% APR Fixed for 180 Months<sup>2</sup>
+                    Flexible financing on approved credit
                   </h5>
                   <p className="text-xs text-gray-300 leading-snug">
-                    Fixed rate financing with equal monthly payments over the loan term.
+                    Flexible financing options available on approved credit. Rates, terms, and promotional offers are set by the lending partner at the time of application.
                   </p>
                 </div>
 
@@ -343,7 +332,7 @@ export function Financing() {
                     className="w-full bg-transparent border-2 border-green-500/60 text-white py-6 rounded-xl shadow-lg text-base hover:bg-green-500/10"
                   >
                     <span className="flex items-center justify-center gap-2">
-                      Apply for No Interest Promo Plan
+                      Apply for a Promotional Plan
                       <ArrowRight className="h-4 w-4" />
                     </span>
                   </Button>
@@ -358,7 +347,7 @@ export function Financing() {
                     className="w-full bg-gradient-to-r from-green-600 to-green-500 text-white py-6 rounded-xl shadow-lg text-base"
                   >
                     <span className="flex items-center justify-center gap-2">
-                      Apply for Fixed Rate Plan
+                      Apply for a Longer-Term Plan
                       <ArrowRight className="h-4 w-4" />
                     </span>
                   </Button>
@@ -463,21 +452,7 @@ export function Financing() {
                 </h4>
                 <div className="space-y-3">
                   <p>
-                    <sup>1</sup> <strong className="text-white">No Interest if Paid in Full in 12 Months (Plan 2613).</strong>{" "}
-                    Subject to credit approval. [XX.XX]% APR (Interest rate of [XX.XX]%). 12-month promotional
-                    period (&ldquo;Promo Period&rdquo;) during which interest is billed but will be waived if the amount
-                    financed is paid in full before Promo Period expires. Monthly payments are required during
-                    the Promo Period but making only the required monthly payments will not pay off the amount
-                    financed by Promo Period expiration date. Any unpaid balance and amounts owed after Promo
-                    Period will be paid over the remaining loan term. Actual payment amounts based on amount
-                    and timing of purchases.
-                  </p>
-                  <p>
-                    <sup>2</sup> <strong className="text-white">11.99% APR Fixed for 180 Months (Plan 1519).</strong>{" "}
-                    Subject to credit approval. Loan term is 180 months. Fixed 11.99% APR (periodic interest rate
-                    of 11.99%). Example: for every $10,000 financed at 11.99% APR, 180 monthly payments of
-                    $119.95. This example is an estimate only. Actual payment amounts and APR may vary. An
-                    origination fee may apply.
+                    Subject to credit approval. Flexible financing options available on approved credit. Rates, terms, and promotional offers are set by the lending partner at the time of application.
                   </p>
                   <p>Call 866-936-0602 for financing costs and terms.</p>
                   <p>{GREENSKY_LEGAL_DISCLOSURE}</p>

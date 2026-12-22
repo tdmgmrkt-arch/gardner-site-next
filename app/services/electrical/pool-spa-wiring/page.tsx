@@ -92,7 +92,7 @@ const serviceSchema = {
     "NEC Article 680 compliant pool and spa electrical wiring for residential properties across Murrieta, Temecula, and the Inland Empire. Bonding grids, GFCI circuits, sub-panel installation, and pool pump wiring.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

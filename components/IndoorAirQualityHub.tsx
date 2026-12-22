@@ -164,7 +164,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed HVAC Technicians",
     description:
-      "Every tech carries a valid CA HVAC license. IAQ equipment is installed correctly and integrated with your existing HVAC system — not just dropped in.",
+      "IAQ equipment is installed correctly and integrated with your existing HVAC system — not just dropped in.",
   },
   {
     icon: DollarSign,

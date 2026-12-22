@@ -94,7 +94,7 @@ const serviceSchema = {
     "Panel-mounted whole-home surge protective device (SPD) installation across Murrieta, Temecula, and the Inland Empire. NEC 230.67 compliant installation protecting EV chargers, AC systems, smart home devices, and appliances.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

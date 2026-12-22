@@ -1,3 +1,5 @@
+import { publishedReviews } from "@/lib/site-config"
+
 /**
  * Server-side Google Places API (New) integration.
  *
@@ -29,6 +31,19 @@ export type GoogleReviewData = {
   isLive: boolean
 }
 
+/**
+ * Rating and count shown on the site are the shared published figures, not
+ * the live Places total. Review text may still come from the API. This keeps
+ * every page and the schema on one number.
+ */
+function withPublishedCounts(data: GoogleReviewData): GoogleReviewData {
+  return {
+    ...data,
+    rating: publishedReviews.rating,
+    userRatingCount: publishedReviews.reviewCount,
+  }
+}
+
 const FALLBACK: GoogleReviewData = {
   rating: null,
   userRatingCount: null,
@@ -48,7 +63,7 @@ export async function getGoogleReviews(): Promise<GoogleReviewData> {
         "[google-reviews] missing GOOGLE_PLACES_API_KEY or GOOGLE_PLACE_ID — using fallback"
       )
     }
-    return FALLBACK
+    return withPublishedCounts(FALLBACK)
   }
 
   try {
@@ -66,7 +81,7 @@ export async function getGoogleReviews(): Promise<GoogleReviewData> {
       console.error(
         `[google-reviews] Places API ${res.status}: ${body.slice(0, 200)}`
       )
-      return FALLBACK
+      return withPublishedCounts(FALLBACK)
     }
 
     const data = (await res.json()) as {
@@ -91,16 +106,16 @@ export async function getGoogleReviews(): Promise<GoogleReviewData> {
       publishTime: r.publishTime,
     }))
 
-    return {
+    return withPublishedCounts({
       rating: typeof data.rating === "number" ? data.rating : null,
       userRatingCount:
         typeof data.userRatingCount === "number" ? data.userRatingCount : null,
       reviews,
       isLive: true,
-    }
+    })
   } catch (err) {
     console.error("[google-reviews] fetch failed:", err)
-    return FALLBACK
+    return withPublishedCounts(FALLBACK)
   }
 }
 
@@ -114,4 +129,93 @@ export function formatReviewCount(n: number | null | undefined): string | null {
 export function formatRating(r: number | null | undefined): string | null {
   if (r == null) return null
   return r.toFixed(1)
+}
+
+/**
+ * schema.org AggregateRating for the sitewide Plumber JSON-LD only.
+ * Visible review copy keeps using publishedReviews via getGoogleReviews().
+ */
+export type SchemaAggregateRating = {
+  "@type": "AggregateRating"
+  ratingValue: string
+  reviewCount: string
+  bestRating: "5"
+  worstRating: "1"
+}
+
+export const fallbackSchemaAggregateRating: SchemaAggregateRating = {
+  "@type": "AggregateRating",
+  ratingValue: publishedReviews.ratingLabel,
+  reviewCount: String(publishedReviews.reviewCount),
+  bestRating: "5",
+  worstRating: "1",
+}
+
+const SCHEMA_FETCH_TIMEOUT_MS = 3000
+
+function isValidSchemaRating(value: unknown): value is number {
+  return typeof value === "number" && Number.isFinite(value) && value >= 1 && value <= 5
+}
+
+function isValidSchemaReviewCount(value: unknown): value is number {
+  return (
+    typeof value === "number" &&
+    Number.isInteger(value) &&
+    value >= 1
+  )
+}
+
+/**
+ * Live rating and review count for JSON-LD aggregateRating.
+ *
+ * Reuses the existing Places API (New) credentials. Called only when both
+ * GOOGLE_PLACES_API_KEY and GOOGLE_PLACE_ID are set. Cached for 24 hours.
+ * Any miss, failure, timeout, or invalid payload returns the published
+ * 4.9 / 1400 fallback and never throws.
+ */
+export async function getSchemaAggregateRating(): Promise<SchemaAggregateRating> {
+  const apiKey = process.env.GOOGLE_PLACES_API_KEY
+  const placeId = process.env.GOOGLE_PLACE_ID
+
+  if (!apiKey || !placeId) {
+    return fallbackSchemaAggregateRating
+  }
+
+  try {
+    const url = `https://places.googleapis.com/v1/places/${encodeURIComponent(placeId)}`
+    const res = await fetch(url, {
+      headers: {
+        "X-Goog-Api-Key": apiKey,
+        "X-Goog-FieldMask": "rating,userRatingCount",
+      },
+      next: { revalidate: REVALIDATE_SECONDS },
+      signal: AbortSignal.timeout(SCHEMA_FETCH_TIMEOUT_MS),
+    })
+
+    if (!res.ok) {
+      console.error(`[google-reviews] schema aggregate Places API ${res.status}`)
+      return fallbackSchemaAggregateRating
+    }
+
+    const data = (await res.json()) as {
+      rating?: unknown
+      userRatingCount?: unknown
+    }
+
+    if (!isValidSchemaRating(data.rating) || !isValidSchemaReviewCount(data.userRatingCount)) {
+      console.error("[google-reviews] schema aggregate payload was invalid — using fallback")
+      return fallbackSchemaAggregateRating
+    }
+
+    return {
+      "@type": "AggregateRating",
+      ratingValue: data.rating.toFixed(1),
+      reviewCount: String(data.userRatingCount),
+      bestRating: "5",
+      worstRating: "1",
+    }
+  } catch (err) {
+    console.error("[google-reviews] schema aggregate fetch failed:", err)
+    return fallbackSchemaAggregateRating
+  }
 }

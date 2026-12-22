@@ -6,7 +6,7 @@ import { approvedPricing, serviceAreas } from "@/data/trenchlessCluster";
 export const metadata: Metadata = {
   title: "Sewer Line Repair Murrieta, CA | Main Sewer Line Repair",
   description:
-    "Sewer line repair in Murrieta & Riverside County. We camera the line first, then say honestly whether it needs repair or replacement. No trip fee.",
+    "Sewer line repair in Murrieta & Riverside County. We camera the line first, then say honestly whether it needs repair or replacement. No trip fee on scheduled visits. After-hours emergency dispatch fees may apply.",
   openGraph: {
     title:
       "Sewer Line Repair Murrieta, CA | Main Sewer Line Repair | Gardner Plumbing Co.",
@@ -36,7 +36,7 @@ const faqs = [
   },
   {
     question: "What does sewer line repair cost in Murrieta?",
-    answer: `It depends entirely on what the camera finds, which is why the inspection comes first. For reference, our published figures are ${approvedPricing.cameraInspection} for a sewer camera inspection and ${approvedPricing.hydroJetting} for hydro jetting. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and full conventional replacement runs ${approvedPricing.traditionalReplacementPerFoot}. A localized repair sits well below a replacement — that gap is exactly why we diagnose before quoting. Your own number comes in writing after the inspection, with no trip fee for the visit.`,
+    answer: `It depends entirely on what the camera finds, which is why the inspection comes first. For reference, our published figures are ${approvedPricing.cameraInspection} for a sewer camera inspection and ${approvedPricing.hydroJetting} for hydro jetting. Trenchless repair using cured-in-place lining runs ${approvedPricing.trenchlessCippPerFoot}, and full conventional replacement runs ${approvedPricing.traditionalReplacementPerFoot}. A localized repair sits well below a replacement — that gap is exactly why we diagnose before quoting. Your own number comes in writing after the inspection, with no trip fee on a scheduled visit. After-hours emergency dispatch fees may apply.`,
   },
   {
     question: "Do you dig up the yard to repair a sewer line?",
@@ -51,7 +51,7 @@ const faqs = [
   {
     question: "How quickly can someone come out?",
     answer:
-      "An actively backing-up main line is an emergency and we dispatch 24/7 for it, every day of the year. A diagnostic visit for a line that is draining but behaving oddly gets scheduled normally. Either way there is no trip fee and no obligation to proceed with whatever we find. Call (951) 246-4337 and we will tell you honestly which of the two your situation is.",
+      "An actively backing-up main line is an emergency and we dispatch 24/7 for it, every day of the year. A diagnostic visit for a line that is draining but behaving oddly gets scheduled normally. A scheduled diagnostic visit has no trip fee, and there is no obligation to proceed with whatever we find. After-hours emergency dispatch fees may apply. Call (951) 246-4337 and we will tell you honestly which of the two your situation is.",
   },
 ];
 
@@ -91,7 +91,7 @@ const serviceSchema = {
     "Main sewer line repair for residential properties across Murrieta and Riverside County. Repeated backups are investigated with a camera inspection before a repair or replacement is recommended, and quoted in writing.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

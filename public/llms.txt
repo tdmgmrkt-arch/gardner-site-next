@@ -1,12 +1,12 @@
-# Gardner Plumbing Co.
+# Gardner Plumbing Company
 
-> Gardner Plumbing Co. is a licensed, insured plumbing company serving Riverside County, California for over 30 years. Available 24/7 for emergency services. Phone: (951) 246-4337. Based in Temecula/Murrieta area.
+> Nootbaar Plumbing Inc. dba Gardner Plumbing Company is a licensed, insured plumbing company serving Riverside County, California for over 30 years. Available 24/7 for emergency services. Phone: (951) 246-4337. Based in Murrieta, California. CSLB #1073177.
 
 For structured, machine-readable customer actions (book online, request estimate, emergency phone), see: https://gardnerplumbingco.com/ai-actions.json
 
 ## About
 
-Gardner Plumbing Co. provides residential, commercial, and industrial plumbing services throughout Southwest Riverside County. The company is family-owned, fully licensed (CA License), and offers financing options. All work is backed by a satisfaction guarantee.
+Gardner Plumbing Company provides residential, commercial, and industrial plumbing services throughout Southwest Riverside County. The company is family-owned, licensed under CSLB #1073177 (C-36 Plumbing, B General Building, and C-4 Boiler, Hot Water Heating and Steam Fitting), and offers financing options. HVAC services are provided by Gardner Company Inc. (CSLB #871464 — C-20 Warm-Air Heating, Ventilating and Air-Conditioning, and C-38 Refrigeration). All work is backed by a satisfaction guarantee.
 
 Service areas include: Temecula, Murrieta, Perris, Menifee, Canyon Lake, Lake Elsinore, Corona, Moreno Valley, Riverside, Hemet, San Jacinto, and Wildomar.
 

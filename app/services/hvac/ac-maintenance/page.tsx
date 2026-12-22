@@ -93,7 +93,7 @@ const serviceSchema = {
     "Annual AC tune-up and maintenance services for residential properties across Murrieta, Temecula, and the Inland Empire. 20-point inspection, coil cleaning, refrigerant check, upfront flat-rate pricing.",
   provider: {
     "@type": "HVACBusiness",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

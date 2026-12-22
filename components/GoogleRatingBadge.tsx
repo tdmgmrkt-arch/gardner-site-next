@@ -1,5 +1,4 @@
-import { siteConfig } from "@/lib/site-config"
-import { formatRating, formatReviewCount, getGoogleReviews } from "@/lib/google-reviews"
+import { publishedReviews, siteConfig } from "@/lib/site-config"
 import { cn } from "@/components/ui/utils"
 
 /* Inline Google "G" mark — official brand colors */
@@ -43,25 +42,16 @@ type Props = {
 }
 
 /**
- * Server Component. Fetches live Google rating + review count via the
- * Places API (New) with 24h ISR cache. Falls back to siteConfig.googleRatingFallback
- * when the Places API is not configured or returns an error.
+ * Published Google rating and review count from `publishedReviews`.
+ * The live Places total is not shown, so every page uses the same figure.
  */
-export default async function GoogleRatingBadge({
+export default function GoogleRatingBadge({
   variant = "dark",
   className,
   href = siteConfig.social.google,
 }: Props) {
-  const data = await getGoogleReviews()
-
-  const rating =
-    formatRating(data.rating) ??
-    formatRating(siteConfig.googleRatingFallback.rating)
-  const count =
-    formatReviewCount(data.userRatingCount) ??
-    formatReviewCount(siteConfig.googleRatingFallback.count)
-
-  if (!rating) return null
+  const rating = publishedReviews.ratingLabel
+  const count = publishedReviews.countLabel
 
   const isCompact = variant === "compact"
 

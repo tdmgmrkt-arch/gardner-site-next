@@ -62,12 +62,12 @@ const [isModalOpen, setIsModalOpen] = useState(false);
 
 const emergencyReasons = [
     "Severe sewer line backup",
-    "Septic tank overflow",
+    "Sewage backup on a septic property",
     "Multiple drains clogged",
     "Foul sewage odors",
     "Gurgling toilets or drains",
     "Wet spots in the yard",
-    "Septic system alarm",
+    "Main line issue at a home on septic",
     "Suspected main line break"
   ];
 
@@ -86,8 +86,8 @@ const emergencyReasons = [
 
   const faqs = [
     {
-      question: "How often should I have my septic tank pumped?",
-      answer: "For most residential systems, we recommend pumping every 3 to 5 years. However, the frequency depends on the size of your tank, the number of people in your household, and your water usage. We can help you determine the best schedule for your specific system."
+      question: "Do you pump or clean septic tanks?",
+      answer: "No. Gardner Plumbing does not perform septic tank pumping or septic tank cleaning. We repair and replace sewer lines and service the plumbing lines on properties that use a septic system."
     },
     {
       question: "What are the signs of a main sewer line clog?",
@@ -128,9 +128,9 @@ const emergencyReasons = [
     },
     {
       icon: Droplets,
-      title: "Septic Tank Pumping",
-      description: "Routine and emergency septic tank pumping to prevent backups and maintain system health.",
-      features: ["Prevent Overflows", "Sludge Removal", "System Inspection", "Scheduled Maintenance"]
+      title: "Plumbing on Septic Properties",
+      description: "Sewer line repair, replacement, and drain service for homes and businesses on a septic system. We do not pump or clean septic tanks.",
+      features: ["Sewer Line Repair", "Line Replacement", "Drain Line Service", "Camera Inspection"]
     },
     {
       icon: Zap,
@@ -167,22 +167,22 @@ const emergencyReasons = [
     {
       icon: Clock,
       title: "Fast, Reliable Service",
-      description: "Our experienced technicians resolve your sewer and septic issues quickly and efficiently."
+      description: "Our experienced technicians resolve sewer line problems quickly, including on properties with septic systems."
     },
     {
       icon: Shield,
       title: "Licensed & Insured",
-      description: "Fully licensed sewer and septic specialists with comprehensive insurance for your peace of mind."
+      description: "Fully licensed plumbers for sewer line repair and plumbing lines on septic properties, with comprehensive insurance for your peace of mind."
     },
     {
       icon: DollarSign,
       title: "Prevent Costly Backups",
-      description: "Our services protect your property from damaging and unsanitary sewer or septic backups."
+      description: "Our sewer line services protect your property from damaging and unsanitary backups, including on properties with septic systems."
     },
     {
       icon: Award,
       title: "30+ Years Experience",
-      description: "Three decades of expertise solving the toughest sewer and septic challenges for local residents."
+      description: "Three decades of expertise solving tough sewer line problems for local residents, including homes on septic systems."
     }
   ];
 
@@ -240,7 +240,7 @@ const emergencyReasons = [
               </h1>
               
               <p className="text-xl text-gray-300 mb-8 leading-relaxed max-w-xl">
-                Reliable solutions for sewer line backups, septic tank maintenance, and <Link href="/services/plumbing/drain-cleaning" className="text-red-400 hover:text-red-300 underline">drain cleaning</Link> throughout Riverside County.
+                Sewer line repair and replacement throughout Riverside County, including plumbing lines on properties with septic systems, plus <Link href="/services/plumbing/drain-cleaning" className="text-red-400 hover:text-red-300 underline">drain cleaning</Link>. We do not pump or clean septic tanks.
               </p>
 
               {/* Key Benefits */}
@@ -336,7 +336,7 @@ const emergencyReasons = [
               <div className="flex items-center gap-3">
                 <AlertTriangle className="h-6 w-6 text-white animate-pulse flex-shrink-0" />
                 <span className="text-white font-bold text-lg sm:text-xl">
-                  Sewer or Septic Emergency?
+                  Sewer Line Emergency?
                 </span>
               </div>
 
@@ -383,7 +383,7 @@ const emergencyReasons = [
               Complete <span className="text-gradient bg-gradient-to-r from-blue-400 to-green-600 bg-clip-text text-transparent">Sewer & Septic</span> Solutions
             </h2>
             <p className="text-lg text-gray-300 text-center max-w-4xl mx-auto leading-relaxed">
-              From routine septic pumping to emergency sewer line repair, our certified technicians use state-of-the-art equipment to keep your systems flowing smoothly.
+              From sewer camera inspection to emergency sewer line repair, our certified technicians use state-of-the-art equipment to keep lines flowing, including on properties with septic systems. We do not pump or clean septic tanks.
             </p>
           </div>
 
@@ -544,7 +544,7 @@ const emergencyReasons = [
               </h2>
               
               <p className="text-lg text-gray-300 mb-8 leading-relaxed text-[16px]">
-                With over three decades of experience, we've resolved thousands of sewer and septic issues, protecting homes and businesses from costly damage and ensuring their systems run reliably.
+                With over three decades of experience, we've resolved thousands of sewer line problems, including on properties with septic systems, protecting homes and businesses from costly damage.
               </p>
 
               <div className="grid grid-cols-1 sm:grid-cols-2 gap-6 mb-8">
@@ -605,7 +605,7 @@ const emergencyReasons = [
               </span>
             </h2>
             <p className="text-lg text-gray-300 max-w-3xl mx-auto leading-relaxed">
-              Professional sewer and septic services are available throughout Riverside County with fast, reliable response times to your location.
+              Sewer line repair and replacement are available throughout Riverside County, including plumbing lines on properties with septic systems. We do not pump or clean septic tanks.
             </p>
           </div>
 
@@ -683,7 +683,7 @@ const emergencyReasons = [
               Sewer & Septic <span className="text-gradient bg-gradient-to-r from-blue-400 to-red-600 bg-clip-text text-transparent">Questions</span>
             </h2>
             <p className="text-[16px] text-gray-300 text-center max-w-4xl mx-auto leading-relaxed">
-              Find answers to the most common questions about sewer line repair, septic tank maintenance, and drain cleaning.
+              Find answers to the most common questions about sewer line repair, plumbing lines on septic properties, and drain cleaning.
             </p>
           </div>
 
@@ -815,7 +815,7 @@ const emergencyReasons = [
               </h2>
               
               <p className="text-lg text-gray-300 mb-8 leading-relaxed">
-                Don't let a sewer backup or septic failure cause major damage. We provide <Link href="/services/plumbing/emergency-service" className="text-red-400 hover:text-red-300 underline">24/7 emergency services</Link> throughout Riverside County with rapid response times.
+                Don't let a sewer line backup cause major damage, including at a home on a septic system. We provide <Link href="/services/plumbing/emergency-service" className="text-red-400 hover:text-red-300 underline">24/7 emergency services</Link> throughout Riverside County with rapid response times. We do not pump or clean septic tanks.
               </p>
 
               <div className="mb-8">
@@ -897,7 +897,7 @@ const emergencyReasons = [
                 Need Professional <span className="text-gradient bg-gradient-to-r from-red-400 to-red-600 bg-clip-text text-transparent">Sewer & Septic</span> Service?
               </h2>
               <p className="text-lg text-gray-300 mb-6 max-w-lg mx-auto">
-                Three decades of trusted service. Contact us for expert sewer and septic solutions today. Learn more about <a href="https://www.epa.gov/septic" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 underline">EPA septic system standards</a>.
+                Three decades of trusted service. Contact us for sewer line repair and replacement, including plumbing lines on properties with septic systems. We do not pump or clean septic tanks. Learn more about <a href="https://www.epa.gov/septic" target="_blank" rel="noopener noreferrer" className="text-blue-400 hover:text-blue-300 underline">EPA septic system standards</a>.
               </p>
             </div>
             <div className="flex flex-col sm:flex-row gap-3 justify-center mb-6 max-w-xl mx-auto">

@@ -7,6 +7,8 @@ import { Button } from "./ui/button";
 import { SchedulerModal } from "./SchedulerModal";
 import { Modal } from "./Modal";
 import { LeadForm } from "./LeadForm";
+import { publishedReviews } from "@/lib/site-config";
+import { STORIES_GENERAL } from "@/components/StoryTestimonials";
 
 type ReviewsCarouselProps = {
   reviewCount?: string;
@@ -15,27 +17,15 @@ type ReviewsCarouselProps = {
 };
 
 const ReviewsCarousel: FC<ReviewsCarouselProps> = ({
-  reviewCount = "900+",
-  ratingLabel = "5-Star",
+  reviewCount = publishedReviews.countLabel,
+  ratingLabel = publishedReviews.ratingLabel,
   ratingBadge,
 }) => {
-  const reviews = [
-    {
-      id: 1,
-      text: "Gardner Plumbing Co. was fantastic! They were quick, professional, and fixed my issue perfectly. Highly recommend their service!",
-      author: "Jane D.",
-    },
-    {
-      id: 2,
-      text: "Great experience with this team. They were knowledgeable and friendly. The work was done efficiently and the price was fair.",
-      author: "John S.",
-    },
-    {
-      id: 3,
-      text: "I had a major leak, and they responded immediately. The technician was great and solved the problem with no hassle. A true lifesaver.",
-      author: "Robert C.",
-    },
-  ];
+  const reviews = STORIES_GENERAL.slice(0, 3).map((story, index) => ({
+    id: index + 1,
+    text: story.body,
+    author: story.author,
+  }));
 
   const [currentReview, setCurrentReview] = useState(0);
 
@@ -81,14 +71,14 @@ const ReviewsCarousel: FC<ReviewsCarouselProps> = ({
             rel="noopener noreferrer"
             className="text-gray-300 text-sm font-semibold mb-4 flex items-center justify-center gap-2 hover:text-white transition-colors"
           >
-            <span className="text-white font-bold text-lg">5-Star Rating</span>
+            <span className="text-white font-bold text-lg">{ratingLabel} Rating</span>
             <span className="text-gray-400 font-medium">
-              on Google from <span className="text-white font-semibold">{reviewCount} Reviews</span>
+              on Google · <span className="text-white font-semibold">{reviewCount} Google reviews</span>
             </span>
           </a>
         </>
       )}
-      <div className="relative overflow-hidden h-20 sm:h-24">
+      <div className="relative overflow-hidden h-36 sm:h-40">
         {reviews.map((review, index) => (
           <div
             key={review.id}
@@ -283,7 +273,7 @@ export function Hero({ reviewCount, ratingLabel, ratingBadge }: HeroProps = {}) 
             </div>
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
               <Star className="w-4 h-4 text-yellow-400 fill-yellow-400 flex-shrink-0" />
-              <span className="whitespace-nowrap">{reviewCount ?? "900+"} 5-Star Google Reviews</span>
+              <span className="whitespace-nowrap">{reviewCount ?? publishedReviews.countLabel} Google reviews</span>
             </div>
             <div className="flex items-center gap-2 px-3 py-1.5 rounded-full bg-white/5 border border-white/10">
               <svg className="w-4 h-4 text-green-500 flex-shrink-0" fill="currentColor" viewBox="0 0 20 20">

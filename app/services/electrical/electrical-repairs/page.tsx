@@ -94,7 +94,7 @@ const serviceSchema = {
     "Professional electrical repair services for residential properties across Murrieta, Temecula, and the Inland Empire. Breaker and panel repairs, outlet and switch repairs, flickering light diagnosis, and dead circuit troubleshooting.",
   provider: {
     "@type": "Electrician",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

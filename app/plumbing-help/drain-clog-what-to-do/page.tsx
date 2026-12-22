@@ -54,12 +54,12 @@ const articleSchema = {
   dateModified: "2026-06-30",
   author: {
     "@type": "Organization",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     url: BASE_URL,
   },
   publisher: {
     "@type": "Organization",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     url: BASE_URL,
     logo: { "@type": "ImageObject", url: `${BASE_URL}/gardner_logo.webp` },
   },
@@ -206,7 +206,7 @@ export default async function DrainClogPage() {
         <GardnerPromise reviewCount={reviewCount} />
         <FinalCallCta
           heading="Ready to Fix It Today?"
-          subheading="Gardner Plumbing Co. serves 20 cities across Riverside County and neighboring communities. No trip fee. No service-call fee. Written price before any work begins. CSLB #1073177."
+          subheading="Gardner Plumbing Co. serves 20 cities across Riverside County and neighboring communities. No trip fee or service-call fee on a scheduled visit. After-hours emergency dispatch fees may apply. Written price before any work begins. CSLB #1073177."
         />
       </main>
     </div>

@@ -44,7 +44,7 @@ const faqs = [
   {
     question: "What does pipe bursting cost in Murrieta?",
     answer:
-      "Pipe bursting is quoted per project rather than from a published per-foot rate, because the variables that move the price — depth, pit placement, surface restoration, permits — vary more between jobs than footage does. For reference, our published sewer pricing covers camera inspection at $250 to $400 and conventional sewer line replacement at $50 to $250 per linear foot. Your pipe bursting quote is prepared after the camera inspection and given to you in writing before work begins. There is no trip fee for the visit and no obligation to proceed.",
+      "Pipe bursting is quoted per project rather than from a published per-foot rate, because the variables that move the price — depth, pit placement, surface restoration, permits — vary more between jobs than footage does. For reference, our published sewer pricing covers camera inspection at $250 to $400 and conventional sewer line replacement at $50 to $250 per linear foot. Your pipe bursting quote is prepared after the camera inspection and given to you in writing before work begins. A scheduled visit has no trip fee and there is no obligation to proceed. After-hours emergency dispatch fees may apply.",
   },
   {
     question: "What happens to my lawn, driveway, and landscaping?",
@@ -100,7 +100,7 @@ const serviceSchema = {
     "Trenchless sewer lateral replacement by pipe bursting for residential properties across Murrieta and Riverside County. The existing pipe is fractured outward while a continuous HDPE pipe is pulled into its path through two compact access pits.",
   provider: {
     "@type": "Plumber",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     telephone: "+1-951-246-4337",
     url: "https://gardnerplumbingco.com",
     address: {

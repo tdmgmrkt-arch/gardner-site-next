@@ -157,7 +157,7 @@ const benefits = [
     icon: Shield,
     title: "Licensed HVAC Technicians",
     description:
-      "Every technician carries a valid CA HVAC license. Your tune-up is performed by a certified tech, not an apprentice on their first solo call.",
+      "Your tune-up is performed by a trained tech, not an apprentice on their first solo call.",
   },
   {
     icon: FileText,

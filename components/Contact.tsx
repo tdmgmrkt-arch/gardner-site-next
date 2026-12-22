@@ -11,7 +11,8 @@ import { Checkbox } from "./ui/checkbox";
 import { SmsConsentText } from "./SmsConsentText";
 import { Turnstile, isTurnstileUnavailable } from "./Turnstile";
 import { Textarea } from "./ui/textarea";
-import { useState, type FormEvent, type ChangeEvent } from "react"; 
+import { useState, type FormEvent, type ChangeEvent } from "react";
+import { businessProfile } from "@/lib/site-config"; 
 import { Label } from "./ui/label";
 import { 
   Phone, 
@@ -29,9 +30,6 @@ import {
   CheckCircle,
   ArrowRight,
   CreditCard,
-  Percent,
-  Tag,
-  Gift
 } from "lucide-react";
 
 export function Contact() {
@@ -415,6 +413,9 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
                     );
                   })}
                 </div>
+                <p className="mt-6 text-center text-sm text-gray-200">
+                  {businessProfile.legalDisclosure}
+                </p>
               </div>
             </div>
             
@@ -426,7 +427,7 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
                 </div>
                 <div className="min-w-0">
                   <h3 className="text-white font-semibold text-sm group-hover:text-green-100 transition-colors duration-300">Licensed & Insured</h3>
-                  <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Certified professionals</p>
+                  <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">{businessProfile.legalDisclosure}</p>
                 </div>
               </div>
 
@@ -464,7 +465,7 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
                 <a href="https://www.youtube.com/@gardnerplumbingco" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/5 hover:bg-red-600/20 rounded-lg flex items-center justify-center transition-all duration-300 group">
                   <svg className="w-5 h-5 text-gray-400 group-hover:text-red-500 transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
                 </a>
-                <a href="https://www.yelp.com/biz/gardner-plumbing-murrieta" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/5 hover:bg-red-600/20 rounded-lg flex items-center justify-center transition-all duration-300 group">
+                <a href="https://www.yelp.com/biz/gardner-plumbing-company-murrieta-9" target="_blank" rel="noopener noreferrer" className="w-10 h-10 bg-white/5 hover:bg-red-600/20 rounded-lg flex items-center justify-center transition-all duration-300 group">
                   <svg className="w-5 h-5 text-gray-400 group-hover:text-red-600 transition-colors" fill="currentColor" viewBox="0 0 24 24"><path d="M20.16 12.594l-4.995 1.433c-.96.276-1.74-.8-1.176-1.63l2.905-4.308a1.072 1.072 0 0 1 1.596-.206 9.194 9.194 0 0 1 2.364 3.252 1.073 1.073 0 0 1-.694 1.459zm-3.622 5.39l-3.546-3.51c-.703-.696-.18-1.893.79-1.806l5.006.44a1.073 1.073 0 0 1 .94 1.218 9.194 9.194 0 0 1-1.418 3.523 1.073 1.073 0 0 1-1.772.135zm-5.931-1.896l-.695-5.04c-.134-.973 1.053-1.546 1.79-.865l3.79 3.497c.736.68.173 1.846-.85 1.758l-2.9-.255a1.073 1.073 0 0 1-1.135-1.095zM8.91 8.412l2.905 4.308c.564.83-.216 1.906-1.176 1.63l-4.995-1.433a1.073 1.073 0 0 1-.694-1.459 9.194 9.194 0 0 1 2.364-3.252 1.072 1.072 0 0 1 1.596.206zM12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm-.769 5.752l.001-4.68a1.073 1.073 0 0 1 1.073-1.072h.012a9.194 9.194 0 0 1 3.954.887 1.073 1.073 0 0 1 .365 1.676l-3.28 4.09c-.503.628-1.507.458-1.758-.324l-.367-1.146z"/></svg>
                 </a>
               </div>
@@ -490,7 +491,7 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
       <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8 lg:gap-16 items-start">
           
-          {/* Left Column - Contact Form & Special Offers */}
+          {/* Left Column - Contact Form & Flexible Financing */}
           <div className="space-y-8 animate-fade-in">
             {/* Contact Form */}
             <div
@@ -686,48 +687,44 @@ const [schedulerOpen, setSchedulerOpen] = useState(false);
               </form>
             </div>
             
-            {/* Special Offers Card */}
+            {/* Flexible Financing Card */}
             <div className="glassmorphism-dark rounded-3xl backdrop-blur-xl border border-white/10 shadow-luxury overflow-hidden hover-lift animate-slide-up">
               <div className="relative overflow-hidden px-6 sm:px-8 py-6 sm:py-8" style={{ background: `linear-gradient(135deg, #8B0000 0%, #DC2626 50%, #B91C1C 100%)`, boxShadow: `inset 0 2px 0 rgba(255, 255, 255, 0.2), inset 0 -2px 0 rgba(0, 0, 0, 0.2), 0 8px 32px rgba(139, 0, 0, 0.4)` }}>
                 <div className="relative flex items-center justify-center gap-4">
                   <div className="w-12 h-12 bg-white/20 rounded-full flex items-center justify-center backdrop-blur-sm border border-white/30 shadow-inner">
-                    <Gift className="h-6 w-6 text-white drop-shadow-sm" />
+                    <CreditCard className="h-6 w-6 text-white drop-shadow-sm" />
                   </div>
-                  <h3 className="text-2xl font-bold text-white drop-shadow-lg">Special Offers</h3>
+                  <h3 className="text-2xl font-bold text-white drop-shadow-lg">Flexible Financing</h3>
                 </div>
               </div>
               <div className="p-6 sm:p-8">
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 mb-6">
+                <p className="text-gray-300 mb-6 leading-relaxed text-center">
+                  Flexible financing options available on approved credit. Rates, terms, and promotional offers are set by the lending partner at the time of application.
+                </p>
+                <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 mb-6">
                   <div className="flex flex-col items-center text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 group">
                     <div className="w-12 h-12 bg-gradient-to-br from-green-600 to-green-500 rounded-xl flex items-center justify-center shadow-lg mb-3 group-hover:scale-110 transition-transform duration-300">
                       <CreditCard className="h-6 w-6 text-white drop-shadow-sm" />
                     </div>
                     <h4 className="text-white font-bold text-sm mb-1 group-hover:text-green-100 transition-colors duration-300">Financing Available</h4>
-                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Easy payment plans</p>
+                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">On approved credit</p>
                   </div>
                   <div className="flex flex-col items-center text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 group">
                     <div className="w-12 h-12 bg-gradient-to-br from-blue-600 to-blue-500 rounded-xl flex items-center justify-center shadow-lg mb-3 group-hover:scale-110 transition-transform duration-300">
-                      <Percent className="h-6 w-6 text-white drop-shadow-sm" />
+                      <Shield className="h-6 w-6 text-white drop-shadow-sm" />
                     </div>
-                    <h4 className="text-white font-bold text-sm mb-1 group-hover:text-blue-100 transition-colors duration-300">0% APR Plans</h4>
-                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Qualified customers</p>
-                  </div>
-                  <div className="flex flex-col items-center text-center p-4 bg-white/5 rounded-xl hover:bg-white/10 transition-all duration-300 group">
-                    <div className="w-12 h-12 bg-gradient-to-br from-purple-600 to-purple-500 rounded-xl flex items-center justify-center shadow-lg mb-3 group-hover:scale-110 transition-transform duration-300">
-                      <Tag className="h-6 w-6 text-white drop-shadow-sm" />
-                    </div>
-                    <h4 className="text-white font-bold text-sm mb-1 group-hover:text-purple-100 transition-colors duration-300">Exclusive Coupons</h4>
-                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">Save on services</p>
+                    <h4 className="text-white font-bold text-sm mb-1 group-hover:text-blue-100 transition-colors duration-300">Lending Partners</h4>
+                    <p className="text-gray-400 text-xs group-hover:text-gray-300 transition-colors duration-300">GreenSky and Service Finance</p>
                   </div>
                 </div>
-                <a href = "/financing">
+                <Link href="/financing">
                 <Button className="w-full bg-gradient-to-r from-green-600 to-green-500 hover:from-green-700 hover:to-green-600 text-white px-8 py-4 transition-all duration-300 rounded-xl shadow-lg border border-green-400/20 group">
                   <span className="flex items-center justify-center gap-3">
-                    <Gift className="h-5 w-5 group-hover:scale-110 transition-transform duration-300" />
-                    View Current Specials
+                    <ArrowRight className="h-5 w-5 group-hover:translate-x-0.5 transition-transform duration-300" />
+                    Explore Financing Options
                   </span>
                 </Button>
-                </a>
+                </Link>
               </div>
             </div>
           </div>

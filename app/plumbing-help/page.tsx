@@ -53,12 +53,12 @@ const webPageSchema = {
   dateModified: "2026-06-30",
   author: {
     "@type": "Organization",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     url: BASE_URL,
   },
   publisher: {
     "@type": "Organization",
-    name: "Gardner Plumbing Co.",
+    name: "Gardner Plumbing Company",
     url: BASE_URL,
     logo: { "@type": "ImageObject", url: `${BASE_URL}/gardner_logo.webp` },
   },

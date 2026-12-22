@@ -5,6 +5,7 @@ import { Input } from "./ui/input";
 import { Phone, Mail, MapPin, Facebook, Youtube, Instagram, Star } from "lucide-react";
 import { useState } from "react";
 import { resetCookieConsent } from "./CookieConsentBanner";
+import { businessProfile } from "@/lib/site-config";
 
 const logo = "/gardner_logo.webp";
 
@@ -43,7 +44,7 @@ export function Footer() {
             <div className="glassmorphism-dark rounded-xl sm:rounded-2xl p-4 sm:p-6 lg:p-8 shadow-luxury hover-lift transition-all duration-500">
               <img src={logo} alt="Gardner Plumbing Co. logo" className="h-12 sm:h-14 w-auto mb-3 sm:mb-4 drop-shadow-lg" />
               <p className="text-white mb-3 sm:mb-4 leading-snug text-sm sm:text-[15px] font-semibold drop-shadow-sm">
-                Written estimates, no trip fees, clean visits, and a 30-day guarantee — or we come back free.
+                Written estimates, no trip fee on scheduled visits, clean visits, and a 30-day guarantee — or we come back free. After-hours emergency dispatch fees may apply.
               </p>
               <p className="text-gray-300 mb-6 sm:mb-8 leading-relaxed text-xs sm:text-sm lg:text-[14px]">
                 Family-owned in Murrieta with 30+ years serving Riverside County homes, HOAs, and commercial
@@ -316,7 +317,7 @@ export function Footer() {
           <div className="glassmorphism-dark rounded-xl sm:rounded-2xl p-4 sm:p-6 shadow-luxury">
             <div className="flex flex-col md:flex-row justify-between items-center gap-3 sm:gap-4">
               <div className="flex flex-col sm:flex-row items-center gap-2 sm:gap-4 text-center sm:text-left">
-                <p className="text-gray-400 text-xs sm:text-sm">© {new Date().getFullYear()} Gardner Plumbing Co. All rights reserved.</p>
+                <p className="text-gray-400 text-xs sm:text-sm">© {new Date().getFullYear()} Gardner Plumbing Company. All rights reserved.</p>
                 <div className="flex items-center gap-1 sm:gap-2 text-xs sm:text-sm">
                   <Star className="h-3 w-3 sm:h-4 sm:w-4 text-yellow-400 drop-shadow-sm" />
                   <span className="text-gray-400">4.9★ Rated Service</span>
@@ -329,7 +330,7 @@ export function Footer() {
                 <a href="/terms-and-services" className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover-lift">
                   Terms of Service
                 </a>
-                <a href="/sitemap_index.xml" className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover-lift">
+                <a href="/sitemap.xml" className="text-gray-400 hover:text-red-400 transition-colors duration-300 hover-lift">
                   Sitemap
                 </a>
                 <button
@@ -341,6 +342,9 @@ export function Footer() {
               </div>
             </div>
             <div className="mt-3 sm:mt-4 pt-3 sm:pt-4 border-t border-white/10 text-center">
+              <p className="text-gray-300 text-xs sm:text-sm mb-2">
+                {businessProfile.legalDisclosure}
+              </p>
               <p className="text-gray-500 text-[11px] sm:text-xs">
                 Designed &amp; Developed by{" "}
                 <a

@@ -179,8 +179,8 @@ const stats = [
   {
     icon: Shield,
     value: "CSLB #1073177",
-    label: "Licensed, Bonded & Insured",
-    sub: "C-36 Plumbing license — confirmed 2026",
+    label: "Nootbaar Plumbing Inc. dba Gardner Plumbing Company",
+    sub: "C-36 Plumbing, B, and C-4",
     color: "blue" as const,
   },
   {
@@ -209,7 +209,7 @@ const faqs = [
   },
   {
     q: "Is there a trip charge for cities farther from Murrieta?",
-    a: `No. Gardner Plumbing Co. does not charge trip fees or service-call fees to any of our ${TOTAL_CITIES} service cities. The Gardner Promise includes free in-home estimates and no dispatch fee — regardless of whether the call is in Murrieta or Banning.`,
+    a: `Scheduled visits have no trip fee or service-call fee in any of our ${TOTAL_CITIES} service cities, whether the call is in Murrieta or Banning. After-hours emergency dispatch fees may apply. The office or technician confirms any charges.`,
   },
   {
     q: "Do you serve commercial properties across the service area?",

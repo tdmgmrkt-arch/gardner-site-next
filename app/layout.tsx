@@ -8,6 +8,7 @@ import Script from "next/script";
 import { AcsbScript } from "@/components/AcsbScript";
 import { CookieConsentBanner } from "@/components/CookieConsentBanner";
 import { HolidayClosureBanner } from "@/components/HolidayClosureBanner";
+import { getLocalBusinessSchema } from "@/lib/local-business";
 
 export const metadata: Metadata = {
   metadataBase: new URL('https://gardnerplumbingco.com'),
@@ -56,118 +57,16 @@ export const metadata: Metadata = {
   },
 };
 
-export default function RootLayout({
+export default async function RootLayout({
   children,
 }: {
   children: React.ReactNode;
 }) {
-  const localBusinessSchema = {
-    "@context": "https://schema.org",
-    "@type": "Plumber",
-    "name": "Gardner Plumbing Co.",
-    "image": "https://gardnerplumbingco.com/gardner_logo.webp",
-    "url": "https://gardnerplumbingco.com",
-    "telephone": "+1-951-246-4337",
-    "priceRange": "$$",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Murrieta",
-      "addressRegion": "CA",
-      "addressCountry": "US"
-    },
-    "areaServed": [
-      "Banning", "Beaumont", "Calimesa", "Cherry Valley", "Corona",
-      "Eastvale", "Hemet", "Jurupa Valley", "Lake Elsinore", "Menifee",
-      "Mentone", "Moreno Valley", "Murrieta", "Pedley", "Perris",
-      "Redlands", "Riverside", "San Jacinto", "Temecula", "Yucaipa"
-    ],
-    "geo": {
-      "@type": "GeoCoordinates",
-      "latitude": 33.4936,
-      "longitude": -117.1484
-    },
-    "openingHoursSpecification": [
-      {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday", "Sunday"],
-        "opens": "00:00",
-        "closes": "23:59"
-      }
-    ],
-    "sameAs": [
-      "https://www.facebook.com/gardnerplumbingco",
-      "https://www.google.com/search?q=Gardner+Plumbing+Company"
-    ],
-    "aggregateRating": {
-      "@type": "AggregateRating",
-      "ratingValue": "4.9",
-      "reviewCount": "900",
-      "bestRating": "5",
-      "worstRating": "1"
-    },
-    "description": "Reliable plumbing services in Riverside County for over 30 years. Licensed, insured, and available 24/7 for emergency plumbing services.",
-    "paymentAccepted": "Cash, Credit Card, Check, Financing Available",
-    "currenciesAccepted": "USD",
-    "hasOfferCatalog": {
-      "@type": "OfferCatalog",
-      "name": "Plumbing Services",
-      "itemListElement": [
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Emergency Plumbing Services",
-            "description": "24/7 emergency plumbing repair and service"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Water Heater Service",
-            "description": "Water heater repair, replacement, and installation"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Drain Cleaning",
-            "description": "Professional drain cleaning and clog removal"
-          }
-        },
-        {
-          "@type": "Offer",
-          "itemOffered": {
-            "@type": "Service",
-            "name": "Leak Detection",
-            "description": "Advanced leak detection and repair services"
-          }
-        }
-      ]
-    }
-  };
+  const businessSchema = await getLocalBusinessSchema();
 
   return (
     <html lang="en">
       <head>
-        {/*
-          Thanksgiving closure banner — pre-paint gate. A plain blocking
-          <script>, not next/script, so the bar is hidden before first paint
-          with no layout shift.
-
-          It carries the END DATE, which is what lets the banner retire itself
-          without a deploy. The office is closed Thu Nov 26 through Sun Nov 29,
-          so 1796054400000 = Mon Nov 30 2026, 8:00 AM PT — the morning they
-          reopen. The date lives here rather than in the component because
-          pages are statically rendered: a server-side `new Date()` check would
-          be frozen at build time and the banner would never expire.
-        */}
-        <script
-          dangerouslySetInnerHTML={{
-            __html: `(function(){try{var h=Date.now()>1796054400000;if(!h){try{h=localStorage.getItem('gpc-holiday-thanksgiving-2026')==='1';}catch(e){}}if(h){document.documentElement.className+=' gpc-holiday-hidden';}}catch(e){}})();`,
-          }}
-        />
         {/* Google Analytics 4 */}
         <Script
           src="https://www.googletagmanager.com/gtag/js?id=G-Z0JKSKHPR3"
@@ -184,7 +83,7 @@ export default function RootLayout({
         <Script
           id="local-business-schema"
           type="application/ld+json"
-          dangerouslySetInnerHTML={{ __html: JSON.stringify(localBusinessSchema) }}
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(businessSchema) }}
           strategy="beforeInteractive"
         />
         {/* ServiceTitan DNI */}

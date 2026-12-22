@@ -86,7 +86,7 @@ const serviceSchema = {
   "description": "Professional drain cleaning and clog removal services for residential and commercial properties in Riverside County.",
   "provider": {
     "@type": "Plumber",
-    "name": "Gardner Plumbing Co.",
+    "name": "Gardner Plumbing Company",
     "telephone": "+1-951-246-4337",
     "url": "https://gardnerplumbingco.com"
   },

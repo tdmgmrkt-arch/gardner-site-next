@@ -28,7 +28,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
   const tradeHubs = [
     '/services',
     '/services/hvac',
-    '/services/maintenance-plans',
+    '/services/electrical',
     '/services/plumbing/drain-cleaning',
   ];
 
@@ -186,13 +186,11 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // Trade hubs
     ...tradeHubs.map((url) => serviceEntry(url, 0.9)),
 
-    // Service pages
+    // Service pages. The electrical hub is in tradeHubs; these 17 subpages
+    // are live and linked from the site.
     ...plumbingPages.map((url) => serviceEntry(url, 0.8)),
     ...hvacPages.map((url) => serviceEntry(url, 0.8)),
-    // Electrical routes are intentionally NOT submitted: license 871464 carries C-20
-    // and C-38 but no C-10, so the electrical pages make no licensure claim and are
-    // held out of the sitemap until a C-10 is verified. Array kept for that day.
-    // ...electricalPages.map((url) => serviceEntry(url, 0.8)),
+    ...electricalPages.map((url) => serviceEntry(url, 0.8)),
 
     // City-specific pages
     ...cityDrainCleaningPages.map((url) => serviceEntry(url, 0.8)),
